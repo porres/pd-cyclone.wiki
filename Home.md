@@ -6,7 +6,7 @@ cool info will be added here
 #changelog:
 
 bug fix:
-- train~ (now it gives us a click when width == 0 as it should).
+- [train~] (now it gives us a click when width == 0 as it should).
 
 Bug Fixed and Updated objects (now compatible to Max 7)
 - pong~ (was compatible to Max 5), plus some bug fixes. 
