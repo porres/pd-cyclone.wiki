@@ -17,3 +17,10 @@ Bug Fixed and Updated objects (now compatible to Max 7)
 - [pong]: (introduced in Max 6)
 - [round]/[round~]
 - [trunc~]
+
+-----
+
+in progress
+[scale] introduced in max 5
+
+[loadmess]
