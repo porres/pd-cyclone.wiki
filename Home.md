@@ -13,6 +13,6 @@ Bug Fixed and Updated objects (now compatible to Max 7)
 - scope~ (was more compatible to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 
 7 New objects (compatible to Max 7)
-- [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
-- [round]/[round~]
-- [pong] object (that was introduced in Max 6)
+- atodb/atodb~/dbtoa/dbtoa~ 
+- round/round~
+- pong (that was introduced in Max 6)
