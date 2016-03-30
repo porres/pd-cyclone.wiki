@@ -9,11 +9,11 @@ bug fix:
 - [train~]: now it gives us a click when width == 0 as it should.
 
 Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
-- [pong~]: (was compatible to Max 5), plus some bug fixes. 
-- [scope~]: (was more compatible to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
-- [bitxor~]: (was compatible to Max 5)
-- [curve~]: (was compatible to Max 4) 
-- [deltaclip~]: (was compatible to Max 4)
+- [pong~]: (considered related to Max 5), plus some bug fixes. 
+- [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
+- [bitxor~]: (considered related to Max 5)
+- [curve~]: (considered related to Max 4) 
+- [deltaclip~]: (considered related to Max 4)
 
 9 New objects (compatible to Max 7)
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
@@ -22,7 +22,10 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [round]/[round~]
 - [trunc~]
 
+1 new abstraction:
+- [thresh~]
+
 -----
 
-in progress
+new objects in progress
 [scale] / [scale~]
