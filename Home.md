@@ -26,3 +26,5 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [thresh~]
 - [downsamp~]
 - [degrade~]
+
+24 New abstractions to be loaded instead of the 12 nettles objects if not declared - also included abstraction alias and help files for each of them. In the To Do list, turn the alias into objects and find a way to load this objects without the need to declare.
