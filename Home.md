@@ -24,8 +24,3 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 
 1 new abstraction:
 - [thresh~]
-
------
-
-new objects in progress
-[scale] / [scale~]
