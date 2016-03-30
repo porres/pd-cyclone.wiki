@@ -22,5 +22,7 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [round]/[round~]
 - [trunc~]
 
-1 new abstraction:
+3 new abstractions:
 - [thresh~]
+- [downsamp~]
+- [degrade~]
