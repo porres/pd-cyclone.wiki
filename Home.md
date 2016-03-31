@@ -33,7 +33,8 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 
 In progress: new [scale] object;
 
-To do in scale object;
+To do;
+- sixth inlet cannot receive values, it gives error in console => scale: no method for 'setexpo'
 - bang method: When you bang, it needs to output the scaling function on the received float input... this works. Now, if the cold inlets did receive new values, the scaling function is performed on the new parameters (this doesn't work yet);
-- implement a [max 0] function for exponential argument in non classic mode and [max 1] for classic mode;
+- implement a [max 0] function for exponential argument in non classic mode and [max 1] for classic mode - I tried negative values in modern mode and it didn't work - the object kept working as if the exponential wasn't 0 - actually it doesn't even load a 0 as exponential;
 - remove "classic method" - it doesn't exist in max, is only set via attribute @classic 0 or 1 - default is "1" by the way - the pd object is set to "modern" by default.
