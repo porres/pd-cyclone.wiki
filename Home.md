@@ -28,3 +28,12 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [degrade~]
 
 24 New abstractions to be loaded instead of the 12 nettles objects if not declared - also included abstraction alias and help files for each of them. In the To Do list, turn the alias into objects and find a way to load this objects without the need to declare.
+
+==========================================
+
+In progress: nes [scale] object;
+
+To do in scale object;
+- bang method: When you bang, it needs to output the scaling function on the received float input... this works. Now, if the cold inlets did receive new values, the scaling function is performed on the new parameters (this doesn't work yet);
+- implement a [max 0] function for exponential argument in non classic mode and [max 1] for classic mode;
+- remove "classic method" - it doesn't exist in max, is only set via attribute @classic 0 or 1 - default is "1" by the way - the pd object is set to "modern" by default.
