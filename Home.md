@@ -31,7 +31,7 @@ Bug 5 Updated (now compatible to Max 7) and also eventually fixed objects:
 
 ==========================================
 
-In progress: nes [scale] object;
+In progress: new [scale] object;
 
 To do in scale object;
 - bang method: When you bang, it needs to output the scaling function on the received float input... this works. Now, if the cold inlets did receive new values, the scaling function is performed on the new parameters (this doesn't work yet);
