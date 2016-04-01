@@ -34,7 +34,7 @@ Nettles objects:
 new 12 abstractions to be loaded instead of the 12 nettles objects if not declared - also included abstraction alias and help files for each of them. In the To Do list, load these objects without the need to declare.
 Created new alias objects for nettles objects.
 
-[equals~]: (alias of [==~])
+[equals~]: (alias of [==~]);
 [greaterthan~]: (alias of [>~])
 
 ==========================================
