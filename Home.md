@@ -16,14 +16,21 @@ cool info will be added here
 - [deltaclip~]: (considered related to Max 4)
 - [trapezoid~]: (considered related to Max 5)
 
-9 New objects (compatible to Max 7)
+18 New objects (compatible to Max 7)
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
 - [loadmess]
 - [pong]: (introduced in Max 6)
 - [round]/[round~]
 - [trunc~]
-- [equals~]: (alias of [==~]) 
-- [greaterthan~]: (alias of [>~])
+- [equals~]: (alphanumerical version of the nettles object [==~]) 
+- [greaterthan~]: (alphanumerical version of the nettles object [>~])
+- [greaterthaneq~]: (alphanumerical version of the nettles object [>=~])
+- [lessthan~]: (alphanumerical version of the nettles object [<~])
+- [lessthaneq~]: (alphanumerical version of the nettles object [<=~])
+- [modulo~]: (alphanumerical version of the nettles object [%~])
+- [notequals~]: (alphanumerical version of the nettles object [!=~]) 
+- [rdiv~]: (alphanumerical version of the nettles object [!/~])
+- [rminus~]: (alphanumerical version of the nettles object [!-~])
 
 3 new abstractions (to hopefully become compiled objects soon):
 - [thresh~]
