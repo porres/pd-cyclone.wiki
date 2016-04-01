@@ -32,17 +32,15 @@ cool info will be added here
 - [rdiv~]: (alphanumerical version of the nettles object [!/~])
 - [rminus~]: (alphanumerical version of the nettles object [!-~])
 
+12 new Nettles abstractions:
+Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them. In the To Do list, load these objects without the need to declare. The abstractions just loads the object with the library declared.
+
 3 new abstractions (to hopefully become compiled objects soon):
 - [thresh~]
 - [downsamp~]
 - [degrade~]
 
 New redesigned [output~] abstraction
-
-Nettles objects:
-new 12 abstractions to be loaded instead of the 12 nettles objects if not declared - also included abstraction alias and help files for each of them. In the To Do list, load these objects without the need to declare.
-Created new alias objects for nettles objects.
-
 
 
 ==========================================
