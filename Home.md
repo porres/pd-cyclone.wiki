@@ -8,12 +8,13 @@ cool info will be added here
 1 Bug Fix:
 - [train~]: now it gives us a click when width == 0 as it should.
 
-5 Updated (now compatible to Max 7) and also eventually fixed objects:
+6 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
 - [curve~]: (considered related to Max 4) 
 - [deltaclip~]: (considered related to Max 4)
+- [trapezoid~]: (considered related to Max 5)
 
 9 New objects (compatible to Max 7)
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
