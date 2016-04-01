@@ -5,7 +5,7 @@ cool info will be added here
 
 #changelog:
 
-- 1 Bug Fix:
+* 1 Bug Fix:
 - [train~]: now it gives us a click when width == 0 as it should.
 
 - 6 Updated (now compatible to Max 7) and also eventually fixed objects:
