@@ -33,7 +33,9 @@ cool info will be added here
 - [rminus~]: (alphanumerical version of the nettles object [!-~])
 
 12 new Nettles abstractions:
-Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them. In the To Do list, load these objects without the need to declare. The abstractions just loads the object with the library declared.
+Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them a new help files for the nettles library too. The abstractions just loads the object with the library declared. 
+
+In the To Do list: - load these objects without the need to declare. 
 
 3 new abstractions (to hopefully become compiled objects soon):
 - [thresh~]
