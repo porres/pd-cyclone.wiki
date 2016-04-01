@@ -18,12 +18,16 @@ cool info will be added here
 - [deltaclip~]: (considered related to Max 4)
 - [trapezoid~]: (considered related to Max 5)
 
+--------------------
+
 > 9 New objects (compatible to Max 7)
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
 - [loadmess]
 - [pong]: (introduced in Max 6)
 - [round]/[round~]
 - [trunc~]
+
+--------------------
 
 > 12 New "Nettles" objects and individual help files
 - [equals~]: (alphanumerical version of the nettles object [==~]) 
@@ -39,13 +43,19 @@ cool info will be added here
 - [rdiv]: (alphanumerical version of the nettles object [!/])
 - [rminus]: (alphanumerical version of the nettles object [!-])
 
+--------------------
+
 > 12 new Nettles abstractions:
 Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them and new help files for the nettles library too. The abstractions just loads the object with the library declared. In the To Do list: - load these objects without the need to declare. 
+
+--------------------
 
 > 3 new abstractions (to hopefully become compiled objects soon):
 - [thresh~]
 - [downsamp~]
 - [degrade~]
+
+--------------------
 
 > New redesigned [output~] abstraction
 
