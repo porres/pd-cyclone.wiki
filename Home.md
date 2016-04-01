@@ -50,7 +50,4 @@ New redesigned [output~] abstraction
 In progress: new [scale] object;
 
 To do;
-- sixth inlet cannot receive values, it gives error in console => scale: no method for 'setexpo'
-- bang method: When you bang, it needs to output the scaling function on the last received float input... this works. Now, if the cold inlets receive new values, the scaling function is performed on the last received input with the new scaling parameters (this doesn't work yet);
-- implement a [max 0] function for exponential argument in non classic mode and [max 1] for classic mode - I tried negative values in modern mode and it didn't work - the object kept working as if the exponential wasn't 0 - actually it doesn't even load a 0 as exponential;
-- remove "classic method" - it doesn't exist in max, is only set via attribute @classic 0 or 1 (so we need to include this attribute instead of the message) - default is "1" by the way - the pd object is set to "modern" (classic 0) by default.
+- test classic mode, formula, [max 1] and etc;
