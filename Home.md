@@ -35,7 +35,6 @@ new 12 abstractions to be loaded instead of the 12 nettles objects if not declar
 Created new alias objects for nettles objects.
 
 [equals~]: (alias of [==~])
-
 [greaterthan~]: (alias of [>~])
 
 ==========================================
