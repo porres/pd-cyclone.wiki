@@ -5,10 +5,10 @@ cool info will be added here
 
 #changelog:
 
-1 Bug Fix:
+- 1 Bug Fix:
 - [train~]: now it gives us a click when width == 0 as it should.
 
-6 Updated (now compatible to Max 7) and also eventually fixed objects:
+- 6 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
@@ -16,14 +16,14 @@ cool info will be added here
 - [deltaclip~]: (considered related to Max 4)
 - [trapezoid~]: (considered related to Max 5)
 
-9 New objects (compatible to Max 7)
+- 9 New objects (compatible to Max 7)
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
 - [loadmess]
 - [pong]: (introduced in Max 6)
 - [round]/[round~]
 - [trunc~]
 
-12 New "Nettles" objects and individual help files
+- 12 New "Nettles" objects and individual help files
 - [equals~]: (alphanumerical version of the nettles object [==~]) 
 - [greaterthan~]: (alphanumerical version of the nettles object [>~])
 - [greaterthaneq~]: (alphanumerical version of the nettles object [>=~])
@@ -37,15 +37,15 @@ cool info will be added here
 - [rdiv]: (alphanumerical version of the nettles object [!/])
 - [rminus]: (alphanumerical version of the nettles object [!-])
 
-12 new Nettles abstractions:
+- 12 new Nettles abstractions:
 Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them and new help files for the nettles library too. The abstractions just loads the object with the library declared. In the To Do list: - load these objects without the need to declare. 
 
-3 new abstractions (to hopefully become compiled objects soon):
+- 3 new abstractions (to hopefully become compiled objects soon):
 - [thresh~]
 - [downsamp~]
 - [degrade~]
 
-New redesigned [output~] abstraction
+- New redesigned [output~] abstraction
 
 
 ==========================================
