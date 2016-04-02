@@ -47,7 +47,7 @@ cool info will be added here
 --------------------
 
 > 12 new Nettles abstractions:
-Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them and new help files for the nettles library too. The abstractions just loads the object with the library declared. In the To Do list: - load these objects without the need to declare. 
+Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them and new help files for the nettles library too. The abstractions are just the objects with the library declared internally. In the To Do list: - load these objects without the need to declare/outside nettles (and get rid of nettles.c)! 
 
 --------------------
 
