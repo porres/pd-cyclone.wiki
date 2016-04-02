@@ -10,13 +10,14 @@ cool info will be added here
 
 --------------------
 
-> 6 Updated (now compatible to Max 7) and also eventually fixed objects:
+> 7 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
 - [curve~]: (considered related to Max 4) 
 - [deltaclip~]: (considered related to Max 4)
 - [trapezoid~]: (considered related to Max 5)
+- [triangle~]: (considered related to Max 5)
 
 --------------------
 
