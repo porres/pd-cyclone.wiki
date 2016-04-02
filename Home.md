@@ -67,7 +67,9 @@ In progress: new [scale] object;
 
 To do;
 
-- In modern mode, when you have "0" as the exponential factor argument, it actually loads "1" as the exponential factor. It should be actually "0" - going into that [max 0] function. Apparently you are doing something like if == 0, then 1. But you don't have to - just use [max 0].
+- test classic mode. 
+
+- Test arguments default in both modern and classic mode
 
 - if I load [scale 0 1 0 1 1 @classic 1] it won't work, there's a problem in loading the exponential factor. I think this was happening before. I guess it has something to do with the [max 1] function and the idea you had that it shouldn't be == 1 -  this happens either if you have an exponential argument of "1" or if you insert an exponential factor of "1" in the sixth inlet.
 
