@@ -21,7 +21,8 @@ cool info will be added here
 
 --------------------
 
-> 9 New objects (compatible to Max 7)
+> 12 New objects (compatible to Max 7)
+- [acosh]/[asinh]/[atanh]
 - [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
 - [loadmess]
 - [pong]: (introduced in Max 6)
