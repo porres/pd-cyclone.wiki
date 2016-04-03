@@ -3,7 +3,7 @@ Welcome to the pd-cyclone wiki!
 Currently this is being used as a friendly changelog, but some other cool info may be added here eventually.
 
 
-#changelog:
+#Cyclone 0.3beta1 changelog:
 
 > About the update
 
