@@ -11,6 +11,8 @@ Currently this is being used as a friendly changelog, but some other cool info m
 
 - We are also completely rewriting the documentation and doing an scrutinous bug hunting.
 
+
+--------------------
 > Find below a list of things that have already changed:
 
 --------------------
