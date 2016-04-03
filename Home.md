@@ -22,11 +22,17 @@ cool info will be added here
 --------------------
 
 > 12 New objects (compatible to Max 7)
-- [acosh]/[asinh]/[atanh]
-- [atodb]/[atodb~]/[dbtoa]/[dbtoa~] 
+- [acosh]
+- [asinh]
+- [atanh]
+- [atodb]
+- [atodb~]
+- [dbtoa] 
+- [dbtoa~] 
 - [loadmess]
 - [pong]: (introduced in Max 6)
-- [round]/[round~]
+- [round]
+- [round~]
 - [trunc~]
 
 --------------------
