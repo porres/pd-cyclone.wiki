@@ -37,7 +37,7 @@ cool info will be added here
 
 --------------------
 
-> 12 New "Nettles" objects and individual help files
+> 12 New individual objects that are alphanumerical version of existing "nettles" objects
 - [equals~]: (alphanumerical version of the nettles object [==~]) 
 - [greaterthan~]: (alphanumerical version of the nettles object [>~])
 - [greaterthaneq~]: (alphanumerical version of the nettles object [>=~])
