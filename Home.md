@@ -1,10 +1,19 @@
 Welcome to the pd-cyclone wiki!
 
-cool info will be added here
+Currently this is being used as a friendly changelog, but some other cool info may be added here eventually.
 
 
 #changelog:
 
+> About the update
+
+- In this update, the main focus is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in the current version of Max (currently Max 7). So new and updated objects are according to Max 7.
+
+- We are also completely rewriting the documentation and doing an scrutinous bug hunting.
+
+--------------------
+
+ 
 > 1 Bug Fix:
 - [train~]: now it gives us a click when width == 0 as it should.
 
