@@ -38,10 +38,10 @@
 - [dbtoa] 
 - [dbtoa~] 
 - [loadmess]
-- [pong]: (introduced in Max 6)
 - [round]
 - [round~]
 - [trunc~]
+- [pong]: (introduced in Max 6)
 
 --------------------
 
