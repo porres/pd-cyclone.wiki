@@ -8,7 +8,7 @@
 
 
 --------------------
-> Find below a list of things that have already changed:
+> **Find below a list of things that have already changed:**
 
 --------------------
 
