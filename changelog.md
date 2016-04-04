@@ -29,7 +29,7 @@
 
 --------------------
 
-> 12 New objects (compatible to Max 7)
+> 13 New objects (compatible to Max 7)
 - [acosh]
 - [asinh]
 - [atanh]
@@ -41,6 +41,7 @@
 - [round]
 - [round~]
 - [trunc~]
+- [thresh~]
 - [pong]: (introduced in Max 6)
 
 --------------------
@@ -67,7 +68,6 @@ Abstractions to be loaded instead of the 12 nettles objects if the library is no
 --------------------
 
 > 3 new abstractions (to hopefully become compiled objects soon):
-- [thresh~]
 - [downsamp~]
 - [degrade~]
 
