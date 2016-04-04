@@ -67,7 +67,8 @@ Abstractions to be loaded instead of the 12 nettles objects if the library is no
 
 --------------------
 
-> 2 new abstractions (to hopefully become compiled objects soon):
+> 3 new abstractions (to hopefully become compiled objects soon):
+- [biquad~]
 - [downsamp~]
 - [degrade~]
 
