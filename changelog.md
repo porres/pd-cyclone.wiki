@@ -46,7 +46,7 @@
 
 --------------------
 
-> 12 New individual objects that are alphanumerical version of existing "nettles" objects
+> 12 New Cyclone objects that are alphanumerical version of the objects existing in "nettles" library
 - [equals~]: (alphanumerical version of the nettles object [==~]) 
 - [greaterthan~]: (alphanumerical version of the nettles object [>~])
 - [greaterthaneq~]: (alphanumerical version of the nettles object [>=~])
