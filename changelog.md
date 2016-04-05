@@ -12,9 +12,7 @@
 
 --------------------
 
- 
-> 1 Bug Fix:
-- [train~]: now it gives us a click when width == 0 as it should.
+> Changed version from 0.2beta1 to 0.3_beta_1
 
 --------------------
 
@@ -74,11 +72,13 @@
 
 --------------------
 
-> To Do:
+> To Do or think about:
 
-- Remove "cyclone/" before objects names in help files
+> Bug Fixes:
+- [train~]: should click when width == 0.
+- [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
 
-
+- "cyclone/" before objects names in help files
 
 ==========================================
 
