@@ -63,10 +63,10 @@
 > To Do or think about:
 
 > Bug Fixes:
-
 - [train~]: should click when width == 0.
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
 
+> Other:
 - "cyclone/" before objects names in help files
 
 ==========================================
