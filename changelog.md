@@ -62,7 +62,13 @@
 
 ==========================================
 
-In progress: make scale~ object using the code of scale as a basis:
+> In progress:
+
+- Fixing Scope~
+- Fixing curve~
+- updating matrix~
+
+Make scale~ object using the code of scale as a basis:
 
 - Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal.
 
