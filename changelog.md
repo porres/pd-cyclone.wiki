@@ -29,7 +29,7 @@
 
 --------------------
 
-> 13 New objects (compatible to Max 7)
+> 14 New objects (compatible to Max 7)
 - [acosh]
 - [asinh]
 - [atanh]
@@ -40,6 +40,7 @@
 - [loadmess]
 - [round]
 - [round~]
+- [scale]
 - [trunc~]
 - [thresh~]
 - [pong]: (introduced in Max 6)
@@ -74,8 +75,4 @@
 
 ==========================================
 
-In progress: new [scale] object;
-
-To do;
-
-- test classic mode.
+In progress: new scale~ object
