@@ -2,9 +2,9 @@
 
 > About the update
 
-- In this update we are still working on, the main focus is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in the current version of Max (currently Max 7). So new and updated objects are according to Max 7.
+- In this unreleased update that we are still currently working on, the main focus is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in the current version of Max (currently Max 7). So new and updated objects are according to Max 7.
 
-- We are also completely rewriting the documentation and doing an scrutinous bug hunting.
+- We are also completely rewriting the documentation and scrutinously hunting bugs.
 
 
 --------------------
