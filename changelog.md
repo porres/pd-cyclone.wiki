@@ -12,7 +12,7 @@
 
 --------------------
 
-> Changed version from 0.2beta1 to 0.3_beta_1
+> Changed version from 0.2beta1 to 0.3-beta-1
 
 --------------------
 
