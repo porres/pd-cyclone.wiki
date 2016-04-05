@@ -45,19 +45,7 @@
 
 --------------------
 
-> 12 New Cyclone objects to replace the old nettles library, plus alphanumerical aliases
-- [==~] or [equals~] 
-- [>~] or [greaterthan~]
-- [>=~] or [greaterthaneq~]
-- [<~] or [lessthan~]
-- [<=~] or [lessthaneq~]
-- [%~] or [modulo~]
-- [!=~] or [notequals~] 
-- [+=~] or [plusequals~] 
-- [!/~] or [rdiv~]
-- [!-~] or [rminus~]
-- [!/] or [rdiv]
-- [!-] or [rminus]
+> 12 New individual help files for the nettles objects.
 
 --------------------
 
