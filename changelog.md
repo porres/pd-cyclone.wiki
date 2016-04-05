@@ -60,17 +60,17 @@
 
 --------------------
 
-> To Do or think about:
-
-> Bug Fixes:
-- [train~]: should click when width == 0.
-- [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
-
-> Other:
-- "cyclone/" before objects names in help files
-
 ==========================================
 
 In progress: make scale~ object using the code of scale as a basis:
 
 - Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal.
+
+> To Do or think about:
+
+Bug Fixes:
+- [train~]: should click when width == 0.
+- [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
+
+Other:
+- "cyclone/" before objects names in help files
