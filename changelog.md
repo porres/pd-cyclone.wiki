@@ -46,24 +46,19 @@
 
 --------------------
 
-> 12 New Cyclone objects that are alphanumerical version of the objects existing in "nettles" library
-- [equals~]: (alphanumerical version of the nettles object [==~]) 
-- [greaterthan~]: (alphanumerical version of the nettles object [>~])
-- [greaterthaneq~]: (alphanumerical version of the nettles object [>=~])
-- [lessthan~]: (alphanumerical version of the nettles object [<~])
-- [lessthaneq~]: (alphanumerical version of the nettles object [<=~])
-- [modulo~]: (alphanumerical version of the nettles object [%~])
-- [notequals~]: (alphanumerical version of the nettles object [!=~]) 
-- [plusequals~]: (alphanumerical version of the nettles object [+=~]) 
-- [rdiv~]: (alphanumerical version of the nettles object [!/~])
-- [rminus~]: (alphanumerical version of the nettles object [!-~])
-- [rdiv]: (alphanumerical version of the nettles object [!/])
-- [rminus]: (alphanumerical version of the nettles object [!-])
-
---------------------
-
-> 12 new Nettles abstractions:
-Abstractions to be loaded instead of the 12 nettles objects if the library is not declared - also included help files for each of them and new help files for the nettles library too. The abstractions are just the objects with the library declared internally. In the To Do list: - load these objects without the need to declare/outside nettles (and get rid of nettles.c)! 
+> 12 New Cyclone objects to replace the old nettles library, plus alphanumerical aliases
+- [==~] or [equals~] 
+- [>~] or [greaterthan~]
+- [>=~] or [greaterthaneq~]
+- [<~] or [lessthan~]
+- [<=~] or [lessthaneq~]
+- [%~] or [modulo~]
+- [!=~] or [notequals~] 
+- [+=~] or [plusequals~] 
+- [!/~] or [rdiv~]
+- [!-~] or [rminus~]
+- [!/] or [rdiv]
+- [!-] or [rminus]
 
 --------------------
 
