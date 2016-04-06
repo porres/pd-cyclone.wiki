@@ -68,7 +68,7 @@
 - Fixing curve~
 - updating matrix~
 
-- creating a cyclone.c library with non alphanumeric objects
+- restoring original cyclone.c library (for remaining non alphanumeric objects)
 
 Make scale~ object using the code of scale as a basis:
 
@@ -82,3 +82,7 @@ Bug Fixes:
 
 Other:
 - include [declare -path ../] in the help patches to allow for the objects to be loaded when the help patch is opened anywhere in the computer.
+
+- force or suggest and warn about installing cyclone in the pd application folder
+
+- do not compile files with the same name for incompatible objects (such as line / snapshot and all) - use cyclone/x trick
