@@ -64,7 +64,7 @@
 
 > In progress:
 
-- Fixing Scope~
+- Fixing scope~
 - Fixing curve~
 - updating matrix~
 
