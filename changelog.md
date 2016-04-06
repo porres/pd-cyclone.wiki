@@ -94,3 +94,7 @@ warning: class 'pow~' overwritten; old one renamed 'pow~_aliased'
 warning: class 'snapshot~' overwritten; old one renamed 'snapshot~_aliased'
 
 warning: class 'clip' overwritten; old one renamed 'clip_aliased'
+
+and others
+
+- Think about Capital Letters, like Uzi
