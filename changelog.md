@@ -92,3 +92,5 @@ warning: class 'clip~' overwritten; old one renamed 'clip~_aliased'
 warning: class 'log~' overwritten; old one renamed 'log~_aliased'
 warning: class 'pow~' overwritten; old one renamed 'pow~_aliased'
 warning: class 'snapshot~' overwritten; old one renamed 'snapshot~_aliased'
+
+warning: class 'clip' overwritten; old one renamed 'clip_aliased'
