@@ -45,7 +45,7 @@
 
 --------------------
 
-> 12 New individual help files for the nettles objects.
+> 12 New individual help files for the non alphanumeric objects.
 
 --------------------
 
@@ -68,6 +68,8 @@
 - Fixing curve~
 - updating matrix~
 
+- creating a cyclone.c library with non alphanumeric objects
+
 Make scale~ object using the code of scale as a basis:
 
 - Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal.
@@ -79,4 +81,4 @@ Bug Fixes:
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
 
 Other:
-- "cyclone/" before objects names in help files
+- include [declare -path ../] in the help patches to allow for the objects to be loaded when the help patch is opened anywhere in the computer.
