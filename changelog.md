@@ -86,3 +86,9 @@ Other:
 - force or suggest and warn about installing cyclone in the pd application folder
 
 - do not compile files with the same name for incompatible objects (such as line / snapshot and all) - use cyclone/x trick
+
+warning: class 'abs~' overwritten; old one renamed 'abs~_aliased'
+warning: class 'clip~' overwritten; old one renamed 'clip~_aliased'
+warning: class 'log~' overwritten; old one renamed 'log~_aliased'
+warning: class 'pow~' overwritten; old one renamed 'pow~_aliased'
+warning: class 'snapshot~' overwritten; old one renamed 'snapshot~_aliased'
