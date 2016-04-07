@@ -46,6 +46,12 @@
 
 --------------------
 
+> Restoring original cyclone library including only the subset of non-alphanumeric objects
+
+ [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+
+--------------------
+
 > 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7)
 - [rimuns] equivalent to [!-]
 - [rimuns~] equivalent to [!-~]
@@ -59,7 +65,7 @@
 - [greaterthaneq~] equivalent to [>=~]
 - [lessthan~] equivalent to [<~]
 - [lessthaneq~] equivalent to [<=~]
-
+  
 --------------------
 
 > 3 new abstractions (to hopefully become compiled objects soon):
@@ -81,9 +87,7 @@
 - Fixing curve~
 - updating matrix~
 
-- restoring original cyclone.c library (for remaining non alphanumeric objects)
-
-Make scale~ object using the code of scale as a basis:
+Make [scale~] object using the code of scale as a basis:
 
 - Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal.
 
