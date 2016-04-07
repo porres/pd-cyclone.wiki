@@ -47,7 +47,7 @@
 --------------------
 
 > Restoring original cyclone library including only the subset of non-alphanumeric objects
-- [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+- These are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 --------------------
 
