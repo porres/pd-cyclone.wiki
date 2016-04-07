@@ -46,20 +46,19 @@
 
 --------------------
 
-> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) .
-
-[rimuns] equivalent to [!-]
-[rimuns~] equivalent to [!-~]
-[rdiv] equivalent to [!/]
-[rdiv~] equivalent to [!/~]
-[notequals~] equivalent to [!=~]
-[modulo~] equivalent to [%~]
-[plusequals~] equivalent to [+=~]
-[equals~] equivalent to [==~]
-[greaterthan~] equivalent to [>~]
-[greaterthaneq~] equivalent to [>=~]
-[lessthan~] equivalent to [<~]
-[lessthaneq~] equivalent to [<=~]
+> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7)
+- [rimuns] equivalent to [!-]
+- [rimuns~] equivalent to [!-~]
+- [rdiv] equivalent to [!/]
+- [rdiv~] equivalent to [!/~]
+- [notequals~] equivalent to [!=~]
+- [modulo~] equivalent to [%~]
+- [plusequals~] equivalent to [+=~]
+- [equals~] equivalent to [==~]
+- [greaterthan~] equivalent to [>~]
+- [greaterthaneq~] equivalent to [>=~]
+- [lessthan~] equivalent to [<~]
+- [lessthaneq~] equivalent to [<=~]
 
 --------------------
 
