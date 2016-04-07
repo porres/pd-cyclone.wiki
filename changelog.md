@@ -16,7 +16,7 @@
 
 --------------------
 
-> 7 Updated (now compatible to Max 7) and also eventually fixed objects:
+> 8 Updated (now compatible to Max 7) and also eventually fixed objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
@@ -24,6 +24,7 @@
 - [deltaclip~]: (considered related to Max 4)
 - [trapezoid~]: (considered related to Max 5)
 - [triangle~]: (considered related to Max 5)
+- [+=~]: (related to Max 5)
 
 --------------------
 
@@ -45,7 +46,20 @@
 
 --------------------
 
-> 12 New individual help files for the non alphanumeric objects.
+> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) .
+
+[rimuns] equivalent to [!-]
+[rimuns~] equivalent to [!-~]
+[rdiv] equivalent to [!/]
+[rdiv~] equivalent to [!/~]
+[notequals~] equivalent to [!=~]
+[modulo~] equivalent to [%~]
+[plusequals~] equivalent to [+=~]
+[equals~] equivalent to [==~]
+[greaterthan~] equivalent to [>~]
+[greaterthaneq~] equivalent to [>=~]
+[lessthan~] equivalent to [<~]
+[lessthaneq~] equivalent to [<=~]
 
 --------------------
 
