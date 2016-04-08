@@ -2,6 +2,8 @@ Welcome to the pd-cyclone wiki!
 
 How to install cyclone?
 
-one day this information will be here..
+one day this information will be here: https://github.com/porres/pd-cyclone/wiki/How-To-Install
+
+And check a list of objects (one day too): https://github.com/porres/pd-cyclone/wiki/List-of-objects
 
 for now, here's a link to [changelog](https://github.com/porres/pd-cyclone/wiki/changelog)
