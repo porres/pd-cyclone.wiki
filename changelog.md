@@ -17,13 +17,13 @@
 --------------------
 
 > 9 Updated (now compatible to Max 7) and also eventually fixed MSP objects:
-- [pong~]: (considered related to Max 5), plus some bug fixes. 
-- [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
-- [bitxor~]: (considered related to Max 5)
-- [curve~]: (considered related to Max 4) 
-- [deltaclip~]: (considered related to Max 4)
-- [trapezoid~]: (considered related to Max 5)
-- [triangle~]: (considered related to Max 5)
+- [pong~]: (related to Max 5), plus some bug fixes. 
+- [scope~]: (related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
+- [bitxor~]: (related to Max 5)
+- [curve~]: (related to Max 4) 
+- [deltaclip~]: (related to Max 4)
+- [trapezoid~]: (related to Max 5)
+- [triangle~]: (related to Max 5)
 - [+=~]: (related to Max 5)
 - [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
 
