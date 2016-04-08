@@ -6,4 +6,4 @@ one day this information will be here: https://github.com/porres/pd-cyclone/wiki
 
 And check a list of objects (one day too): https://github.com/porres/pd-cyclone/wiki/List-of-objects
 
-for now, here's a link to [changelog](https://github.com/porres/pd-cyclone/wiki/changelog)
+for now, here's a link to a [changelog](https://github.com/porres/pd-cyclone/wiki/changelog)
