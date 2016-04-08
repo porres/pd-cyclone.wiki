@@ -16,7 +16,7 @@
 
 --------------------
 
-> 8 Updated (now compatible to Max 7) and also eventually fixed MSP objects:
+> 9 Updated (now compatible to Max 7) and also eventually fixed MSP objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
@@ -26,7 +26,6 @@
 - [triangle~]: (considered related to Max 5)
 - [+=~]: (related to Max 5)
 
-> 1 Updated (now compatible to Max 7) and also eventually fixed MAX objects:
 - [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
 
 --------------------
@@ -49,8 +48,8 @@
 
 --------------------
 
-> Restoring original cyclone library including only the subset of non-alphanumeric objects
-- These are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+> Restoring original cyclone library including only the subset of non-alphanumeric objects (also, individual help files created). These are: 
+- [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 --------------------
 
