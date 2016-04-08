@@ -93,24 +93,14 @@ Make [scale~] object using the code of scale as a basis:
 > To Do or think about:
 
 Bug Fixes:
+- Uzi second argument
+- buffir~ doesn't work in 64 bits
 - [train~]: should click when width == 0.
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
 
 Other:
-- include [declare -path ../] in the help patches to allow for the objects to be loaded when the help patch is opened anywhere in the computer.
-
 - force or suggest and warn about installing cyclone in the pd application folder
 
-- do not compile files with the same name for incompatible objects (such as line / snapshot and all) - use cyclone/x trick
-
-warning: class 'abs~' overwritten; old one renamed 'abs~_aliased'
-warning: class 'clip~' overwritten; old one renamed 'clip~_aliased'
-warning: class 'log~' overwritten; old one renamed 'log~_aliased'
-warning: class 'pow~' overwritten; old one renamed 'pow~_aliased'
-warning: class 'snapshot~' overwritten; old one renamed 'snapshot~_aliased'
-
-warning: class 'clip' overwritten; old one renamed 'clip_aliased'
-
-and others
+- avoid name clashes with vanilla (abs~ / clip~ / log~ / pow~ / snapshot~) and others
 
 - Think about Capital Letters, like Uzi
