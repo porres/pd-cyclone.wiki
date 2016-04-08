@@ -16,7 +16,7 @@
 
 --------------------
 
-> 9 Updated (now compatible to Max 7) and also eventually fixed MSP objects:
+> 9 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (related to Max 5)
