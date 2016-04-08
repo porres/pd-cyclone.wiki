@@ -16,7 +16,7 @@
 
 --------------------
 
-> 8 Updated (now compatible to Max 7) and also eventually fixed objects:
+> 8 Updated (now compatible to Max 7) and also eventually fixed MSP objects:
 - [pong~]: (considered related to Max 5), plus some bug fixes. 
 - [scope~]: (considered related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [bitxor~]: (considered related to Max 5)
@@ -25,6 +25,9 @@
 - [trapezoid~]: (considered related to Max 5)
 - [triangle~]: (considered related to Max 5)
 - [+=~]: (related to Max 5)
+
+> 1 Updated (now compatible to Max 7) and also eventually fixed MAX objects:
+- [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
 
 --------------------
 
@@ -85,22 +88,21 @@
 - Fixing scope~
 - Fixing curve~
 - updating matrix~
+- fixing and updating buffir~ (doesn't work in 64 bits)
 
-Make [scale~] object using the code of scale as a basis:
+- Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
-- Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal.
+Name change and name clashing:
+- avoid name clashes with vanilla (abs~ / clip~ / log~ / pow~ / snapshot~) and others
+- Change 1st Capital of not needed objects (Uzi/Scope~)
+    DONE: cyclone/line~ | scope~ | uzi
 
 > To Do or think about:
 
 Bug Fixes:
-- Uzi second argument
-- buffir~ doesn't work in 64 bits
 - [train~]: should click when width == 0.
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
 
 Other:
 - force or suggest and warn about installing cyclone in the pd application folder
 
-- avoid name clashes with vanilla (abs~ / clip~ / log~ / pow~ / snapshot~) and others
-
-- Think about Capital Letters, like Uzi
