@@ -25,7 +25,6 @@
 - [trapezoid~]: (considered related to Max 5)
 - [triangle~]: (considered related to Max 5)
 - [+=~]: (related to Max 5)
-
 - [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
 
 --------------------
