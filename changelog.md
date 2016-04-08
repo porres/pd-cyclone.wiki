@@ -47,7 +47,7 @@
 
 --------------------
 
-> Restoring original cyclone library including only the subset of non-alphanumeric objects (also, individual help files created). These are: 
+> cyclone library: - Restoring original cyclone library including only the subset of non-alphanumeric objects (also, individual help files created). These are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 --------------------
