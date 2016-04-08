@@ -47,7 +47,7 @@
 
 --------------------
 
-> cyclone library: - Restoring original cyclone library including only the subset of non-alphanumeric objects (also, individual help files created). These are: 
+> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects (also, individual help files for them were created). These are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 --------------------
@@ -92,7 +92,7 @@
 
 Name change and name clashing:
 - avoid name clashes with vanilla (abs~ / clip~ / log~ / pow~ / snapshot~) and others
-- Change 1st Capital of not needed objects (Uzi/Scope~)
+- Change 1st Capital of not needed objects 
     DONE: cyclone/line~ | scope~ | uzi
 
 > To Do or think about:
