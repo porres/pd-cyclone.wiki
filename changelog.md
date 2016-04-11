@@ -29,7 +29,7 @@
 
 --------------------
 
-> 14 New objects (compatible to Max 7)
+> 14 New objects + help files (compatible to Max 7)
 - [acosh]
 - [asinh]
 - [atanh]
@@ -47,12 +47,12 @@
 
 --------------------
 
-> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects (also, individual help files for them were created). These are: 
+> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects. These are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 --------------------
 
-> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7)
+> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
 - [rimuns] equivalent to [!-]
 - [rimuns~] equivalent to [!-~]
 - [rdiv] equivalent to [!/]
@@ -91,9 +91,12 @@
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
 Name change and name clashing:
-- avoid name clashes with vanilla (abs~ / clip~ / log~ / pow~ / snapshot~) and others
-- Change 1st Capital of not needed objects 
-    DONE: cyclone/line~ | scope~ | uzi
+- looking for a way to avoid name clashes with vanilla (abs~ / log~ / pow~ / line~ / clip~ / snapshot~ / clip / append / table ) 
+
+- Changing 1st Capital of not needed objects 
+- scope~ (ok) 
+- uzi (ok) 
+- borax | bucket | decode | histo | mousestate | peak | togedge | trough (not ok)
 
 > To Do or think about:
 
@@ -103,4 +106,3 @@ Bug Fixes:
 
 Other:
 - force or suggest and warn about installing cyclone in the pd application folder
-
