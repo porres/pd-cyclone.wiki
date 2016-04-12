@@ -90,12 +90,11 @@
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
 Name change and name clashing:
-- looking for a way to avoid name clashes with vanilla (abs~ / log~ / pow~ / line~ / clip~ / snapshot~ / clip / append / table ) 
-
-- Changing 1st Capital of not needed objects 
+- line~ (ok) 
 - scope~ (ok) 
 - uzi (ok) 
-- borax | bucket | decode | histo | mousestate | peak | togedge | trough (not ok)
+- borax | bucket | decode | histo | peak | trough | clip | table | abs~ / log~ / pow~ / clip~ / snapshot~ (testing)
+- append | mousestate | togedge (???)
 
 > To Do or think about:
 
