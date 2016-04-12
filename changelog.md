@@ -91,8 +91,6 @@
 - finish updating count~
 - update snapshot~
 
-- Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
-
 Name change and name clashing:
 - line~ | scope~ | uzi (ok) 
 - borax | bucket | decode | histo | peak | trough | clip | table | abs~ / log~ / pow~ / clip~ / snapshot~ (testing)
@@ -100,8 +98,10 @@ Name change and name clashing:
 
 > To Do:
 
-Bug Fixes:
-- [train~]: should click when width == 0.
-- [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
+- Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
 - make biquad~ an external
+
+Bug Fixes:
+- [train~]: should click when width == 0
+- [sampstoms~] & [mstosamps~]: float input should reflect on signal output
