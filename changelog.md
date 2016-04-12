@@ -96,7 +96,7 @@ Name change and name clashing:
 - borax | bucket | decode | histo | peak | trough | clip | table | abs~ / log~ / pow~ / clip~ / snapshot~ (testing)
 - append | mousestate | togedge (???)
 
-> To Do or think about:
+> To Do:
 
 Bug Fixes:
 - [train~]: should click when width == 0.
