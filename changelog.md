@@ -84,10 +84,12 @@
 ==========================================
 
 > In progress:
+
 - Fixing scope~
 - updating matrix~
 - fixing and updating buffir~ (doesn't work in 64 bits)
 - finish updating count~
+- update snapshot~
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
