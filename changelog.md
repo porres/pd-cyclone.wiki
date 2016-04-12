@@ -16,7 +16,7 @@
 
 --------------------
 
-> 10 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 11 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
 - [curve~]: (related to Max 4) plus fixing the not working at all factor parameter argument and (3rd) inlet
@@ -27,6 +27,7 @@
 - [triangle~]: (related to Max 5)
 - [+=~]: (related to Max 5)
 - [minmax~]: (related to Max 5)
+- [count~]: (related to Max 4, now is up to date to Max 5) - still updating to Max 6/7
 
 --------------------
 
@@ -86,6 +87,7 @@
 - Fixing scope~
 - updating matrix~
 - fixing and updating buffir~ (doesn't work in 64 bits)
+- finish updating count~
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
