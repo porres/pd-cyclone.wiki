@@ -83,7 +83,6 @@
 ==========================================
 
 > In progress:
-
 - Fixing scope~
 - updating matrix~
 - fixing and updating buffir~ (doesn't work in 64 bits)
@@ -102,6 +101,3 @@ Name change and name clashing:
 Bug Fixes:
 - [train~]: should click when width == 0.
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output.
-
-Other:
-- force or suggest and warn about installing cyclone in the pd application folder
