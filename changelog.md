@@ -90,8 +90,9 @@
 - update snapshot~
 
 Name change and name clashing:
-- line~ | scope~ | uzi (ok) 
-- borax | bucket | decode | histo | peak | trough | clip | table | abs~ / log~ / pow~ / clip~ / snapshot~ (testing)
+Done:
+- line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table
+Doing:
 - append | mousestate | togedge (???)
 
 > To Do:
