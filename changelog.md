@@ -16,7 +16,8 @@
 
 --------------------
 
-> Name changes to lowcase and nameclash avoiding. 19 Objects affected: line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table | mousestate | togedge | append
+> Name changes to lowcase and nameclash avoiding. 19 Objects affected: 
+- line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table | mousestate | togedge | append
 
 --------------------
 
