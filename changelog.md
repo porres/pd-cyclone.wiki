@@ -7,9 +7,7 @@
 - We are also completely rewriting the documentation and scrutinously hunting bugs.
 
 
---------------------
-
-          **Find below a list of things that have already changed:**
+           ** Find below a list of things that have already changed: **
 
 --------------------
 
