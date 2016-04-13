@@ -16,6 +16,10 @@
 
 --------------------
 
+> Name changes to lowcase and nameclash avoiding. 19 Objects affected: line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table | mousestate | togedge | append
+
+--------------------
+
 > 11 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
@@ -88,14 +92,6 @@
 - fixing and updating buffir~ (doesn't work in 64 bits)
 - finish updating count~
 - update snapshot~
-
-- Name change and name clashing
-
-Done:
-- line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table | mousestate | togedge
-
-To Do:
-- append (???)
 
 > To Do:
 
