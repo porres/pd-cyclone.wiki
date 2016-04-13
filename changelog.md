@@ -93,13 +93,16 @@
 - finish updating count~
 - update snapshot~
 
+- making biquad~ as an external
+
 > To Do:
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
-- make biquad~ an external
 - make gate~ and select~ objects
 
 - fix signal objects' inlets data types, avoid float input.
+
+- make teeth~ as an external
 
 Bug Fixes:
 - [train~]: should click when width == 0
