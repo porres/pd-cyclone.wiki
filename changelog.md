@@ -100,6 +100,8 @@
 
 - make biquad~ an external
 
+- make gate~ and select~ objects
+
 Bug Fixes:
 - [train~]: should click when width == 0
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output
