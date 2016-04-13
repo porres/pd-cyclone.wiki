@@ -91,9 +91,9 @@
 
 Name change and name clashing:
 Done:
-- line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table
-Doing:
-- append | mousestate | togedge (???)
+- line~ | scope~ | uzi | borax | bucket | decode | histo | peak | trough | clip | abs~ | log~ | pow~ | clip~ | snapshot~ | table | mousestate | togedge
+To Do:
+- append (???)
 
 > To Do:
 
