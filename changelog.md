@@ -1,6 +1,6 @@
 #Cyclone 0.3-beta-1 changelog:
 
-> About the update
+**About the update:**
 
 - In this unreleased update that we are still currently working on, the main focus is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in the current version of Max (currently Max 7). So new and updated objects are according to Max 7.
 
