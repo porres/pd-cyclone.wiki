@@ -22,7 +22,7 @@
 
 > 11 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
-- [scope~]: (related to Max 4) plus some bug fixes (but has some known bugs yet to be fixed). 
+- [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
 - [curve~]: (related to Max 4) plus fixing the not working at all factor parameter argument and (3rd) inlet
 - [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
 - [bitxor~]: (related to Max 5)
