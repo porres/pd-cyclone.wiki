@@ -21,7 +21,6 @@
 --------------------
 
 > 1 Object fixed: 
-
 - [train~] now sends a click when width == 0, and sends last sample as "0" when width == 1
 
 --------------------
