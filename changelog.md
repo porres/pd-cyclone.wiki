@@ -20,6 +20,12 @@
 
 --------------------
 
+> 1 Object fixed: 
+
+- [train~] now sends a click when width == 0, and sends last sample as "0" when width == 1
+
+--------------------
+
 > 11 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
@@ -105,5 +111,4 @@
 - make teeth~ as an external
 
 Bug Fixes:
-- [train~]: should click when width == 0
 - [sampstoms~] & [mstosamps~]: float input should reflect on signal output
