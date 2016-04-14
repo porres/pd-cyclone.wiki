@@ -21,7 +21,7 @@
 --------------------
 
 > 1 Object fixed: 
-- [train~] now has pulse width of 1 sample when width == 0, and "n-1" samples for width == 1
+- [train~] now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
 
 --------------------
 
