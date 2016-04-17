@@ -41,7 +41,7 @@
 - [count~]: (related to Max 4) updated to Max 5 and Max6+
 - [snapshot~]: (related to Max 4) updated to Max6+
 - [delay~]: (related to Max 4) added maxsize message from Max 5
-- [matrix~]: (related to Max 5) adding ramp attribute
+- [matrix~]: (related to Max 5) updated to Max6+
 
 --------------------
 
@@ -97,9 +97,9 @@
 
 > In progress:
 
-- Fixing scope~
+- Fixing matrix~
+- Fixing and updating scope~
 - fixing and updating buffir~ (doesn't work in 64 bits)
-- finish updating matrix~
 - finish updating delay~
 
 - making biquad~ as an external
