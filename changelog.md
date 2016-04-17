@@ -27,7 +27,7 @@
 
 --------------------
 
-> 11 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 12 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
 - [curve~]: (related to Max 4) plus fixing factor parameter argument and (3rd) inlet
@@ -38,7 +38,8 @@
 - [triangle~]: (related to Max 5)
 - [+=~]: (related to Max 5)
 - [minmax~]: (related to Max 5)
-- [count~]: (related to Max 4, now is up to date to Max 5) - still updating to Max 6/7
+- [count~]: (related to Max 4) updated to Max 5 and Max6+
+- [snapshot~]: (related to Max 4) updated to Max6+
 
 --------------------
 
@@ -97,8 +98,6 @@
 - Fixing scope~
 - updating matrix~
 - fixing and updating buffir~ (doesn't work in 64 bits)
-- finish updating count~
-- update snapshot~
 
 - making biquad~ as an external
 
