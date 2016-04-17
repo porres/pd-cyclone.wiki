@@ -27,7 +27,7 @@
 
 --------------------
 
-> 13 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 14 Updated objects (now compatible to Max 7) and also eventually fixed:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
 - [curve~]: (related to Max 4) plus fixing factor parameter argument and (3rd) inlet
@@ -41,6 +41,7 @@
 - [count~]: (related to Max 4) updated to Max 5 and Max6+
 - [snapshot~]: (related to Max 4) updated to Max6+
 - [delay~]: (related to Max 4) added maxsize message from Max 5
+- [matrix~]: (related to Max 5) adding ramp attribute
 
 --------------------
 
@@ -97,17 +98,21 @@
 > In progress:
 
 - Fixing scope~
-- updating matrix~
 - fixing and updating buffir~ (doesn't work in 64 bits)
-- updating delay~
+- finish updating matrix~
+- finish updating delay~
 
 - making biquad~ as an external
 
 - making downsamp~ as an external
 
+- check xbendin2 & xbendout2
+
 > To Do:
 
 - 6 Remaining incompatible MSP objects (cycle~ / delay~ / play~ / record~ / average~ / wave~ )
+
+- remove thresh~ from old framework
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 - make gate~ and select~ objects
