@@ -110,7 +110,8 @@
 
 > To Do:
 
-- 6 Remaining incompatible MSP objects (cycle~ / delay~ / play~ / record~ / average~ / wave~ )
+- 6 Remaining incompatible MSP objects: 
+(cycle~ / delay~ / play~ / record~ / average~ / wave~ )
 
 - remove thresh~ from old framework
 
