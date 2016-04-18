@@ -29,6 +29,7 @@
 --------------------
 
 > 16 Updated objects (now compatible to Max 7) and also eventually fixed:
+Complete updates:
 - [pong~]: (related to Max 5), plus some bug fixes. 
 - [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
 - [curve~]: (related to Max 4) plus fixing factor parameter argument and (3rd) inlet
@@ -41,10 +42,11 @@
 - [minmax~]: (related to Max 5)
 - [count~]: (related to Max 4) updated to Max 5 and Max6+
 - [snapshot~]: (related to Max 4) updated to Max6+
-- [delay~]: (related to Max 4) added maxsize message from Max 5
 - [matrix~]: (related to Max 5) updated to Max6+
-- [buffir~]: (related to Max 5)updated to max6/7 (maxsize to 4096)
-- [cycle~]: internal waveform to 16k size
+- [buffir~]: (related to Max 5) updated to max6+
+Partial Updates:
+- [delay~]: (related to Max 4) added maxsize message from Max 5
+- [cycle~]: (related to Max 5) added buffer_offset message from Max6
 
 --------------------
 
