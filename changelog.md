@@ -102,8 +102,7 @@
 
 --------------------
 
-* In progress:
-
+In progress:
 - finish updating cycle~
 - finish updating delay~
 
