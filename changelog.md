@@ -99,23 +99,24 @@
 --------------------
 
 > In progress:
-
-- Fixing matrix~
-- Fixing and updating scope~
 - finish updating cycle~
-- finishing fixing buffir~ (doesn't work in 64 bits)
 - finish updating delay~
 
-- making biquad~ as an external
+Fixing updated objects:
+- Fixing curve~
+- Fixing matrix~
+- Fixing scope~
+- Fixing buffir~ (doesn't work in 64 bits)
 
+- making biquad~ as an external
 - making downsamp~ as an external
 
 - check xbendin2 & xbendout2
 
 > To Do:
 
-- 6 Remaining incompatible MSP objects: 
-(cycle~ / delay~ / play~ / record~ / average~ / wave~ )
+- 4 Remaining incompatible MSP objects: 
+( play~ / record~ / average~ / wave~ )
 
 - remove thresh~ from old framework
 
