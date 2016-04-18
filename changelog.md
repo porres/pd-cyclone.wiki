@@ -22,8 +22,8 @@
 
 > Fixes (4 Objects afected): 
 - [train~] now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
-- [allpass~] default max delay to 10ms
-- [comb~] default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
+- [allpass~] default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
+- [comb~] default max delay to 10ms 
 - [record~] fixed sync output
 
 --------------------
