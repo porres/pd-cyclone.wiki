@@ -31,20 +31,20 @@
 > 16 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 => Complete updates:
-- [pong~]: (related to Max 5), plus some bug fixes. 
-- [scope~]: (related to Max 4) plus some bug fixes (with known bugs yet to be fixed). 
-- [curve~]: (related to Max 4) plus fixing factor parameter argument and (3rd) inlet
-- [uzi]: (related to Max 4), plus fixing the long time ever missing second argument.
+- [pong~]: (related to Max 5) + some bug fixes
+- [scope~]: (related to Max 4) + some bug fixes (with known bugs yet to be fixed) 
+- [curve~]: (related to Max 4) + fixing factor parameter argument and (3rd) inlet
+- [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
 - [bitxor~]: (related to Max 5)
 - [deltaclip~]: (related to Max 4)
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
 - [+=~]: (related to Max 5)
 - [minmax~]: (related to Max 5)
-- [count~]: (related to Max 4) updated to Max 5 and Max6+
-- [snapshot~]: (related to Max 4) updated to Max6+
-- [matrix~]: (related to Max 5) updated to Max6+
-- [buffir~]: (related to Max 5) updated to max6+
+- [count~]: (related to Max 4) 
+- [snapshot~]: (related to Max 4) 
+- [matrix~]: (related to Max 5)
+- [buffir~]: (related to Max 5)
 
 => Partial Updates:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
