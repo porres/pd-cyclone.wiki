@@ -108,7 +108,6 @@
 - finish updating delay~
 
 Fixing updated objects:
-- Fixing curve~
 - Fixing matrix~
 - Fixing scope~
 - Fixing buffir~ (doesn't work in 64 bits)
