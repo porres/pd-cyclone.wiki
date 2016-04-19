@@ -32,17 +32,17 @@
 
 => Complete updates:
 - [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
-- [pong~]: (related to Max 5) + some bug fixes
 - [scope~]: (related to Max 4) + some bug fixes - still needs more fixes
 - [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
-- [bitxor~]: (related to Max 5)
+- [count~]: (related to Max 4) 
+- [pong~]: (related to Max 5) + some bug fixes
+- [snapshot~]: (related to Max 4)
 - [deltaclip~]: (related to Max 4)
+- [bitxor~]: (related to Max 5)
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
-- [+=~]: (related to Max 5)
 - [minmax~]: (related to Max 5)
-- [count~]: (related to Max 4) 
-- [snapshot~]: (related to Max 4) 
+- [+=~]: (related to Max 5) - still needs more fixes  
 - [matrix~]: (related to Max 5) - still needs more fixes
 - [buffir~]: (related to Max 5) - still needs more fixes
 
