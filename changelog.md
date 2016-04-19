@@ -31,8 +31,6 @@
 > 16 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 => Complete updates:
-- [matrix~]: (related to Max 5) - still needs more fixes
-- [buffir~]: (related to Max 5) - still needs more fixes
 - [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
 - [pong~]: (related to Max 5) + some bug fixes
 - [scope~]: (related to Max 4) + some bug fixes - still needs more fixes
@@ -45,6 +43,8 @@
 - [minmax~]: (related to Max 5)
 - [count~]: (related to Max 4) 
 - [snapshot~]: (related to Max 4) 
+- [matrix~]: (related to Max 5) - still needs more fixes
+- [buffir~]: (related to Max 5) - still needs more fixes
 
 => Partial Updates:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
