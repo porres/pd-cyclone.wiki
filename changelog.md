@@ -37,12 +37,12 @@
 - [scope~]: (related to Max 4) + some bug fixes - still needs more fixes
 - [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
 - [pong~]: (related to Max 5) + some bug fixes
+- [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
 - [snapshot~]: (related to Max 4) - still inconsistent
 - [deltaclip~]: (related to Max 4)
 - [minmax~]: (related to Max 5) - still needs more fixes
 - [+=~]: (related to Max 5) - still needs more fixes  
 - [matrix~]: (related to Max 5) - still needs more fixes
-- [buffir~]: (related to Max 5) - still needs more fixes
 - [bitxor~]: (related to Max 5)
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
@@ -113,7 +113,6 @@
 Fixing updated objects:
 - Fixing matrix~
 - Fixing scope~
-- Fixing buffir~ (doesn't work in 64 bits)
 
 - making biquad~ as an external
 - making downsamp~ as an external
