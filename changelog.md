@@ -105,7 +105,7 @@
 
 > In progress:
 
-- add method messages for attributes when they can only be set via "attrui" (pong, pong~, round, round~, scope [dim], 
+- add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope [dim], 
 
 - finish updating cycle~
 - finish updating delay~
