@@ -107,6 +107,8 @@
 
 > In progress:
 
+FIX EQUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 - finish updating cycle~
