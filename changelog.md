@@ -51,7 +51,7 @@
 
 => Partial Updates:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
-- [cycle~]: (related to Max 5) added buffer_offset message from Max6
+- [cycle~]: (related to Max 5) reset on DSP, new and symmetric table, added buffer_offset/buff_sizeinsamps/setall messages from Max6
 
 --------------------
 
