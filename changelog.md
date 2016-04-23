@@ -124,12 +124,10 @@ Fixing updated objects:
 - 4 Remaining incompatible MSP objects: 
 ( play~ / record~ / average~ / wave~ )
 
-- remove thresh~ from old framework
-
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 - make gate~ and select~ objects
 
-- fix signal objects' inlets data types, avoid float input.
+- fix signal objects' inlets data types, avoid float input. At least new and updated ones. (deltaclip done)
 
 - make teeth~ as an external
 
