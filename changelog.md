@@ -116,10 +116,8 @@ Fixing updated objects:
 - Fixing matrix~
 - Fixing scope~
 
-- making biquad~ as an external
+- finish biquad~ as an external
 - making downsamp~ as an external
-
-- check xbendin2 & xbendout2
 
 > To Do:
 
@@ -133,4 +131,3 @@ Fixing updated objects:
 - fix signal objects' inlets data types, avoid float input. At least new and updated ones. (deltaclip done)
 
 - make teeth~ as an external
-
