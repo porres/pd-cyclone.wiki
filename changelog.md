@@ -128,6 +128,6 @@ Fixing updated objects:
 - make gate~ and select~ objects
 - make a pak object
 
-- fix signal objects' inlets data types, avoid float input. At least new and updated ones. (deltaclip done)
+- fix signal objects' inlets data types, avoid float input. At updated and new (nettles) ones.
 
 - make teeth~ as an external
