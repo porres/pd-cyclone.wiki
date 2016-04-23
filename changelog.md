@@ -125,9 +125,10 @@ Fixing updated objects:
 ( play~ / record~ / average~ / wave~ )
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
+
 - make gate~ and select~ objects
 - make a pak object
 
-- fix signal objects' inlets data types, avoid float input. At updated and new (nettles) ones.
+- fix signal objects' inlets data types, avoid float input. At updated and new (nettles - old too) ones.
 
 - make teeth~ as an external
