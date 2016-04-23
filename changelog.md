@@ -20,18 +20,17 @@
 
 --------------------
 
-> Fixes (7 Objects afected): 
+> Fixes (6 Objects afected): 
 - [train~] now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
 - [allpass~] default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
 - [comb~] default max delay to 10ms 
-- [record~] fixed sync output - restricting to 1, 2 or 4 channels in
 - [play~]  - restricting to 1, 2 or 4 channels out
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
 
 --------------------
 
-> 16 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 17 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 => Complete updates:
 - [count~]: (related to Max 4) - still needs more fixes  
@@ -49,9 +48,13 @@
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
 
+=> In Progress:
+- [cycle~]: (related to Max 5) reset on DSP, new and symmetric table, added buffer_offset/buff_sizeinsamps/setall messages from Max6
+- [record~]: adding attributes + fixed sync output; restricted to 1/2/4 channels
+
 => Partial Updates:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
-- [cycle~]: (related to Max 5) reset on DSP, new and symmetric table, added buffer_offset/buff_sizeinsamps/setall messages from Max6
+
 
 --------------------
 
@@ -112,7 +115,7 @@ FIX EQUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 - finish updating cycle~
-- finish updating delay~
+- finish updating record~
 
 Fixing updated objects:
 - Fixing matrix~
@@ -123,8 +126,8 @@ Fixing updated objects:
 
 > To Do:
 
-- 4 Remaining incompatible MSP objects: 
-( play~ / record~ / average~ / wave~ )
+- Remaining incompatible MSP objects: 
+play~ / average~ / wave~ / delay (max 6)
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
