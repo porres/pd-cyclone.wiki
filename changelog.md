@@ -114,11 +114,11 @@ FIX EQUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
-- finish updating cycle~
+- finish updating cycle~ (include attributes)
 - finish updating record~
 
 Fixing updated objects:
-- Fixing matrix~
+- Fixing matrix~ (list updating gain arg)
 - Fixing scope~
 
 - finish biquad~ as an external
