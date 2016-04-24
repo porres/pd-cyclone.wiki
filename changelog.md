@@ -107,8 +107,6 @@
 
 > In progress:
 
-FIX EQUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 - finish updating cycle~ (include attributes)
@@ -130,7 +128,8 @@ Fixing updated objects:
 - update other filters to 64 bits internal calculations
 
 - Remaining incompatible MSP objects: 
-play~ / average~ / wave~ / delay (max 6) / cycle~
+partial: delay (max 6) / cycle~ (add atributes)
+complete: play~ / average~ / wave~ / 
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
