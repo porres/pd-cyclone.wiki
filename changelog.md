@@ -33,27 +33,25 @@
 > 17 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 => Complete updates:
+- [snapshot~]: (related to Max 4)
+- [deltaclip~]: (related to Max 4)
 - [count~]: (related to Max 4) - still needs more fixes  
 - [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
 - [scope~]: (related to Max 4) + some bug fixes - still needs more fixes
 - [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
-- [snapshot~]: (related to Max 4) - still inconsistent
-- [deltaclip~]: (related to Max 4)
+- [record~]: (related to Max 5) Added attributes + fixed sync output; restricted to 1/2/4 channels
+- [matrix~]: (related to Max 5) + some fixes
 - [minmax~]: (related to Max 5) - still needs more fixes
-- [+=~]: (related to Max 5) - still needs more fixes  
-- [matrix~]: (related to Max 5) - still needs more fixes
+- [+=~]: (related to Max 5)  
 - [bitxor~]: (related to Max 5)
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
 
-=> In Progress:
-- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added buffer_offset/buff_sizeinsamps/setall messages from Max6 (still missing attributes).
-- [record~]: adding attributes + fixed sync output; restricted to 1/2/4 channels
-
 => Partial Updates:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
+- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages from Max6 (still missing attributes).
 
 --------------------
 
@@ -114,19 +112,25 @@ FIX EQUALS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 - finish updating cycle~ (include attributes)
-- finish updating record~
 
 Fixing updated objects:
 - Fixing matrix~ (list updating gain arg)
 - Fixing scope~
+- Fixing record~
 
 - finish biquad~ as an external
 - making downsamp~ as an external
 
 > To Do:
 
+- train~ to double precision phase
+
+- biquad~ to 64 bits
+
+- update other filters to 64 bits internal calculations
+
 - Remaining incompatible MSP objects: 
-play~ / average~ / wave~ / delay (max 6)
+play~ / average~ / wave~ / delay (max 6) / cycle~
 
 - Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
 
