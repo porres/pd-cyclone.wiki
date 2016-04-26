@@ -55,7 +55,8 @@
 
 --------------------
 
-> 14 New objects + help files (compatible to Max 7)
+> 15 New objects + help files (compatible to Max 7)
+- [downsamp~]
 - [acosh]
 - [asinh]
 - [atanh]
@@ -94,9 +95,8 @@
   
 --------------------
 
-> 3 new abstractions (to hopefully become compiled objects soon):
+> 2 new abstractions (to hopefully become compiled objects soon):
 - [biquad~]
-- [downsamp~]
 - [degrade~]
 
 --------------------
@@ -117,7 +117,6 @@ Fixing updated objects:
 - Fixing record~
 
 - finish biquad~ as an external
-- making downsamp~ as an external
 
 > To Do:
 
