@@ -55,8 +55,9 @@
 
 --------------------
 
-> 15 New objects + help files (compatible to Max 7)
+> 16 New objects + help files (compatible to Max 7)
 - [downsamp~]
+- [biquad~]
 - [acosh]
 - [asinh]
 - [atanh]
@@ -95,8 +96,7 @@
   
 --------------------
 
-> 2 new abstractions (to hopefully become compiled objects soon):
-- [biquad~]
+> 1 new abstraction (to hopefully be coded soon):
 - [degrade~]
 
 --------------------
@@ -116,13 +116,12 @@ Fixing updated objects:
 - Fixing scope~
 - Fixing record~
 
-- finish biquad~ as an external
+- "smooth" for biquad~ 
+- biquad~ to 64 bits
 
 > To Do:
 
 - train~ to double precision phase
-
-- biquad~ to 64 bits
 
 - update other filters to 64 bits internal calculations
 
@@ -136,5 +135,7 @@ complete: play~ / average~ / wave~ /
 - make a pak object
 
 - fix signal objects' inlets data types, avoid float input. At updated and new (nettles - old too) ones.
+
+- filtercoef~ abstraction
 
 - make teeth~ as an external
