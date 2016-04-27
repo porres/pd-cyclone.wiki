@@ -55,7 +55,7 @@
 
 --------------------
 
-> 16 New objects + help files (compatible to Max 7)
+> 17 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [acosh]
@@ -69,6 +69,7 @@
 - [round]
 - [round~]
 - [scale]
+- [scale~]
 - [trunc~]
 - [thresh~]
 - [pong]: (introduced in Max 6)
@@ -129,7 +130,7 @@ Fixing updated objects:
 partial: delay (max 6) / cycle~ (add atributes)
 complete: play~ / average~ / wave~ / 
 
-- Make [scale~] object using the code of scale as a basis: (Remove methods for main (left) inlet: remove methods for bang, list and float. Main inlet is only for signal input, others can accept signal and float (which is internally converted to signal).
+- [scale~] attribute
 
 - make gate~ and select~ objects
 - make a pak object
