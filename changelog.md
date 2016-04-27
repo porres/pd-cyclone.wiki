@@ -130,8 +130,6 @@ Fixing updated objects:
 partial: delay (max 6) / cycle~ (add atributes)
 complete: play~ / average~ / wave~ / 
 
-- [scale~] attribute
-
 - make gate~ and select~ objects
 - make a pak object
 
