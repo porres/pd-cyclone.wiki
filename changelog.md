@@ -42,6 +42,7 @@
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
 - [record~]: (related to Max 5) Added attributes + fixed sync output; restricted to 1/2/4 channels
+- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
 - [matrix~]: (related to Max 5) + some fixes
 - [minmax~]: (related to Max 5) - still needs more fixes
 - [+=~]: (related to Max 5)  
@@ -49,9 +50,8 @@
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
 
-=> Partial Updates:
+=> Partial Update:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
-- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages from Max6 (still missing attributes).
 
 --------------------
 
@@ -115,7 +115,8 @@
 Fixing updated objects:
 - Fixing matrix~ (list updating gain arg)
 - Fixing scope~
-- Fixing record~
+- Fixing record~ (append mode + table names)
+- Fixing cycle~ @buffer_sizeinsamps attribute
 
 - "smooth" for biquad~ 
 - biquad~ to 64 bits
@@ -127,7 +128,7 @@ Fixing updated objects:
 - update other filters to 64 bits internal calculations
 
 - Remaining incompatible MSP objects: 
-partial: delay (max 6) / cycle~ (add atributes)
+partial: delay (max 6)
 complete: play~ / average~ / wave~ / 
 
 - make gate~ and select~ objects
