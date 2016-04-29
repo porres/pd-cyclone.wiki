@@ -37,7 +37,7 @@
 - [deltaclip~]: (related to Max 4)
 - [count~]: (related to Max 4) - still needs more fixes  
 - [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
-- [scope~]: (related to Max 4) + some bug fixes - still needs more fixes
+- [scope~]: (related to Max 4) + some bug fixes (default values/crash in 64bits) - still needs more fixes
 - [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
@@ -109,8 +109,6 @@
 > In progress:
 
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
-
-- finish updating cycle~ (include attributes)
 
 Fixing updated objects:
 - Fixing matrix~ (list updating gain arg)
