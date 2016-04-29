@@ -112,7 +112,7 @@
 
 Fixing updated objects:
 - Fixing matrix~ (list updating gain arg)
-- Fixing scope~
+- Fixing scope~ (GUI freeze in XY mode)
 - Fixing record~ (append mode + table names)
 - Fixing cycle~ @buffer_sizeinsamps attribute
 
