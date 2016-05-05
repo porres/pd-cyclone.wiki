@@ -43,7 +43,7 @@
 - [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
-- [record~]: (related to Max 5) Added attributes + fixed sync output; restricted to 1/2/4 channels
+- [record~]: (related to Max 5) Added attributes + fixed sync output/reset message; restricted to 1/2/4 channels
 - [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
 - [matrix~]: (related to Max 5) + some fixes
 - [minmax~]: (related to Max 5) - still needs more fixes
