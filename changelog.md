@@ -127,9 +127,7 @@ Fixing updated objects:
 
 - update other filters to 64 bits internal calculations
 
-- Remaining incompatible MSP objects: 
-partial: delay (max 6)
-complete: play~ / average~ / wave~ / 
+- Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
 - make gate~ and select~ objects
 - make a pak object
