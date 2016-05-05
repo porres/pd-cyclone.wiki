@@ -116,7 +116,7 @@ Fixing updated objects:
 - Fixing matrix~ (list updating gain arg)
 - Fixing scope~ (GUI freeze in XY mode)
 - Fixing record~ (table names)
-- Fixing cycle~ @buffer_sizeinsamps attribute
+- Fixing cycle~ @buffer attribute
 
 - "smooth" for biquad~ 
 - biquad~ to 64 bits
