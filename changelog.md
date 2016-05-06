@@ -119,6 +119,7 @@ Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ (table names)
 - Fixing cycle~ @buffer attribute
+- Fixing count~ Second inlet value is retrigerring counter, work out some messages like stop and audio signal
 
 > To Do:
 
