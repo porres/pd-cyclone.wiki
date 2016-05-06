@@ -45,7 +45,7 @@
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
 - [record~]: (related to Max 5) Added attributes + bug fixes: output/reset/append/restricted to 1/2/4 channels
 - [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
-- [matrix~]: (related to Max 5) + some fixes
+- [matrix~]: (related to Max 5) + some fixes (list was updating gain arg)
 - [minmax~]: (related to Max 5) - still needs more fixes
 - [+=~]: (related to Max 5)  
 - [bitxor~]: (related to Max 5)
@@ -113,7 +113,6 @@
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 Fixing updated objects:
-- Fixing matrix~ (list updating gain arg)
 - Fixing scope~ (GUI freeze in XY mode)
 - Fixing record~ (table names)
 - Fixing cycle~ @buffer attribute
