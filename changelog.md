@@ -42,7 +42,7 @@
 - [count~]: (related to Max 4) - still needs more fixes  
 - [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
 - [scope~]: (related to Max 4) + some bug fixes (default values/crash in 64bits) - still needs more fixes
-- [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) & added stop/pause/resume
+- [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
 - [record~]: (related to Max 5) Added attributes + bug fixes: output/reset/append/restricted to 1/2/4 channels
