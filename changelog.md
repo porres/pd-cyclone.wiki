@@ -110,15 +110,15 @@
 
 > In progress:
 
+- "smooth" for biquad~ 
+- biquad~ to 64 bits
+
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
 Fixing updated objects:
 - Fixing scope~ (GUI freeze in XY mode)
 - Fixing record~ (table names)
 - Fixing cycle~ @buffer attribute
-
-- "smooth" for biquad~ 
-- biquad~ to 64 bits
 
 > To Do:
 
