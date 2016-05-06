@@ -20,7 +20,7 @@
 
 --------------------
 
-> Fixes (10 Objects afected): 
+> Fixes (11 Objects afected): 
 - [bitnot~] now float input sets mode
 - [bitshift~] now float input sets mode
 - [click~] max setable size to 256
@@ -29,6 +29,7 @@
 - [allpass~] default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
 - [comb~] default max delay to 10ms 
 - [play~]  - restricting to 1, 2 or 4 channels out
+- [spike~]  - added missing bang method
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
 
