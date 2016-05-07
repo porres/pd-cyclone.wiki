@@ -120,6 +120,8 @@
 
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
 
+- finish fixing slide~
+
 Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ (table names)
