@@ -20,7 +20,7 @@
 
 --------------------
 
-> Fixes (12 Objects afected): 
+> Fixes (13 Objects afected): 
 - [bitnot~] now float input sets mode
 - [bitshift~] now float input sets mode
 - [click~] max setable size to 256
@@ -31,6 +31,7 @@
 - [lookup~]  - max table size is array's size
 - [play~]  - restricting to 1, 2 or 4 channels out
 - [spike~]  - added missing bang method
+- [slide~] - added reset message method (more messages still missing)
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
 
