@@ -49,7 +49,7 @@
 - [pong~]: (related to Max 5) + some bug fixes
 - [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
 - [record~]: (related to Max 5) Added attributes + bug fixes: output/reset/append/restricted to 1/2/4 channels
-- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
+- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
 - [matrix~]: (related to Max 5) + some fixes (list was updating gain arg)
 - [minmax~]: (related to Max 5) - still needs more fixes
 - [+=~]: (related to Max 5)  
@@ -125,7 +125,7 @@
 Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ (table names)
-- Fixing cycle~ @buffer attribute
+- Fixing cycle~ fix buffer attribute/message attribute
 - Fixing count~ Second inlet value is retrigerring counter, work out some messages like stop and audio signal
 
 > To Do:
