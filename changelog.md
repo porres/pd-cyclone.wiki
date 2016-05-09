@@ -31,7 +31,7 @@
 - [lookup~]  - max table size is array's size
 - [play~]  - restricting to 1, 2 or 4 channels out
 - [spike~]  - added missing bang method
-- [slide~] - added reset message method (more messages still missing)
+- [slide~] - added reset/slide_up/slide_down message methods
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
 
