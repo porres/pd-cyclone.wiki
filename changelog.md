@@ -132,7 +132,7 @@ Fixing updated objects:
 - train~ to double precision phase
 - Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
-* new 
+new additions:
 - make gate~ and select~ objects
 - make a pak object
 - filtercoef~ abstraction
