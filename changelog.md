@@ -119,13 +119,10 @@ Objects that were relatively consistent with Max 5, now updated to Max 7:
 
 > In progress:
 
-Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ (table names)
 - Fixing cycle~ fix buffer attribute/message attribute
 - Fixing count~ Second inlet value is re-triggering counter, work out some messages like stop and audio signal
-
-> To Do:
 
 - "smooth" for biquad~  (biquad~ to 64 bits ?)
 - update other filters to 64 bits internal calculations
