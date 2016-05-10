@@ -31,7 +31,7 @@
 - [lookup~]  - max table size is array's size
 - [play~]  - restricting to 1, 2 or 4 channels out
 - [spike~]  - added missing bang method
-- [slide~] - added reset/slide_up/slide_down message methods
+- [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
 
@@ -119,8 +119,6 @@
 - biquad~ to 64 bits
 
 - add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
-
-- finish fixing slide~
 
 Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
