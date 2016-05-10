@@ -40,22 +40,26 @@
 > 17 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 => Complete updates:
-- [snapshot~]: (related to Max 4)
-- [deltaclip~]: (related to Max 4)
-- [count~]: (related to Max 4) - still needs more fixes  
-- [uzi]: (related to Max 4) + fixing the long time ever missing 2nd argument
-- [scope~]: (related to Max 4) + some bug fixes (default values/crash in 64bits) - still needs more fixes
-- [curve~]: (related to Max 4) + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
-- [pong~]: (related to Max 5) + some bug fixes
-- [buffir~]: (related to Max 5) + fixed weird behaviour on 64 bits
-- [record~]: (related to Max 5) Added attributes + bug fixes: output/reset/append/restricted to 1/2/4 channels
-- [cycle~]: (related to Max 5) - reset on DSP, new symmetric table 16k 64bits, added setall / buffer / buffer_offset / buff_sizeinsamps / messages/attributes from Max6 - fixed some bugs with wrapping through the table.
-- [matrix~]: (related to Max 5) + some fixes (list was updating gain arg)
-- [minmax~]: (related to Max 5) - still needs more fixes
-- [+=~]: (related to Max 5)  
-- [bitxor~]: (related to Max 5) - still needs more fixes
-- [trapezoid~]: (related to Max 5)
-- [triangle~]: (related to Max 5)
+ 
+Objects that were relatively consistent with Max 4, now updated to Max 7:
+- [deltaclip~]: 
+- [uzi]: + fixed the long time ever missing 2nd argument
+- [curve~]: + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
+- [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
+- [count~]: - still needs more fixes 
+- [snapshot~]: - still inconsistent with max (time format)
+
+Objects that were relatively consistent with Max 5, now updated to Max 7:
+- [+=~]:
+- [trapezoid~]:
+- [triangle~]:
+- [pong~]: + some bug fixes
+- [buffir~]: + fixed weird behaviour on 64 bits
+- [record~]: + bug fixes: output/reset/append/restricted to 1/2/4 channels
+- [cycle~]: + fixes: reset on DSP, symmetric costable & some bugs with wrapping through the table.
+- [matrix~]: + fixed list was updating gain arg 
+- [minmax~]: - still needs more fixes
+- [bitxor~]: - still needs more fixes
 
 => Partial Update:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
