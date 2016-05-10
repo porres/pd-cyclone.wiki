@@ -53,7 +53,7 @@
 - [matrix~]: (related to Max 5) + some fixes (list was updating gain arg)
 - [minmax~]: (related to Max 5) - still needs more fixes
 - [+=~]: (related to Max 5)  
-- [bitxor~]: (related to Max 5)
+- [bitxor~]: (related to Max 5) - still needs more fixes
 - [trapezoid~]: (related to Max 5)
 - [triangle~]: (related to Max 5)
 
