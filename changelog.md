@@ -119,30 +119,21 @@ Objects that were relatively consistent with Max 5, now updated to Max 7:
 
 > In progress:
 
-- "smooth" for biquad~ 
-- biquad~ to 64 bits
-
-- add inconsistencies in help files for method messages corresponding to attributes when they can only be set via "attrui" (scale, round, round~, pong, pong~, scope~, matrix~) 
-
 Fixing updated objects:
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ (table names)
 - Fixing cycle~ fix buffer attribute/message attribute
-- Fixing count~ Second inlet value is retrigerring counter, work out some messages like stop and audio signal
+- Fixing count~ Second inlet value is re-triggering counter, work out some messages like stop and audio signal
 
 > To Do:
 
-- train~ to double precision phase
-
+- "smooth" for biquad~  (biquad~ to 64 bits ?)
 - update other filters to 64 bits internal calculations
-
+- train~ to double precision phase
 - Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
+* new 
 - make gate~ and select~ objects
 - make a pak object
-
-- fix signal objects' inlets data types, avoid float input. At updated and new (nettles - old too) ones.
-
 - filtercoef~ abstraction
-
 - make teeth~ as an external
