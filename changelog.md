@@ -39,9 +39,9 @@
 
 > 17 Updated objects (now compatible to Max 7) and also eventually fixed:
 
-=> Complete updates:
+==> Complete updates:
  
-Objects that were relatively consistent with Max 4, now updated to Max 7:
+=> Objects that were relatively consistent with Max 4, now updated to Max 7:
 - [deltaclip~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
@@ -49,7 +49,7 @@ Objects that were relatively consistent with Max 4, now updated to Max 7:
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 
-Objects that were relatively consistent with Max 5, now updated to Max 7:
+=> Objects that were relatively consistent with Max 5, now updated to Max 7:
 - [+=~]:
 - [trapezoid~]:
 - [triangle~]:
@@ -61,7 +61,7 @@ Objects that were relatively consistent with Max 5, now updated to Max 7:
 - [minmax~]: - still needs more fixes
 - [bitxor~]: - still needs more fixes
 
-=> Partial Update:
+==> Partial Update:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
 
 --------------------
