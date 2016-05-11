@@ -54,16 +54,16 @@
 --------------------
 
 > Fixes (14 Objects afected): 
-- [!/] div by 0 is now 0
-- [bitnot~] now float input sets mode
-- [bitshift~] now float input sets mode
-- [click~] max setable size to 256
-- [cyclone/line~] max pair to 128
-- [train~] now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
-- [allpass~] default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
-- [comb~] default max delay to 10ms 
-- [lookup~]  - max table size is array's size
-- [play~]  - restricting to 1, 2 or 4 channels out
+- [!/] - div by 0 is now 0
+- [bitnot~] - now float input sets mode
+- [bitshift~] - now float input sets mode
+- [click~] - max setable size to 256
+- [cyclone/line~] - max pair to 128
+- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
+- [allpass~] - default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence)
+- [comb~] - default max delay to 10ms 
+- [lookup~] - max table size is array's size
+- [play~] - restricting to 1, 2 or 4 channels out
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
