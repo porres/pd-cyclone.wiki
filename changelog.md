@@ -15,14 +15,15 @@
 
 --------------------
 
-> 19 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 20 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Complete updates:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
 - [change~]: 
 - [deltaclip~]: 
-- [log~]: 
+- [log~]:
+- [spike]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
 - [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
@@ -61,7 +62,6 @@
 - [comb~] default max delay to 10ms 
 - [lookup~]  - max table size is array's size
 - [play~]  - restricting to 1, 2 or 4 channels out
-- [spike~]  - added missing bang method
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
