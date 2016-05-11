@@ -53,7 +53,8 @@
 
 --------------------
 
-> Fixes (13 Objects afected): 
+> Fixes (14 Objects afected): 
+- [!/] div by 0 is now 0
 - [bitnot~] now float input sets mode
 - [bitshift~] now float input sets mode
 - [click~] max setable size to 256
