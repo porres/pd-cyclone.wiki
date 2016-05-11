@@ -15,13 +15,14 @@
 
 --------------------
 
-> 18 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 19 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Complete updates:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
 - [change~]: 
 - [deltaclip~]: 
+- [log~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
 - [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
