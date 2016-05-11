@@ -26,7 +26,7 @@
 - [spike~]: 
 - [overdrive~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
-- [curve~]: + fixed factor (argument/3rd inlet) and max tuplets to 42 & added stop/pause/resume
+- [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
 - [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
