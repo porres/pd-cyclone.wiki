@@ -57,7 +57,7 @@
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet 
 - [bitnot~] - now float input sets mode
-- [rand~] - neg input becomes 0
+- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 - [bitshift~] - now float input sets mode
 - [click~] - max setable size to 256
 - [cyclone/line~] - max pair to 128
