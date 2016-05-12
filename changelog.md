@@ -53,7 +53,7 @@
 
 --------------------
 
-> Fixes (16 Objects afected): 
+> Fixes (15 Objects afected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet 
 - [bitnot~] - now float input sets mode
