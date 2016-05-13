@@ -53,8 +53,7 @@
 
 --------------------
 
-> Fixing proper input types for signal objects (55 objects affected): 
-==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ avg~ allpass~ comb~ abs~ acos~ acosh~ asin~ asinh~ atan~ atanh~ clip~ delay~ cosh~ cosx~ delta~ deltaclip~ edge~ kink~ log~ lores~ pink~ pow~ minmax~ phasewrap~ zerox~ sinh~ sinx~ reson~ rampsmooth~ peakamp~ spike~ tanh~ svf~ onepole~ vectral~ tanx~ bitand~ bitor~ bitxor~ frameaccum~ framedelta~ capture~ slide~ cartopol~ poltocar~
+> Fixing proper input types for signal objects (59 objects affected): (==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ abs~ acos~ acosh~ allpass~ asin~ asinh~ atan~ atanh~ avg~ bitand~ bitor~ bitxor~ buffir~ capture~ cartopol~ clip~ comb~ cosh~ cosx~ delay~ delta~ deltaclip~ edge~ frameaccum~ framedelta~ index~ kink~ log~ lookup~ lores~ minmax~ onepole~ peakamp~ phasewrap~ pink~ poltocar~ pow~ rampsmooth~ reson~ sinh~ sinx~ slide~ spike~ svf~ tanh~ tanx~ vectral~ wave~ zerox~)
 
 --------------------
 
