@@ -53,7 +53,12 @@
 
 --------------------
 
-> Fixes (15 Objects afected): 
+> Fixing proper input types for signal objects (55 objects affected): 
+==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ avg~ allpass~ comb~ abs~ acos~ acosh~ asin~ asinh~ atan~ atanh~ clip~ delay~ cosh~ cosx~ delta~ deltaclip~ edge~ kink~ log~ lores~ pink~ pow~ minmax~ phasewrap~ zerox~ sinh~ sinx~ reson~ rampsmooth~ peakamp~ spike~ tanh~ svf~ onepole~ vectral~ tanx~ bitand~ bitor~ bitxor~ frameaccum~ framedelta~ capture~ slide~ cartopol~ poltocar~
+
+--------------------
+
+> Assorted Fixes (15 Objects afected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet 
 - [bitnot~] - now float input sets mode
@@ -144,3 +149,7 @@ new additions:
 - make a pak object
 - filtercoef~ abstraction
 - make teeth~ as an external
+
+
+
+
