@@ -56,7 +56,7 @@
 
 --------------------
 
-> Assorted Fixes (15 Objects afected): 
+> Assorted Fixes (16 Objects afected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet 
 - [bitnot~] - now float input sets mode
@@ -69,6 +69,7 @@
 - [comb~] - default max delay to 10ms - allowing blowups
 - [lookup~] - max table size is array's size
 - [play~] - restricting to 1, 2 or 4 channels out
+- [wave~] - restricting to 1, 2 or 4 channels out
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
