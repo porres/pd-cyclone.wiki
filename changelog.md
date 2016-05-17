@@ -15,7 +15,7 @@
 
 --------------------
 
-> 22 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 26 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
@@ -30,6 +30,11 @@
 - [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
+- [atanh~]: *
+- [asin~]: *
+- [acos~]: *
+- [acosh~]: *
+ * earlier code sad it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check earlier versions of max so I'm gonna consider this was really checked before: thus this is an update and not a bug.
 
 => Objects that were relatively consistent with Max 5, now updated to Max 7:
 - [+=~]:
