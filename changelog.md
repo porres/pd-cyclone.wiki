@@ -75,7 +75,7 @@
 
 --------------------
 
-> 17 New objects + help files (compatible to Max 7)
+> 18 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [acosh]
@@ -93,6 +93,7 @@
 - [trunc~]
 - [thresh~]
 - [pong]: (introduced in Max 6)
+- [bitsafe~]: (introduced in Max 6)
 
 --------------------
 
@@ -147,7 +148,6 @@ new additions:
 - make a pak object
 - filtercoef~ abstraction
 - make teeth~ as an external
-
 
 
 
