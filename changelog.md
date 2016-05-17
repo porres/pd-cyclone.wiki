@@ -2,7 +2,7 @@
 
 **About the update:**
 
-- Besides bug fixing, in this unreleased update that we are still currently working on, the main focus is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in the current version of Max (Max 7).
+- In this unreleased update that we are still currently working on, the main focus - Besides bug fixes - is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max (Max 5 to 7).
 
 - We are also completely rewriting the documentation and scrutinously hunting bugs.
 
@@ -15,9 +15,9 @@
 
 --------------------
 
-> 21 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 22 Updated objects (now compatible to Max 7) and also eventually fixed:
 
-==> Complete updates:
+==> Completely updated:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
 - [change~]: 
@@ -42,8 +42,9 @@
 - [matrix~]: + fixed list was updating gain arg 
 - [minmax~]: - still needs more fixes
 - [bitxor~]: - still needs more fixes
+- [bitshift~] - now float input sets mode
 
-==> Partial Update:
+==> Partially Updated:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
 
 --------------------
@@ -56,12 +57,10 @@
 
 --------------------
 
-> Assorted Fixes (16 Objects afected): 
+> Assorted Fixes (16 Objects affected): 
 - [!/] - div by 0 is now 0
-- [kink~] - fixed restrains for argument and signal input on 2nd inlet 
-- [bitnot~] - now float input sets mode
+- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
-- [bitshift~] - now float input sets mode
 - [click~] - max setable size to 256
 - [cyclone/line~] - max pair to 128
 - [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width == 1 - also fixed the way phase onset actually works.
