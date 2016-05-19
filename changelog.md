@@ -136,6 +136,8 @@
 
 > In progress:
 
+- cyclone lib warning with version and stuff
+
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
