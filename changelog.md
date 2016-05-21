@@ -34,7 +34,7 @@
 - [asin~]: *
 - [acos~]: *
 - [acosh~]: *
- * * earlier code sad it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check earlier versions of max so I'm gonna consider this was really checked before: thus this is an update and not a bug.
+ * * earlier code sad it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check versions earlier than 5 of max so I'm gonna consider this was really checked before: thus this is an update and not a bug - but there's a good chance it just might have been an actual bug.
 
 => Objects that were relatively consistent with Max 5, now updated to Max 7:
 - [+=~]:
