@@ -30,6 +30,7 @@
 - [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
+- [bitshift~] - now float input sets mode _ still needs more fixes
 - [atanh~]: *
 - [asin~]: *
 - [acos~]: *
@@ -47,7 +48,6 @@
 - [matrix~]: + fixed list was updating gain arg 
 - [minmax~]: - still needs more fixes
 - [bitxor~]: - still needs more fixes
-- [bitshift~] - now float input sets mode
 
 ==> Partially Updated:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
