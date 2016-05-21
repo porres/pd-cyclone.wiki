@@ -99,8 +99,9 @@
 - [scale~]
 - [trunc~]
 - [thresh~]
+- [bitsafe~]: (checked, existed in Max 5, though not documented)
 - [pong]: (introduced in Max 6)
-- [bitsafe~]: (introduced in Max 6)
+
 
 --------------------
 
