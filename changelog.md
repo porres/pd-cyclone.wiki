@@ -82,7 +82,7 @@
 
 --------------------
 
-> 18 New objects + help files (compatible to Max 7)
+> 19 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [acosh]
@@ -93,6 +93,7 @@
 - [dbtoa] 
 - [dbtoa~] 
 - [loadmess]
+- [pak]
 - [round]
 - [round~]
 - [scale]
