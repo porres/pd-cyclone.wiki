@@ -157,7 +157,6 @@
 
 new additions:
 - make gate~ and select~ objects
-- make a pak object
 - filtercoef~ abstraction
 - make teeth~ as an external
 
