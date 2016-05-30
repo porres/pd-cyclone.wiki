@@ -82,9 +82,10 @@
 
 --------------------
 
-> 19 New objects + help files (compatible to Max 7)
+> 20 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
+- [bitsafe~]: (checked, existed in Max 5, though not documented)
 - [acosh]
 - [asinh]
 - [atanh]
@@ -92,6 +93,7 @@
 - [atodb~]
 - [dbtoa] 
 - [dbtoa~] 
+- [join]
 - [loadmess]
 - [pak]
 - [round]
@@ -100,7 +102,6 @@
 - [scale~]
 - [trunc~]
 - [thresh~]
-- [bitsafe~]: (checked, existed in Max 5, though not documented)
 - [pong]: (introduced in Max 6)
 
 
