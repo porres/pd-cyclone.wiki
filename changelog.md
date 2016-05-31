@@ -62,6 +62,10 @@
 
 --------------------
 
+> Fixing bitwise operators to work on pd 64 bits [5 objects affected]: (bitand~ bitor~ bitxor~ bitshift~ bitnot~)
+
+--------------------
+
 > Assorted Fixes (18 Objects affected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
