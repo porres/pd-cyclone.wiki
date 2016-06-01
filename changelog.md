@@ -86,7 +86,7 @@
 
 --------------------
 
-> 21 New objects + help files (compatible to Max 7)
+> 22 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (checked, existed in Max 5, though not documented)
@@ -97,6 +97,7 @@
 - [atodb~]
 - [dbtoa] 
 - [dbtoa~] 
+- [degrade~]
 - [join]
 - [loadmess]
 - [pak]
@@ -133,11 +134,6 @@
   
 --------------------
 
-> 1 new abstraction (to hopefully be coded soon):
-- [degrade~]
-
---------------------
-
 > New redesigned [output~] abstraction
 
 --------------------
@@ -154,6 +150,8 @@
 - Fixing bitxor~ mode 0 & 3 2nd inlet sig input | big or small for modes? | 1st arg not working if data connected to inlet at object creation! É como se fosse um signal (0) e mesmo desconectado continua signal (0).
 - Fixing minmax~ (something)
 - fix line~ and curve~
+
+- fix degrade args
 
 - "smooth" for biquad~  (biquad~ to 64 bits ?)
 - update other filters to 64 bits internal calculations
