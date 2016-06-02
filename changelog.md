@@ -86,7 +86,7 @@
 
 --------------------
 
-> 22 New objects + help files (compatible to Max 7)
+> 23 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (checked, existed in Max 5, though not documented)
@@ -98,6 +98,7 @@
 - [dbtoa] 
 - [dbtoa~] 
 - [degrade~]
+- [gate~]
 - [join]
 - [loadmess]
 - [pak]
