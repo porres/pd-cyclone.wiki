@@ -86,7 +86,7 @@
 
 --------------------
 
-> 23 New objects + help files (compatible to Max 7)
+> 24 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (checked, existed in Max 5, though not documented)
@@ -95,6 +95,7 @@
 - [atanh]
 - [atodb]
 - [atodb~]
+- [cross~]
 - [dbtoa] 
 - [dbtoa~] 
 - [degrade~]
@@ -160,9 +161,5 @@
 - Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
 new additions:
-- make gate~ and select~ objects
 - filtercoef~ abstraction
 - make teeth~ as an external
-
-
-
