@@ -138,6 +138,7 @@
 --------------------
 
 > New redesigned [output~] abstraction
+
 --------------------
 1 new abstraction
 
@@ -166,5 +167,4 @@
 - Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
 new additions:
-- filtercoef~ abstraction
 - make teeth~ as an external
