@@ -163,7 +163,7 @@
 - "smooth" for biquad~  (biquad~ to 64 bits ?)
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
-- Remaining 4 incompatible to MSP 7 objects: delay~ / play~ / average~ / wave~ / 
+- Remaining 4 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~ / wave~ / 
 
 new additions:
 - make teeth~ as an external
