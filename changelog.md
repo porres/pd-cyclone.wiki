@@ -86,7 +86,7 @@
 
 --------------------
 
-> 24 New objects + help files (compatible to Max 7)
+> 25 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (checked, existed in Max 5, though not documented)
@@ -103,6 +103,7 @@
 - [join]
 - [loadmess]
 - [pak]
+- [phaseshift~]
 - [round]
 - [round~]
 - [scale]
@@ -140,7 +141,7 @@
 --------------------
 1 new abstraction
 
->[phaseshift~]
+>[filtercoef~]
 
 --------------------
 
