@@ -148,14 +148,13 @@
 
 > In progress:
 
-- cyclone lib warning with version and stuff
+- filtercoeff~ object
 
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
 - Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ reset stops recording || if loop is on and recording is on, recording should restart even if it had stopped |  table names
 - Fixing count~ Second inlet value is re-triggering counter, work out some messages like stop and audio signal
-- Fixing bitxor~ mode 0 & 3 2nd inlet sig input | big or small for modes? | 1st arg not working if data connected to inlet at object creation! É como se fosse um signal (0) e mesmo desconectado continua signal (0).
 - Fixing minmax~ (something)
 - fix line~ and curve~
 
