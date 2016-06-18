@@ -15,7 +15,7 @@
 
 --------------------
 
-> 26 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 27 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
@@ -48,6 +48,7 @@
 - [matrix~]: + fixed list was updating gain arg 
 - [minmax~]: - still needs more fixes
 - [bitxor~]: - still needs more fixes
+- [wave~]: + fixes: restricted to 1/2/4 channels
 
 ==> Partially Updated:
 - [delay~]: (related to Max 4) added maxsize message from Max 5
@@ -66,7 +67,7 @@
 
 --------------------
 
-> Assorted Fixes (18 Objects affected): 
+> Assorted Fixes (17 Objects affected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
@@ -77,7 +78,6 @@
 - [comb~] - default max delay to 10ms - allowing blowups
 - [lookup~] - max table size is array's size
 - [play~] - restricting to 1, 2 or 4 channels out
-- [wave~] - restricting to 1, 2 or 4 channels out
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
@@ -86,10 +86,11 @@
 
 --------------------
 
-> 25 New objects + help files (compatible to Max 7)
+> 26 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (checked, existed in Max 5, though not documented)
+- [cascade~]: still incomplete
 - [acosh]
 - [asinh]
 - [atanh]
@@ -161,9 +162,10 @@
 - fix degrade args
 
 - "smooth" for biquad~  (biquad~ to 64 bits ?)
+- complete cascade~
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
-- Remaining 4 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~ / wave~ / 
+- Remaining 3 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~
 
 new additions:
 - make teeth~ as an external
