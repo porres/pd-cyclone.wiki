@@ -149,7 +149,10 @@
 
 > In progress:
 
-- filtercoeff~ object
+- finish filtercoeff~
+- finish cascade~
+- finish wave~
+- fix degrade args
 
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
@@ -159,10 +162,7 @@
 - Fixing minmax~ (something)
 - fix line~ and curve~
 
-- fix degrade args
-
 - "smooth" for biquad~  (biquad~ to 64 bits ?)
-- complete cascade~
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
 - Remaining 3 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~
