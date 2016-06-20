@@ -86,10 +86,10 @@
 
 --------------------
 
-> 26 New objects + help files (compatible to Max 7)
+> 27 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
-- [bitsafe~]: (checked, existed in Max 5, though not documented)
+- [bitsafe~]: (was in Max 5, though not documented)
 - [cascade~]: still incomplete
 - [acosh]
 - [asinh]
@@ -100,6 +100,7 @@
 - [dbtoa] 
 - [dbtoa~] 
 - [degrade~]
+- [filtercoeff~]: still incomplete
 - [gate~]
 - [join]
 - [loadmess]
@@ -113,7 +114,6 @@
 - [trunc~]
 - [thresh~]
 - [pong]: (introduced in Max 6)
-
 
 --------------------
 
@@ -143,7 +143,7 @@
 --------------------
 1 new abstraction
 
->[filtercoef~]
+> [freqshift~]
 
 --------------------
 
