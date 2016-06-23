@@ -86,7 +86,7 @@
 
 --------------------
 
-> 29 New objects + help files (compatible to Max 7)
+> 32 New objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (was in Max 5, though not documented)
@@ -116,6 +116,11 @@
 - [trunc~]
 - [thresh~]
 - [pong]: (introduced in Max 6)
+
+Abstractions:
+- rect~
+- saw~
+- tri~
 
 --------------------
 
