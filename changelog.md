@@ -27,7 +27,7 @@
 - [overdrive~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
-- [scope~]: + some bug fixes (default values/crash in 64bits) - still needs more fixes
+- [scope~]: + some several bug fixes (like default values; crash/freeze in 64bits) - still needs more fixes
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [bitshift~] - now float input sets mode _ still needs more fixes
@@ -158,7 +158,6 @@
 
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
-- Fixing scope~ (introduced issue of GUI freezing in XY mode)
 - Fixing record~ reset stops recording || if loop is on and recording is on, recording should restart even if it had stopped |  table names
 - Fixing count~ Second inlet value is re-triggering counter, work out some messages like stop and audio signal
 - Fixing minmax~ (something)
