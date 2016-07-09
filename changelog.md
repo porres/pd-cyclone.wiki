@@ -27,7 +27,7 @@
 - [overdrive~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
-- [scope~]: + some several bug fixes (like default values; crash/freeze in 64bits) - still needs more fixes
+- [scope~]: + some several bug fixes (like many default values; x/y mode: crash/freeze in 64bits and lines instead of points) - still needs more fixes
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [bitshift~] - now float input sets mode _ still needs more fixes
