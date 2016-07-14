@@ -27,7 +27,7 @@
 - [overdrive~]: 
 - [uzi]: + fixed the long time ever missing 2nd argument
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
-- [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only) - still needs a properties windows, a drawstyle mode, and a resizing fix to all corners.
+- [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only) - still needs a properties windows, a drawstyle mode, and a resizing fix to all corners as in max 7.
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [bitshift~] - now float input sets mode _ still needs more fixes
