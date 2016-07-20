@@ -15,11 +15,12 @@
 
 --------------------
 
-> 27 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 28 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
+- [anal]: 
 - [change~]: 
 - [deltaclip~]: 
 - [log~]:
