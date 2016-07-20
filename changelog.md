@@ -2,10 +2,7 @@
 
 **About the update:**
 
-- In this unreleased update that we are still currently working on, the main focus - Besides bug fixes - is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max (Max 5 to 7).
-
-- We are also completely rewriting the documentation and scrutinously hunting bugs.
-
+- A scrutinous bug hunt is on, and the ones we can't fix now will be listed for the future. We are also checking for updates. In fact, the main focus - Besides bug fixes - is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max (Max 5 to 7).
 
                    ** Find below some things that have already changed **
 
@@ -152,6 +149,8 @@
 
 > In progress:
 
+- Rewriting the whole documentation
+
 - finish filtercoeff~
 - finish cascade~
 - finish wave~
@@ -170,5 +169,5 @@
 - hilbert~ to 6th order and cycle's sinusoid
 - Remaining 3 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~
 
-new additions:
 - make teeth~ as an external
+- make rect~ / tri~ and saw~ as externals
