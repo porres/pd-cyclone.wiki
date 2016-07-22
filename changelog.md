@@ -65,7 +65,7 @@
 
 --------------------
 
-> Assorted Fixes (17 Objects affected): 
+> Assorted Fixes (18 Objects affected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
@@ -76,6 +76,7 @@
 - [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
 - [lookup~] - max table size is array's size
 - [play~] - restricting to 1, 2 or 4 channels out
+- [append] - fixed useless inlet bug
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
 - [mstosamps~] - float input now reflects on signal output
