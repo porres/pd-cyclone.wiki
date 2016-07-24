@@ -12,7 +12,7 @@
 
 --------------------
 
-> 28 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 30 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
@@ -29,10 +29,13 @@
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [bitshift~] - now float input sets mode _ still needs more fixes
-- [atanh~]: *
-- [asin~]: *
-- [acos~]: *
-- [acosh~]: *
+- [trough]*
+- [peak]* 
+* fixed the argument: initially thought as a bug, but seems that indeed there were no arguments in Max 4! So this is an update...
+- [atanh~]: **
+- [asin~]: **
+- [acos~]: **
+- [acosh~]: **
  * * earlier code said it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check versions earlier than 5 of max so I'm gonna consider this was really checked before: thus this is an update and not a bug - but there's a good chance it just might have been an actual bug.
 
 => Objects that were relatively consistent with Max 5, now updated to Max 7:
@@ -65,7 +68,7 @@
 
 --------------------
 
-> Assorted Fixes (19 Objects affected): 
+> Assorted Fixes (18 Objects affected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
@@ -82,7 +85,6 @@
 - [mstosamps~] - float input now reflects on signal output
 - [asin] - removed protection against nan (was unchecked)
 - [acos] - removed protection against nan (was unchecked)
-- [trough] - unclear if arguments did update initial value in Max 4, probably a documentation error, one way or another, the argument and initial value wasn't correct or working at all...
 
 --------------------
 
