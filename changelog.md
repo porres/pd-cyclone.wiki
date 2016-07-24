@@ -65,7 +65,7 @@
 
 --------------------
 
-> Assorted Fixes (18 Objects affected): 
+> Assorted Fixes (19 Objects affected): 
 - [!/] - div by 0 is now 0
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
@@ -82,6 +82,7 @@
 - [mstosamps~] - float input now reflects on signal output
 - [asin] - removed protection against nan (was unchecked)
 - [acos] - removed protection against nan (was unchecked)
+- [trough] - unclear if arguments did update initial value in Max 4, probably a documentation error, one way or another, the argument and initial value wasn't correct or working at all...
 
 --------------------
 
