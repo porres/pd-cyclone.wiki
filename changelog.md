@@ -12,7 +12,7 @@
 
 --------------------
 
-> 30 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 31 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
@@ -29,6 +29,7 @@
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [bitshift~] - now float input sets mode _ still needs more fixes
+- [decode]
 - [trough]*
 - [peak]* 
 * fixed the argument: initially thought as a bug, but seems that indeed there were no arguments in Max 4! So this is an update...
