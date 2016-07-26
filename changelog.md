@@ -12,12 +12,11 @@
 
 --------------------
 
-> 33 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 32 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
-- [anal]: 
 - [change~]: 
 - [deltaclip~]: 
 - [log~]:
@@ -71,8 +70,9 @@
 
 --------------------
 
-> Assorted Fixes (18 Objects affected): 
+> Assorted Fixes (19 Objects affected): 
 - [!/] - div by 0 is now 0
+- [anal] - Max size to 16384
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 - [click~] - max setable size to 256
