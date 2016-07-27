@@ -122,10 +122,11 @@
 - [thresh~]
 - [pong]: (introduced in Max 6)
 
-> 3 New abstractions
+> 4 New abstractions
 - [rect~]
 - [saw~]
 - [tri~]
+- [number~]
 
 --------------------
 
