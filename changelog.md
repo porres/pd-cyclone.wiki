@@ -8,7 +8,7 @@
 
 --------------------
 
-> Changed version from 0.2beta1 to 0.3-beta-1
+> Changed version from 0.2beta1 to 0.3-beta-0
 
 --------------------
 
@@ -58,7 +58,7 @@
 
 --------------------
 
-> Name changes to lowcase and nameclash avoiding [19 Objects affected]: (line~ scope~ uzi borax bucket decode histo peak trough clip abs~ log~ pow~ clip~ snapshot~ table mousestate togedge append)
+> Name changes to lowcase and avoiding nameclash  [19 Objects affected]: (line~ scope~ uzi borax bucket decode histo peak trough clip abs~ log~ pow~ clip~ snapshot~ table mousestate togedge append)
 
 --------------------
 
