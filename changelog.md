@@ -91,7 +91,7 @@
 
 --------------------
 
-> 29 New objects + help files (compatible to Max 7)
+> 29 New coded/compiled objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (was in Max 5, though not documented)
