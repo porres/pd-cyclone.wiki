@@ -1,4 +1,4 @@
-#Cyclone 0.3-beta-1 changelog:
+#Cyclone 0.3-beta-0 changelog:
 
 **About the update:**
 
