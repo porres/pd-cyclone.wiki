@@ -70,7 +70,7 @@
 
 --------------------
 
-> Assorted Fixes (19 Objects affected): 
+> Assorted Fixes (20 Objects affected): 
 - [!/] - div by 0 is now 0
 - [anal] - Max size to 16384
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
@@ -81,6 +81,7 @@
 - [allpass~] - default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence) -allow blow ups
 - [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
 - [lookup~] - max table size is array's size
+- [onepole~] default args
 - [play~] - restricting to 1, 2 or 4 channels out
 - [append] - fixed useless inlet bug
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
