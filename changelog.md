@@ -12,7 +12,7 @@
 
 --------------------
 
-> 32 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 33 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
@@ -22,6 +22,7 @@
 - [log~]:
 - [spike~]: 
 - [overdrive~]: 
+- [funnel] + fixed the bang method
 - [uzi]: + fixed the ever missing 2nd argument & default arg
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
 - [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle and more). Also Added a properties windows!
