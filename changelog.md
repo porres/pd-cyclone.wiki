@@ -173,7 +173,7 @@
 - Fixing minmax~ (something)
 - fix line~ and curve~
 
-- "smooth" for biquad~  (biquad~ to 64 bits ?)
+- "smooth" for biquad~  (biquad~ to 64 bits ?) - denormals / bigsmall (check others too)
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
 - hilbert~ to 6th order and cycle's sinusoid
