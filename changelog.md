@@ -65,9 +65,9 @@
 
 FIXES:
 
-> Name changes to lowcase and avoiding nameclash  [19 Objects affected]: (line~ scope~ uzi borax bucket decode histo peak trough clip abs~ log~ pow~ clip~ snapshot~ table mousestate togedge append)
+- Name changes to lowcase and avoiding nameclash  [19 Objects affected]: (line~ scope~ uzi borax bucket decode histo peak trough clip abs~ log~ pow~ clip~ snapshot~ table mousestate togedge append)
 
-> Fixing proper input types for signal objects [59 objects affected]: (==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ abs~ acos~ acosh~ allpass~ asin~ asinh~ atan~ atanh~ avg~ bitand~ bitor~ bitxor~ buffir~ capture~ cartopol~ clip~ comb~ cosh~ cosx~ delay~ delta~ deltaclip~ edge~ frameaccum~ framedelta~ index~ kink~ log~ lookup~ lores~ minmax~ onepole~ peakamp~ phasewrap~ pink~ poltocar~ pow~ rampsmooth~ reson~ sinh~ sinx~ slide~ spike~ svf~ tanh~ tanx~ vectral~ wave~ zerox~)
+- Fixing proper input types for signal objects [59 objects affected]: (==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ abs~ acos~ acosh~ allpass~ asin~ asinh~ atan~ atanh~ avg~ bitand~ bitor~ bitxor~ buffir~ capture~ cartopol~ clip~ comb~ cosh~ cosx~ delay~ delta~ deltaclip~ edge~ frameaccum~ framedelta~ index~ kink~ log~ lookup~ lores~ minmax~ onepole~ peakamp~ phasewrap~ pink~ poltocar~ pow~ rampsmooth~ reson~ sinh~ sinx~ slide~ spike~ svf~ tanh~ tanx~ vectral~ wave~ zerox~)
 
 > Assorted Fixes (20 Objects affected): 
 - [!/] - div by 0 is now 0
