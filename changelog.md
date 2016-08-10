@@ -135,14 +135,6 @@
 - [thresh~]
 - [pong]: (introduced in Max 6)
 
-> 4 New abstractions
-- [rect~]
-- [saw~]
-- [tri~]
-- [number~]
-
---------------------
-
 > 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
 - [rimuns] equivalent to [!-]
 - [rimuns~] equivalent to [!-~]
@@ -156,6 +148,12 @@
 - [greaterthaneq~] equivalent to [>=~]
 - [lessthan~] equivalent to [<~]
 - [lessthaneq~] equivalent to [<=~]
+
+> 4 New abstractions
+- [rect~]
+- [saw~]
+- [tri~]
+- [number~]
   
 --------------------
 
