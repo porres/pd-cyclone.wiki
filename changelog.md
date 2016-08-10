@@ -93,6 +93,17 @@
 
 --------------------
 
+> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects. These are: 
+- [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+
+--------------------
+
+> New redesigned [output~] abstraction
+
+--------------------
+
+45 New objects, including:
+
 > 29 New coded/compiled objects + help files (compatible to Max 7)
 - [downsamp~]
 - [biquad~]
@@ -132,11 +143,6 @@
 
 --------------------
 
-> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects. These are: 
-- [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
-
---------------------
-
 > 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
 - [rimuns] equivalent to [!-]
 - [rimuns~] equivalent to [!-~]
@@ -151,10 +157,6 @@
 - [lessthan~] equivalent to [<~]
 - [lessthaneq~] equivalent to [<=~]
   
---------------------
-
-> New redesigned [output~] abstraction
-
 --------------------
 
 > In progress:
