@@ -12,11 +12,16 @@
 
 --------------------
 
-> 33 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 36 Updated objects (now compatible to Max 7) and also eventually fixed:
 
 ==> Completely updated:
  
 => Objects that were relatively consistent with Max 4, now updated to Max 7:
+
+- [bitand~]: + fixes for 64 bits & fixing the secondary inlet behaviour
+- [bitor~]: + fixes for 64 bit & fixing the secondary inlet behaviour
+- [bitnot~]: + fixes for 64 bits
+- [bitshift~]: + fixes for 64 bits
 - [change~]: 
 - [deltaclip~]: 
 - [log~]:
@@ -28,7 +33,6 @@
 - [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle and more). Also Added a properties windows!
 - [count~]: - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
-- [bitshift~] - now float input sets mode _ still needs more fixes
 - [decode]
 - [cartopol]
 - [poltocar]
@@ -51,7 +55,7 @@
 - [cycle~]: + fixes: reset on DSP, symmetric costable & some bugs with wrapping through the table.
 - [matrix~]: + fixed list was updating gain arg 
 - [minmax~]: - still needs more fixes
-- [bitxor~]: - still needs more fixes
+- [bitxor~]: + fixes for 64 bits & fixing the secondary inlet behaviour
 - [wave~]: + fixes: restricted to 1/2/4 channels
 
 ==> Partially Updated:
@@ -64,10 +68,6 @@
 --------------------
 
 > Fixing proper input types for signal objects [59 objects affected]: (==~ !=~ <~ <=~ >~ >=~ !-~ !/~ %~ +=~ abs~ acos~ acosh~ allpass~ asin~ asinh~ atan~ atanh~ avg~ bitand~ bitor~ bitxor~ buffir~ capture~ cartopol~ clip~ comb~ cosh~ cosx~ delay~ delta~ deltaclip~ edge~ frameaccum~ framedelta~ index~ kink~ log~ lookup~ lores~ minmax~ onepole~ peakamp~ phasewrap~ pink~ poltocar~ pow~ rampsmooth~ reson~ sinh~ sinx~ slide~ spike~ svf~ tanh~ tanx~ vectral~ wave~ zerox~)
-
---------------------
-
-> Fixing bitwise operators to work on pd 64 bits [5 objects affected]: (bitand~ bitor~ bitxor~ bitshift~ bitnot~)
 
 --------------------
 
