@@ -2,7 +2,7 @@
 
 **About the update:**
 
-- A scrutinous bug hunt is on, and the ones we can't fix now will be listed for the future. We are also checking for updates. In fact, the main focus - Besides bug fixes - is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max (Max 5 to 7).
+- The main focus in the upcoming release is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max (from Max 5 to Max 7.2.4). Nevertheless, a scrutinous bug hunt is on for all objects, and the ones we can't fix now will be listed for handling next.
 
                    ** Find below some things that have already changed **
 
