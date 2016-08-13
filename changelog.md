@@ -34,7 +34,7 @@
 - [uzi]: + fixed the ever missing 2nd argument & default arg
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
 - [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle and more). Also Added a properties windows!
-- [count~]: - still needs more fixes 
+- [count~]: + fixed the min message - still needs more fixes 
 - [snapshot~]: - still inconsistent with max (time format)
 - [decode]
 - [cartopol]
