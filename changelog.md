@@ -74,9 +74,11 @@ FIXES:
 - Fixing proper input types for signal objects [59 objects affected]: 
 > ==~ / !=~ / <~ / <=~ / >~ / >=~ / !-~ / !/~ / %~ / +=~ / abs~ / acos~ / acosh~ / allpass~ / asin~ / asinh~ / atan~ / atanh~ / avg~ / bitand~ / bitor~ / bitxor~ / buffir~ / capture~ / cartopol~ / clip~ / comb~ / cosh~ / cosx~ / delay~ / delta~ / deltaclip~ / edge~ / frameaccum~ / framedelta~ / index~ / kink~ / log~ / lookup~ / lores~ / minmax~ / onepole~ / peakamp~ / phasewrap~ / pink~ / poltocar~ / pow~ / rampsmooth~ / reson~ / sinh~ / sinx~ / slide~ / spike~ / svf~ / tanh~ / tanx~ / vectral~ / wave~ / zerox~
 
-- Assorted Fixes (20 Objects affected): 
+- Assorted Fixes (22 Objects affected): 
 
 > - [!/] - div by 0 is now 0
+- [cartopol~] - fixed the behaviour for no input for 1st inlet
+- [poltocar~] - fixed the behaviour for no input for 1st inlet
 - [anal] - Max size to 16384
 - [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 - [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
