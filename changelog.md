@@ -29,7 +29,7 @@
 - [log~]:
 - [spike~]: 
 - [overdrive~]: 
-- [mtr]:
+- [mtr] + still needs to fix the anything inputs
 - [funnel] + fixed the bang method
 - [uzi]: + fixed the ever missing 2nd argument & default arg
 - [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
@@ -57,7 +57,7 @@
 - [record~]: + bug fixes: output/reset/append/restricted to 1/2/4 channels
 - [cycle~]: + fixes: reset on DSP, symmetric costable & some bugs with wrapping through the table.
 - [matrix~]: + fixed list was updating gain arg 
-- [minmax~]: - still needs more fixes
+- [minmax~]: + fixed the way it is reset
 - [bitxor~]: + fixes for 64 bits & fixing the secondary inlet behaviour
 - [wave~]: + fixes: restricted to 1/2/4 channels
 
