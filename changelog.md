@@ -57,7 +57,7 @@
 - [record~]: + bug fixes: output/reset/append/restricted to 1/2/4 channels
 - [cycle~]: + fixes: reset on DSP, symmetric costable & some bugs with wrapping through the table.
 - [matrix~]: + fixed list was updating gain arg 
-- [minmax~]: + fixed the way it is reset
+- [minmax~]: + fixed the way it is reset and no signal input behaviour
 - [bitxor~]: + fixes for 64 bits & fixing the secondary inlet behaviour
 - [wave~]: + fixes: restricted to 1/2/4 channels
 
