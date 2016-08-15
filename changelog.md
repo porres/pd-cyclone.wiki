@@ -14,9 +14,31 @@
 
 --------------------
 
+> New redesigned [output~] abstraction
+
+--------------------
+
+> restoring the cyclone library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects, which are: - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+
+--------------------
+
 45 New objects, including:
 
-> 29 New coded/compiled objects + help files (compatible to Max 7)
+> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
+- [rimuns] equivalent to [!-]
+- [rimuns~] equivalent to [!-~]
+- [rdiv] equivalent to [!/]
+- [rdiv~] equivalent to [!/~]
+- [notequals~] equivalent to [!=~]
+- [modulo~] equivalent to [%~]
+- [plusequals~] equivalent to [+=~]
+- [equals~] equivalent to [==~]
+- [greaterthan~] equivalent to [>~]
+- [greaterthaneq~] equivalent to [>=~]
+- [lessthan~] equivalent to [<~]
+- [lessthaneq~] equivalent to [<=~]
+
+> 29 compiled objects
 - [downsamp~]
 - [biquad~]
 - [bitsafe~]: (was in Max 5, though not documented)
@@ -47,21 +69,7 @@
 - [thresh~]
 - [pong]: (introduced in Max 6)
 
-> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
-- [rimuns] equivalent to [!-]
-- [rimuns~] equivalent to [!-~]
-- [rdiv] equivalent to [!/]
-- [rdiv~] equivalent to [!/~]
-- [notequals~] equivalent to [!=~]
-- [modulo~] equivalent to [%~]
-- [plusequals~] equivalent to [+=~]
-- [equals~] equivalent to [==~]
-- [greaterthan~] equivalent to [>~]
-- [greaterthaneq~] equivalent to [>=~]
-- [lessthan~] equivalent to [<~]
-- [lessthaneq~] equivalent to [<=~]
-
-> 4 New abstractions
+> 4 abstractions
 - [rect~]
 - [saw~]
 - [tri~]
@@ -176,29 +184,17 @@ Assorted Fixes (41 Objects affected), including:
 
 --------------------
 
-> cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects. These are: 
-- [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
-
---------------------
-
-> New redesigned [output~] abstraction
-
---------------------
-
 > In progress:
 
 - Rewriting the whole documentation
 
 - finish filtercoeff~
 - finish cascade~
-- finish wave~
 - fix degrade args
 
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
 - Fixing record~ reset stops recording || if loop is on and recording is on, recording should restart even if it had stopped |  table names
-- Fixing count~ Second inlet value is re-triggering counter, work out some messages like stop and audio signal
-- Fixing minmax~ (something)
 - fix line~ and curve~
 
 - "smooth" for biquad~  (biquad~ to 64 bits ?) - denormals / bigsmall (check others too)
