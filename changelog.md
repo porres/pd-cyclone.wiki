@@ -16,14 +16,14 @@
 
 38 Updated Objects, including:
 
-> 1 Partially Updated:
-- [delay~] - (related to Max 4) added maxsize message from Max 5
+- 1 Partially Updated:
+> [delay~] - (related to Max 4) added maxsize message from Max 5
 
-> 37 Updated objects (now compatible to Max 7):
+- 37 Updated objects (now compatible to Max 7):
 
-> 26 of which were relatively consistent with Max 4, now updated to Max 7:
+26 of which were relatively consistent with Max 4, now updated to Max 7:
 
-- [bitand~] 
+> - [bitand~] 
 - [bitor~] 
 - [bitnot~]
 - [bitshift~]
