@@ -14,6 +14,61 @@
 
 --------------------
 
+45 New objects, including:
+
+> 29 New coded/compiled objects + help files (compatible to Max 7)
+- [downsamp~]
+- [biquad~]
+- [bitsafe~]: (was in Max 5, though not documented)
+- [cascade~]: still incomplete
+- [acosh]
+- [asinh]
+- [atanh]
+- [atodb]
+- [atodb~]
+- [cross~]
+- [dbtoa] 
+- [dbtoa~] 
+- [degrade~]
+- [filtercoeff~]: still incomplete
+- [freqshift~]
+- [gate~]
+- [hilbert~]
+- [join]
+- [loadmess]
+- [pak]
+- [phaseshift~]
+- [round]
+- [round~]
+- [scale]
+- [scale~]
+- [selector~]
+- [trunc~]
+- [thresh~]
+- [pong]: (introduced in Max 6)
+
+> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
+- [rimuns] equivalent to [!-]
+- [rimuns~] equivalent to [!-~]
+- [rdiv] equivalent to [!/]
+- [rdiv~] equivalent to [!/~]
+- [notequals~] equivalent to [!=~]
+- [modulo~] equivalent to [%~]
+- [plusequals~] equivalent to [+=~]
+- [equals~] equivalent to [==~]
+- [greaterthan~] equivalent to [>~]
+- [greaterthaneq~] equivalent to [>=~]
+- [lessthan~] equivalent to [<~]
+- [lessthaneq~] equivalent to [<=~]
+
+> 4 New abstractions
+- [rect~]
+- [saw~]
+- [tri~]
+- [number~]
+  
+--------------------
+
 38 Updated Objects, including:
 
 - 1 Partially Updated:
@@ -68,12 +123,6 @@
 
 FIXES:
 
-- Name changes to lowcase and avoiding nameclash  [19 Objects affected]: 
-> line~ / scope~ / uzi / borax / bucket / decode / histo / peak / trough / clip / abs~ / log~ / pow~ / clip~ / snapshot~ / table / mousestate / togedge / append
-
-- Fixing proper input types for signal objects [59 objects affected]: 
-> ==~ / !=~ / <~ / <=~ / >~ / >=~ / !-~ / !/~ / %~ / +=~ / abs~ / acos~ / acosh~ / allpass~ / asin~ / asinh~ / atan~ / atanh~ / avg~ / bitand~ / bitor~ / bitxor~ / buffir~ / capture~ / cartopol~ / clip~ / comb~ / cosh~ / cosx~ / delay~ / delta~ / deltaclip~ / edge~ / frameaccum~ / framedelta~ / index~ / kink~ / log~ / lookup~ / lores~ / minmax~ / onepole~ / peakamp~ / phasewrap~ / pink~ / poltocar~ / pow~ / rampsmooth~ / reson~ / sinh~ / sinx~ / slide~ / spike~ / svf~ / tanh~ / tanx~ / vectral~ / wave~ / zerox~
-
 Assorted Fixes (41 Objects affected), including:
 
 > 20 objects that were also updated:
@@ -119,6 +168,12 @@ Assorted Fixes (41 Objects affected), including:
 - [asin] - removed protection against nan (was unchecked)
 - [acos] - removed protection against nan (was unchecked)
 
+- Name changes to lowcase and avoiding nameclash  [19 Objects affected]: 
+> line~ / scope~ / uzi / borax / bucket / decode / histo / peak / trough / clip / abs~ / log~ / pow~ / clip~ / snapshot~ / table / mousestate / togedge / append
+
+- Fixing proper input types for signal objects [59 objects affected]: 
+> ==~ / !=~ / <~ / <=~ / >~ / >=~ / !-~ / !/~ / %~ / +=~ / abs~ / acos~ / acosh~ / allpass~ / asin~ / asinh~ / atan~ / atanh~ / avg~ / bitand~ / bitor~ / bitxor~ / buffir~ / capture~ / cartopol~ / clip~ / comb~ / cosh~ / cosx~ / delay~ / delta~ / deltaclip~ / edge~ / frameaccum~ / framedelta~ / index~ / kink~ / log~ / lookup~ / lores~ / minmax~ / onepole~ / peakamp~ / phasewrap~ / pink~ / poltocar~ / pow~ / rampsmooth~ / reson~ / sinh~ / sinx~ / slide~ / spike~ / svf~ / tanh~ / tanx~ / vectral~ / wave~ / zerox~
+
 --------------------
 
 > cyclone sub-library: - Restoring original cyclone library  but only including the subset of non-alphanumeric objects. These are: 
@@ -128,61 +183,6 @@ Assorted Fixes (41 Objects affected), including:
 
 > New redesigned [output~] abstraction
 
---------------------
-
-45 New objects, including:
-
-> 29 New coded/compiled objects + help files (compatible to Max 7)
-- [downsamp~]
-- [biquad~]
-- [bitsafe~]: (was in Max 5, though not documented)
-- [cascade~]: still incomplete
-- [acosh]
-- [asinh]
-- [atanh]
-- [atodb]
-- [atodb~]
-- [cross~]
-- [dbtoa] 
-- [dbtoa~] 
-- [degrade~]
-- [filtercoeff~]: still incomplete
-- [freqshift~]
-- [gate~]
-- [hilbert~]
-- [join]
-- [loadmess]
-- [pak]
-- [phaseshift~]
-- [round]
-- [round~]
-- [scale]
-- [scale~]
-- [selector~]
-- [trunc~]
-- [thresh~]
-- [pong]: (introduced in Max 6)
-
-> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
-- [rimuns] equivalent to [!-]
-- [rimuns~] equivalent to [!-~]
-- [rdiv] equivalent to [!/]
-- [rdiv~] equivalent to [!/~]
-- [notequals~] equivalent to [!=~]
-- [modulo~] equivalent to [%~]
-- [plusequals~] equivalent to [+=~]
-- [equals~] equivalent to [==~]
-- [greaterthan~] equivalent to [>~]
-- [greaterthaneq~] equivalent to [>=~]
-- [lessthan~] equivalent to [<~]
-- [lessthaneq~] equivalent to [<=~]
-
-> 4 New abstractions
-- [rect~]
-- [saw~]
-- [tri~]
-- [number~]
-  
 --------------------
 
 > In progress:
