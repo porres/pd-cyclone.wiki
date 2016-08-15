@@ -23,10 +23,10 @@
 
 - 26 of which were relatively consistent with Max 4, now updated to Max 7:
 
-> - [bitand~] 
-- [bitor~] 
-- [bitnot~]
-- [bitshift~]
+> [bitand~] 
+[bitor~] 
+[bitnot~]
+[bitshift~]
 - [change~]
 - [deltaclip~]
 - [log~]:
