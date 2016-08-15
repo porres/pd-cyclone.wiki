@@ -19,7 +19,7 @@
 Including: 
 
 ==> 1 Partially Updated:
-- [delay~] (related to Max 4) added maxsize message from Max 5
+- [delay~] - (related to Max 4) added maxsize message from Max 5
 
 => 25 Objects that were relatively consistent with Max 4, now updated to Max 7:
 
