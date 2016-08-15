@@ -23,10 +23,10 @@
 
 - 26 of which were relatively consistent with Max 4, now updated to Max 7:
 
-> [bitand~] 
-[bitor~] 
-[bitnot~]
-[bitshift~]
+> - [bitand~] 
+- [bitor~] 
+- [bitnot~]
+- [bitshift~]
 - [change~]
 - [deltaclip~]
 - [log~]:
@@ -51,7 +51,7 @@
 - [acosh~]: **
  * * earlier code said it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check versions earlier than 5 of max so I'm gonna consider this was really checked before: thus this is an update and not a bug - but there's a good chance it just might have been an actual bug.
 
-- 11 of which were relatively consistent with Max 5, now updated to Max 7:
+11 of which were relatively consistent with Max 5, now updated to Max 7:
 > - [+=~]
 - [trapezoid~]
 - [triangle~]
