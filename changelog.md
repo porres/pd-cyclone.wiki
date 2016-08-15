@@ -201,7 +201,7 @@ Assorted Fixes (41 Objects affected), including:
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
 - hilbert~ to 6th order and cycle's sinusoid
-- Remaining 3 incompatible to MAX/MSP 7 objects: delay~ / play~ / average~
+- Remaining outdated objects
 
 - make teeth~ as an external
 - make rect~ / tri~ and saw~ as externals
