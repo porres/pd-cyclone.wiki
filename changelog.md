@@ -2,7 +2,7 @@
 
 **About the update:**
 
-- The main focus in the upcoming release is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max - since cyclone was still outdated to Max 4, this means any new functionality introduced from Max 5 to Max 7 (currently Max 7.2.4 - to be more precise). 
+- The main focus in the upcoming release is on creating new objects and updating outdated objects. Updating objects means including new functionalities present in newer versions of Max - since cyclone was still outdated to Max 4, this means any new functionality introduced from Max 5 to Max 7 (to be more precise: Max 7.2.4). 
 
 - Nevertheless, a scrutinous bug hunt is on for all objects, and the ones we can't fix now will be listed for handling next.
 
