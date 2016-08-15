@@ -14,28 +14,31 @@
 
 --------------------
 
-> 37 Updated objects (now compatible to Max 7) and also eventually fixed:
+> 37 Updated objects (now compatible to Max 7):
 
-==> Completely updated:
- 
-=> Objects that were relatively consistent with Max 4, now updated to Max 7:
+Including: 
 
-- [bitand~]: + fixes for 64 bits & fixing the secondary inlet behaviour
-- [bitor~]: + fixes for 64 bit & fixing the secondary inlet behaviour
-- [bitnot~]: + fixes for 64 bits
-- [bitshift~]: + fixes for 64 bits
-- [change~]: 
-- [deltaclip~]: 
+==> 1 Partially Updated:
+- [delay~] (related to Max 4) added maxsize message from Max 5
+
+=> 25 Objects that were relatively consistent with Max 4, now updated to Max 7:
+
+- [bitand~] 
+- [bitor~] 
+- [bitnot~]
+- [bitshift~]
+- [change~]
+- [deltaclip~]
 - [log~]:
 - [spike~]: 
-- [overdrive~]: 
-- [mtr] + still needs to fix the anything inputs
-- [funnel] + fixed the bang method
-- [uzi]: + fixed the ever missing 2nd argument & default arg
-- [curve~]: + added stop/pause/resume, fixed factor (argument/3rd inlet) & max tuplets to 42 
-- [scope~]: + some several bug fixes (like many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle and more). Also Added a properties windows!
-- [count~]: + fixed the min message, set message and 2nd inlet 
-- [snapshot~]: - still inconsistent with max (time format)
+- [overdrive~]
+- [mtr]
+- [funnel] 
+- [uzi]
+- [curve~]
+- [scope~]
+- [count~]
+- [snapshot~]
 - [decode]
 - [cartopol]
 - [poltocar]
@@ -48,21 +51,18 @@
 - [acosh~]: **
  * * earlier code said it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check versions earlier than 5 of max so I'm gonna consider this was really checked before: thus this is an update and not a bug - but there's a good chance it just might have been an actual bug.
 
-=> Objects that were relatively consistent with Max 5, now updated to Max 7:
-- [+=~] + fixed the float input bug / outputs 0 when signal not connected
-- [trapezoid~]:
-- [triangle~]:
-- [pong~]: + some bug fixes
-- [buffir~]: + fixed weird behaviour on 64 bits
-- [record~]: + bug fixes: output/reset/append/restricted to 1/2/4 channels
-- [cycle~]: + fixes: reset on DSP, symmetric costable & some bugs with wrapping through the table.
-- [matrix~]: + fixed list was updating gain arg 
-- [minmax~]: + fixed the way it is reset and no signal input behaviour
-- [bitxor~]: + fixes for 64 bits & fixing the secondary inlet behaviour
-- [wave~]: + fixes: restricted to 1/2/4 channels
-
-==> Partially Updated:
-- [delay~]: (related to Max 4) added maxsize message from Max 5
+=> 11 Objects that were relatively consistent with Max 5, now updated to Max 7:
+- [+=~]
+- [trapezoid~]
+- [triangle~]
+- [pong~]
+- [buffir~]
+- [record~]
+- [cycle~]
+- [matrix~] 
+- [minmax~]
+- [bitxor~]
+- [wave~]
 
 --------------------
 
@@ -74,9 +74,31 @@ FIXES:
 - Fixing proper input types for signal objects [59 objects affected]: 
 > ==~ / !=~ / <~ / <=~ / >~ / >=~ / !-~ / !/~ / %~ / +=~ / abs~ / acos~ / acosh~ / allpass~ / asin~ / asinh~ / atan~ / atanh~ / avg~ / bitand~ / bitor~ / bitxor~ / buffir~ / capture~ / cartopol~ / clip~ / comb~ / cosh~ / cosx~ / delay~ / delta~ / deltaclip~ / edge~ / frameaccum~ / framedelta~ / index~ / kink~ / log~ / lookup~ / lores~ / minmax~ / onepole~ / peakamp~ / phasewrap~ / pink~ / poltocar~ / pow~ / rampsmooth~ / reson~ / sinh~ / sinx~ / slide~ / spike~ / svf~ / tanh~ / tanx~ / vectral~ / wave~ / zerox~
 
-- Assorted Fixes (22 Objects affected): 
+Assorted Fixes (41 Objects affected), including:
 
-> - [!/] - div by 0 is now 0
+> 20 objects that were also updated:
+- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
+- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+- [bitnot~] - fixed for 64 bits
+- [bitshift~] - fixed for 64 bits
+- [mtr] - input for anythings
+- [funnel] - fixed the bang method
+- [uzi]: - fixed the ever missing 2nd argument & default arg
+- [curve~] - fixed factor (argument/3rd inlet) & max truplets
+- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, added properties windows!
+- [count~] - fixed the min message, set message and 2nd inlet 
+- [+=~] - fixed the float input bug / outputs 0 when signal not connected
+- [pong~] - wrappinf bug fix 
+- [buffir~] - fixed weird behaviour on 64 bits
+- [record~] - fixed the output, the reset/append messages and number of channels
+- [cycle~] - fixed the DSP reset, made the cosine table symmetric & some bugs with wrapping through the table
+- [matrix~] - fixed list input bug (was updating gain arg) 
+- [minmax~] - fixed the way it is reset and no signal input behaviour
+- [wave~] - fixed number of channels
+
+> 21 objects that were up to date
+- [!/] - div by 0 is now 0
 - [cartopol~] - fixed the behaviour for no input for 1st inlet
 - [poltocar~] - fixed the behaviour for no input for 1st inlet
 - [anal] - Max size to 16384
@@ -88,8 +110,8 @@ FIXES:
 - [allpass~] - default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving total silence) -allow blow ups
 - [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
 - [lookup~] - max table size is array's size
-- [onepole~] default args
-- [play~] - restricting to 1, 2 or 4 channels out
+- [onepole~] - default args
+- [play~]  - fixed number of channels
 - [append] - fixed useless inlet bug
 - [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching target outputs. 
 - [sampstoms~] - float input now reflects on signal output
