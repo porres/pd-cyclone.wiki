@@ -77,7 +77,7 @@
   
 --------------------
 
-38 Updated Objects, including:
+39 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
@@ -101,6 +101,7 @@
 - [curve~]
 - [scope~]
 - [count~]
+- [tosymbol]
 - [snapshot~]
 - [decode]
 - [cartopol]
