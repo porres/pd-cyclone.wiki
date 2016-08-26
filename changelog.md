@@ -143,7 +143,7 @@ Assorted Fixes (42 Objects affected), including:
 - [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 - [bitnot~] - fixed for 64 bits
 - [bitshift~] - fixed for 64 bits
-- [counter] - first value bug / max bug output behaviour
+- [counter] - fixed starting value / 4th inlet bang behaviour / 
 - [mtr] - input for anythings
 - [funnel] - fixed the bang method
 - [uzi]: - fixed the ever missing 2nd argument & default arg
