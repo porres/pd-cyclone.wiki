@@ -206,7 +206,7 @@ Assorted Fixes (42 Objects affected), including:
 - "smooth" for biquad~  (biquad~ to 64 bits ?) - denormals / bigsmall (check others too)
 - update other filters to 64 bits internal calculations
 - train~ to double precision phase
-- hilbert~ to 6th order and cycle's sinusoid
+- hilbert~ to 6th order and cycle's sinusoid - fix hilbert~ (cyclone/hilbert~)
 - Remaining outdated objects
 
 - make teeth~ as an external
