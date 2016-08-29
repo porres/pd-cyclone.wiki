@@ -1,4 +1,4 @@
-#Cyclone 0.3-beta-0 changelog:
+#Cyclone 0.3-alpha-0 changelog:
 
 **About the update:**
 
@@ -12,7 +12,7 @@
 
 --------------------
 
-> Changed version from 0.2beta1 to 0.3-beta-0
+> Changed version from 0.2beta1 to 0.3-alpha-0
 
 --------------------
 
