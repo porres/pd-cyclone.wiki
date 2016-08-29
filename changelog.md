@@ -79,20 +79,21 @@
   
 --------------------
 
-40 Updated Objects, including:
+41 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
 
-- 38 Updated objects (now compatible to Max 7):
+- 40 Updated objects (now compatible to Max 7):
 
-26 of which were relatively consistent with Max 4, now updated to Max 7:
+29 of which were outdated to Max 4, now updated to Max 7:
 
 > - [bitand~] 
 - [bitor~] 
 - [bitnot~]
 - [bitshift~]
 - [change~]
+- [counter]
 - [deltaclip~]
 - [log~]:
 - [spike~]: 
@@ -118,7 +119,7 @@
 - [acosh~]: **
  * * earlier code said it checked there was no protection against 'nan'/'inf' - now I've checked and there is, I can't check versions earlier than 5 of max so I'm gonna consider this was really checked before: thus this is an update and not a bug - but there's a good chance it just might have been an actual bug.
 
-11 of which were relatively consistent with Max 5, now updated to Max 7:
+11 outdated to Max 5, now updated to Max 7:
 > - [+=~]
 - [trapezoid~]
 - [triangle~]
@@ -143,7 +144,7 @@ Assorted Fixes (42 Objects affected), including:
 - [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 - [bitnot~] - fixed for 64 bits
 - [bitshift~] - fixed for 64 bits
-- [counter] - fixed starting value / 4th inlet bang behaviour / 
+- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message
 - [mtr] - input for anythings
 - [funnel] - fixed the bang method
 - [uzi]: - fixed the ever missing 2nd argument & default arg
