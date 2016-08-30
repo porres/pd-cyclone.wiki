@@ -136,7 +136,7 @@
 
 FIXES:
 
-Assorted Fixes (42 Objects affected), including:
+Assorted Fixes (43 Objects affected), including:
 
 > 21 objects that were also updated:
 - [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -160,8 +160,9 @@ Assorted Fixes (42 Objects affected), including:
 - [minmax~] - fixed the way it is reset and no signal input behaviour
 - [wave~] - fixed number of channels
 
-> 21 objects that were up to date
+> 22 objects that were up to date
 - [!/] - div by 0 is now 0
+- [funbuff] - find method
 - [cartopol~] - fixed the behaviour for no input for 1st inlet
 - [poltocar~] - fixed the behaviour for no input for 1st inlet
 - [anal] - Max size to 16384
