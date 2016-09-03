@@ -79,14 +79,14 @@
   
 --------------------
 
-41 Updated Objects, including:
+42 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
 
 - 40 Updated objects (now compatible to Max 7):
 
-29 of which were outdated to Max 4, now updated to Max 7:
+30 of which were outdated to Max 4, now updated to Max 7:
 
 > - [bitand~] 
 - [bitor~] 
@@ -99,6 +99,7 @@
 - [spike~]: 
 - [overdrive~]
 - [mtr]
+- [sustain]
 - [funnel] 
 - [fromsymbol]
 - [uzi]
@@ -136,7 +137,7 @@
 
 FIXES:
 
-Assorted Fixes (43 Objects affected), including:
+Assorted Fixes (42 Objects affected), including:
 
 > 21 objects that were also updated:
 - [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -146,13 +147,14 @@ Assorted Fixes (43 Objects affected), including:
 - [bitshift~] - fixed for 64 bits
 - [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known bugs remaining to be fixed)
 - [mtr] - input for anythings
+- [sustain] - input methods, order of flushing noteoffs
 - [funnel] - fixed the bang method
 - [uzi]: - fixed the ever missing 2nd argument & default arg
 - [curve~] - fixed factor (argument/3rd inlet) & max truplets
 - [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, added properties windows!
 - [count~] - fixed the min message, set message and 2nd inlet 
 - [+=~] - fixed the float input bug / outputs 0 when signal not connected
-- [pong~] - wrappinf bug fix 
+- [pong~] - wrapping bug fix 
 - [buffir~] - fixed weird behaviour on 64 bits
 - [record~] - fixed the output, the reset/append messages and number of channels
 - [cycle~] - fixed the DSP reset, made the cosine table symmetric & some bugs with wrapping through the table
@@ -160,7 +162,7 @@ Assorted Fixes (43 Objects affected), including:
 - [minmax~] - fixed the way it is reset and no signal input behaviour
 - [wave~] - fixed number of channels
 
-> 22 objects that were up to date
+> 21 objects that were up to date
 - [!/] - div by 0 is now 0
 - [funbuff] - find method
 - [cartopol~] - fixed the behaviour for no input for 1st inlet
