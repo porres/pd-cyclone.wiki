@@ -79,14 +79,14 @@
   
 --------------------
 
-42 Updated Objects, including:
+41 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
 
 - 40 Updated objects (now compatible to Max 7):
 
-30 of which were outdated to Max 4, now updated to Max 7:
+29 of which were outdated to Max 4, now updated to Max 7:
 
 > - [bitand~] 
 - [bitor~] 
