@@ -26,7 +26,7 @@
 
 45 New objects, including:
 
-> 12 New individual objects in cyclone with alphanumeric versions of the non alphanumeric objects loaded as a library (compatible to Max 7) - and individual help files
+> 12 New objects that are alphanumeric versions of the non alphanumeric objects loaded in the cyclone library:
 - [rimuns] equivalent to [!-]
 - [rimuns~] equivalent to [!-~]
 - [rdiv] equivalent to [!/]
