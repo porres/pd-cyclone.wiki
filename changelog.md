@@ -79,12 +79,12 @@
   
 --------------------
 
-41 Updated Objects, including:
+42 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
 
-- 40 Updated objects (now compatible to Max 7):
+- 40 Updated objects (now compatible to Max 7.2.4):
 
 29 of which were outdated to Max 4, now updated to Max 7:
 
@@ -132,6 +132,10 @@
 - [minmax~]
 - [bitxor~]
 - [wave~]
+
+1 outdated to Max 7 (new functionality introduced in 7.2)
+
+- [midiparse]
 
 --------------------
 
