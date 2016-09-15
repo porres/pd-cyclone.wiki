@@ -2,7 +2,7 @@
 
 **About the update:**
 
-- The main focus in the upcoming release is to update 57 outdated objects in cyclone 0.2beta. Updating objects means including new functionalities present in newer versions of Max - since cyclone was still outdated to Max 4, this means any new functionality introduced from Max 5 to Max 7 (to be more precise: Max 7.2.4). 
+- The main focus in the upcoming release is to update 57 outdated objects in cyclone 0.2beta. Updating objects means including new functionalities present in newer versions of Max - since cyclone was still outdated to Max 4, this means any new functionality introduced from Max 5 to Max 7 (to be more precise: Max 7.2.5). 
 
 - Another goal is to add new objects to the library
 
