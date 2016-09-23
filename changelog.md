@@ -79,7 +79,7 @@
   
 --------------------
 
-43 Updated Objects, including:
+44 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
@@ -92,6 +92,7 @@
 - [bitor~] 
 - [bitnot~]
 - [bitshift~]
+- [coll]
 - [change~]
 - [counter]
 - [deltaclip~]
@@ -142,14 +143,15 @@
 
 FIXES:
 
-Assorted Fixes (42 Objects affected), including:
+Assorted Fixes (43 Objects affected), including:
 
-> 21 objects that were also updated:
+> 22 objects that were also updated:
 - [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
 - [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 - [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 - [bitnot~] - fixed for 64 bits
 - [bitshift~] - fixed for 64 bits
+- [coll] - input order, renumber2 method missing
 - [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known bugs remaining to be fixed)
 - [mtr] - input for anythings
 - [sustain] - input methods, order of flushing noteoffs
