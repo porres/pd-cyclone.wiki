@@ -151,7 +151,7 @@ Assorted Fixes (43 Objects affected), including:
 - [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 - [bitnot~] - fixed for 64 bits
 - [bitshift~] - fixed for 64 bits
-- [coll] - input order, renumber2 method missing
+- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
 - [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known bugs remaining to be fixed)
 - [mtr] - input for anythings
 - [sustain] - input methods, order of flushing noteoffs
