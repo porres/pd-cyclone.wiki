@@ -1,12 +1,15 @@
 #Cyclone 0.3-alpha-0 changelog:
 
-**About the update:**
+**About the update's goals:**
 
-- The main focus in the upcoming release is to update 57 outdated objects in cyclone 0.2beta. Updating objects means including new functionalities present in newer versions of Max - since cyclone has been ever since its first release outdated to Max 4, this means any new functionality introduced from Max 5 to Max 7 (to be more precise: Max 7.2.5). 
+- Update 56 outdated objects - that is include new functionalities introduced from Max 5 to Max 7 (precisely Max 7.2.5 currently).
 
-- Another important goal is to add new objects to the library
+- Search and Fix as much bugs as we can. The ones not fixed right now will be listed for the future
 
-- A scrutinous bug hunt and fixing is also going on for all objects (the ones not fixed right now will be listed for the future) - as well as a complete overhaul of the documentation.
+- Add new objects to the library
+
+- Completely rewrite the documentation
+
 
                    ** Find below some things that have already changed **
 
