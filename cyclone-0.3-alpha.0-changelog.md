@@ -78,12 +78,13 @@ New redesigned [output~] abstraction
 ———————————————————————————————————————————
 
 In progress (to be finished by the final release):
-- High priority (a final release won’t be available until this is complete):
-Updating remaining objects (about a dozen of them)
-Still revising and Rewriting the whole documentation (yet to include meta and related objects)
-Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
 
-Low priority (a final release can be made available before this is finished)
-Still working on some known bugs (but not all known bugs will be fixed by the final release)
-Make teeth~ as an external
-Make rect~ / tri~ and saw~ as externals
+- High priority (a final release won’t be available until this is complete):
+   - Updating remaining objects (about a dozen of them)
+   - Still revising and Rewriting the whole documentation (yet to include meta and related objects)
+   - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
+
+- Low priority (a final release can be made available before this is finished)
+   - Still working on some known bugs (but not all known bugs will be fixed by the final release)
+   - Make teeth~ as an external
+   - Make rect~ / tri~ and saw~ as externals
