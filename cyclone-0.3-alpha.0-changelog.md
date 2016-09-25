@@ -21,7 +21,7 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 
 Assorted Fixes (43 Objects affected), including:
 
-	=> 22 objects that were also updated:
+	> 22 objects that were also updated:
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
 	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
