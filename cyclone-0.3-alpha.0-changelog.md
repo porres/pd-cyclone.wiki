@@ -8,8 +8,6 @@ About the cyclone 0.3 release:
 
 Changelog:
 
-New redesigned [output~] abstraction
-
 Restoring the cyclone library, but only including the subset of non-alphanumeric objects (also known as ‘nettles'), which are: - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
 45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~]*, [filtercoeff~], [freqshift~], [gate~], [greaterthan~]*, [greaterthaneq~]*, [hilbert~], [join], [lessthan~]*, [lessthaneq~]*, [loadmess], [modulo~]*, [notequals~]*, [number~]**, [pak], [phaseshift~], [plusequals~]*, [pong], [rdiv]*, [rdiv~]*, [rect~]**, [rimuns]*, [rimuns~]*, [round], [round~], [saw~]**, [scale], [scale~], [selector~], [thresh~], [tri~]** and [trunc~]
@@ -71,6 +69,9 @@ Assorted Fixes (43 Objects affected), including:
 Name changes to lowcase and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
 Fixing proper input types for signal objects [59 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [clip~], [comb~], [cosh~], [cosx~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [minmax~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
+
+
+New redesigned [output~] abstraction
 
 ———————————————————————————————————————————
 
