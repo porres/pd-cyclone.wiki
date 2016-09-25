@@ -1,6 +1,6 @@
 Welcome to the pd-cyclone wiki!
 
-for now, here's a link to a [changelog](https://github.com/porres/pd-cyclone/wiki/cyclone-0.3-alpha.0-changelog) with some stuff that's going on already
+for now, here's a link to a [changelog](https://github.com/porres/pd-cyclone/wiki/cyclone-0.3-changlelog) with some stuff that's going on already
 
 
 
