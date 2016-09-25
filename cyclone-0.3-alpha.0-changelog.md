@@ -16,7 +16,8 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 - ** Abstractions
 
 44 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
-	* partially updated
+
+- * Partially updated
 
 Assorted Fixes (43 Objects affected), including:
 
