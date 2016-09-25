@@ -1,0 +1,83 @@
+Cyclone 0.3-alpha-0
+
+About the cyclone 0.3 release:
+- In this release, we’re mainly updating cyclone to include new functionalities from Max 5+ versions, adding new objects and completely rewriting the documentation - besides searching bugs and fixing them.
+
+Changelog:
+
+New redesigned [output~] abstraction
+
+Restoring the cyclone library, but only including the subset of non-alphanumeric objects (also known as ‘nettles'), which are: - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
+
+45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~]*, [filtercoeff~], [freqshift~], [gate~], [greaterthan~]*, [greaterthaneq~]*, [hilbert~], [join], [lessthan~]*, [lessthaneq~]*, [loadmess], [modulo~]*, [notequals~]*, [number~]**, [pak], [phaseshift~], [plusequals~]*, [pong], [rdiv]*, [rdiv~]*, [rect~]**, [rimuns]*, [rimuns~]*, [round], [round~], [saw~]**, [scale], [scale~], [selector~], [thresh~], [tri~]** and [trunc~]
+	* alphanumeric versions of objects in the cyclone library
+	** abstractions
+
+44 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
+	* partially updated
+
+Assorted Fixes (43 Objects affected), including:
+
+	=> 22 objects that were also updated:
+	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
+	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitnot~] - fixed for 64 bits
+	- [bitshift~] - fixed for 64 bits
+	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
+	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
+	- [mtr] - input for anythings
+	- [sustain] - input methods, order of flushing noteoffs
+	- [funnel] - fixed the bang method
+	- [uzi]: - fixed the ever missing 2nd argument & default arg
+	- [curve~] - fixed factor (argument/3rd inlet) & max truplets
+	- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: 		crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, 		added properties windows!
+	- [count~] - fixed the min message, set message and 2nd inlet 
+	- [+=~] - fixed the float input bug / outputs 0 when signal not connected
+	- [pong~] - wrapping bug fix 
+	- [buffir~] - fixed weird behaviour on 64 bits
+	- [record~] - fixed the output, the reset/append messages and number of channels
+	- [cycle~] - fixed the DSP reset, made the cosine table symmetric & some bugs with 		wrapping through the table
+	- [matrix~] - fixed list input bug (was updating gain arg) 
+	- [minmax~] - fixed the way it is reset and no signal input behaviour
+	- [wave~] - fixed number of channels	
+
+	=> 21 objects that were up to date:
+	- [!/] - div by 0 is now 0
+	- [funbuff] - find method
+	- [cartopol~] - fixed the behaviour for no input for 1st inlet
+	- [poltocar~] - fixed the behaviour for no input for 1st inlet
+	- [anal] - Max size to 16384
+	- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
+	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
+	- [click~] - max setable size to 256
+	- [line~] - max pair to 128
+	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
+	- [allpass~] - default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving 	total silence) -allow blow ups
+	- [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
+	- [lookup~] - max table size is array's size
+	- [onepole~] - default args
+	- [play~]  - fixed number of channels
+	- [append] - fixed useless inlet bug
+	- [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching 		target outputs. 
+	- [sampstoms~] - float input now reflects on signal output
+	- [mstosamps~] - float input now reflects on signal output
+	- [asin] - removed protection against nan (was unchecked)
+	- [acos] - removed protection against nan (was unchecked)
+
+Name changes to lowcase and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
+
+Fixing proper input types for signal objects [59 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [clip~], [comb~], [cosh~], [cosx~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [minmax~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
+
+———————————————————————————————————————————
+
+In progress (to be finished by the final release):
+- High priority (a final release won’t be available until this is complete):
+Updating remaining objects (about a dozen of them)
+Still revising and Rewriting the whole documentation (yet to include meta and related objects)
+Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
+
+Low priority (a final release can be made available before this is finished)
+Still working on some known bugs (but not all known bugs will be fixed by the final release)
+Make teeth~ as an external
+Make rect~ / tri~ and saw~ as externals
