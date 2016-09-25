@@ -45,7 +45,7 @@ Assorted Fixes (43 Objects affected), including:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 
-- 21 objects that were up to date:
+- 21 objects that were up to date or not yet updated:
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
