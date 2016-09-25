@@ -1,4 +1,4 @@
-Cyclone 0.3-alpha-0 (still unreleased, so this is a preview list that can still change)
+Cyclone 0.3 (still unreleased, so this is a preview list that can still change)
 
 Cyclone: A set of Pure Data objects cloned from Max/MSP
 - Cyclone expands Pure Data with objects cloned from cycling74's Max/MSP. It thus provides some level of compatibility between the two environments, helping users of both systems in the development of equivalent patches.
@@ -6,7 +6,7 @@ Cyclone: A set of Pure Data objects cloned from Max/MSP
 About the cyclone 0.3 release:
 - In this release, we’re mainly updating cyclone to include new functionalities from Max 5+ versions - but also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them.
 
-Changelog:
+Changelog from version 0.2beta:
 
 Restoring the cyclone library, but only including the subset of non-alphanumeric objects (also known as ‘nettles'), which are: - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~]
 
