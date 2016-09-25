@@ -12,8 +12,8 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 
 45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~] **, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~] **, [rimuns] *, [rimuns~] *, [round], [round~], [saw~] **, [scale], [scale~], [selector~], [thresh~], [tri~] ** and [trunc~]
 
- (*) alphanumeric versions of objects in the cyclone library
-** abstractions
+- * alphanumeric versions of objects in the cyclone library;
+- ** abstractions
 
 44 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 	* partially updated
