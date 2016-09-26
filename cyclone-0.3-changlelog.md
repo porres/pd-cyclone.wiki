@@ -17,11 +17,11 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 - * Alphanumeric versions of objects in the cyclone library;
 - ** Abstractions
 
-44 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
+45 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
 - * Partially updated
 
-Assorted Fixes (43 Objects affected), including:
+Assorted Fixes (44 Objects affected), including:
 - 22 objects that were also updated:
 
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -47,7 +47,9 @@ Assorted Fixes (43 Objects affected), including:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 
-- 21 objects that were up to date or not yet updated:
+- 22 objects that were up to date or not yet updated:
+	- [play~]  - fixed number of channels (not yet updated)
+        - [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
@@ -62,7 +64,6 @@ Assorted Fixes (43 Objects affected), including:
 	- [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
 	- [lookup~] - max table size is array's size
 	- [onepole~] - default args
-	- [play~]  - fixed number of channels
 	- [append] - fixed useless inlet bug
 	- [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching 		target outputs. 
 	- [sampstoms~] - float input now reflects on signal output
