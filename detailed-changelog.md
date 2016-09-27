@@ -3,14 +3,16 @@
 
 --------------------
 
-45 Updated Objects, including:
+47 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
 
-31 of which were outdated to Max 4, now updated to Max 7:
+33 of which were outdated to Max 4, now updated to Max 7:
 > - [bitand~] 
 - [bitor~] 
+- [minimum]
+- [maximum]
 - [bitnot~]
 - [bitshift~]
 - [coll]
