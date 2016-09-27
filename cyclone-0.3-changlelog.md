@@ -29,8 +29,7 @@ Assorted Fixes (45 Objects affected), including:
 	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
-	- [bitshift~] - fixed for 64 bits
-        - [offer] - y values are only int
+	- [offer] - y values are only int
 	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
 	- [mtr] - input for anythings
