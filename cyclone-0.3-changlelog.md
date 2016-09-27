@@ -17,18 +17,19 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 - * Alphanumeric versions of objects in the cyclone library;
 - ** Abstractions
 
-45 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
+47 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [maximum], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
 - * Partially updated
 
-Assorted Fixes (44 Objects affected), including:
-- 22 objects that were also updated:
+Assorted Fixes (45 Objects affected), including:
+- 23 objects that were also updated:
 
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
 	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
+        - [offer] - y values are only int
 	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
 	- [mtr] - input for anythings
