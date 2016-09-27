@@ -3,7 +3,7 @@
 
 --------------------
 
-44 Updated Objects, including:
+45 Updated Objects, including:
 
 - 1 Partially Updated:
 > [delay~] - (related to Max 4) added maxsize message from Max 5
@@ -27,6 +27,7 @@
 - [sustain]
 - [funnel] 
 - [fromsymbol]
+- [offer]
 - [uzi]
 - [curve~]
 - [scope~]
