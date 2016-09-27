@@ -10,7 +10,7 @@
 
 - 40 Updated objects (now compatible to Max 7.2.4):
 
-29 of which were outdated to Max 4, now updated to Max 7:
+30 of which were outdated to Max 4, now updated to Max 7:
 
 > - [bitand~] 
 - [bitor~] 
