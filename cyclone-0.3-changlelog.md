@@ -17,7 +17,7 @@ Restoring the cyclone library, but only including the subset of non-alphanumeric
 - * Alphanumeric versions of objects in the cyclone library;
 - ** Abstractions
 
-47 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [midiformat], [midiparse], [maximum], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
+47 Updated objects: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
 - * Partially updated
 
