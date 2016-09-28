@@ -8,7 +8,9 @@ About the cyclone 0.3 release:
 
 ----------------------------------------------
 
-Changelog from version 0.2beta:
+Changes from version 0.2beta:
+
+----------------------------------------------
 
 Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
