@@ -50,7 +50,7 @@ Assorted Fixes (45 Objects affected), including:
 
 - 22 objects that were up to date or not yet updated:
 	- [play~]  - fixed number of channels (not yet updated)
-        - [mousefilter] - it wasn't filtering on the click moment (not yet updated)
+	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
