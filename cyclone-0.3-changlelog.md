@@ -8,7 +8,7 @@ About the cyclone 0.3 release:
 
 ----------------------------------------------
 
-Changes from version 0.2beta:
+<strong>Changes from version 0.2beta:</strong>
 
 ----------------------------------------------
 
