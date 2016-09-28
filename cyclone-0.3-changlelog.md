@@ -87,7 +87,7 @@ New redesigned [output~] abstraction
 In progress (to be finished by the final release):
 
 - High priority (a final release won’t be available until this is complete):
-   - Updating remaining objects (about a dozen of them)
+   - Finish updating remaining objects (about eight of them)
    - Still revising and Rewriting the whole documentation (yet to include meta and related objects)
    - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
 
