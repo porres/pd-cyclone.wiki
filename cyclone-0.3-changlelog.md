@@ -91,5 +91,6 @@ In progress (to be finished by the final release):
 
 - Low priority (a final release can be made available before this is finished)
    - Still working on some known bugs (but not all known bugs will be fixed by the final release)
-   - Make teeth~ as an external
-   - Make rect~ / tri~ and saw~ as externals
+   - Make teeth~ as a compiled external instead of an abstraction
+   - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
+   - Make number~ as a compiled GUI external instead of an abstraction
