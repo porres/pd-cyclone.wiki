@@ -98,6 +98,6 @@ In progress:
 
 -------------------------------------------------
 
-Changelog of eralier versions:
+<strong>Changelog of earlier versions:</strong>
 
 https://github.com/porres/pd-cyclone/blob/master/maintenance/changelog.txt
