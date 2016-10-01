@@ -12,7 +12,8 @@
 
 (still unreleased, so this is a preview list that is in constant change)
 
-<strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
+<strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: 
+[!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 <strong>B)</strong> 45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~] **, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~] **, [rimuns] *, [rimuns~] *, [round], [round~], [saw~] **, [scale], [scale~], [selector~], [thresh~], [tri~] ** and [trunc~]
 
