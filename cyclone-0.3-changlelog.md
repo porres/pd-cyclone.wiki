@@ -95,3 +95,9 @@ In progress:
    - Still working on some known bugs (but not all known bugs will be fixed by the final release)
    - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
    - Make number~ as a compiled GUI external instead of an abstraction
+
+-------------------------------------------------
+
+Changelog of eralier versions:
+
+https://github.com/porres/pd-cyclone/blob/master/maintenance/changelog.txt
