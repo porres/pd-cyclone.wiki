@@ -12,18 +12,18 @@ About the cyclone 0.3:
 
 <strong>Changelog</strong> (changes from version 0.2beta):
 
-a) Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
+<strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
-b) 45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~] **, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~] **, [rimuns] *, [rimuns~] *, [round], [round~], [saw~] **, [scale], [scale~], [selector~], [thresh~], [tri~] ** and [trunc~]
+<strong>B)</strong> 45 New objects:  [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~] **, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~] **, [rimuns] *, [rimuns~] *, [round], [round~], [saw~] **, [scale], [scale~], [selector~], [thresh~], [tri~] ** and [trunc~]
 
 - * Alphanumeric versions of objects in the cyclone library;
 - ** Abstractions
 
-c) 48 Objects Updated to Max5+: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
+<strong>C)</strong> 48 Objects Updated to Max5+: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
 - * Partially updated
 
-d) Assorted Fixes (46 Objects affected), including:
+<strong>D)</strong> Assorted Fixes (46 Objects affected), including:
 - 23 objects that were also updated to Max5+:
 
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -75,11 +75,11 @@ d) Assorted Fixes (46 Objects affected), including:
 	- [asin] - removed protection against nan (was unchecked)
 	- [acos] - removed protection against nan (was unchecked)
 
-e) Name changes to lowcase and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
+<strong>E)</strong> Name changes to lowcase and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
-f) Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [70 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [average~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [line~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rand~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [train~], [vectral~], [wave~] and [zerox~]
+<strong>F)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [70 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [average~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [line~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rand~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [train~], [vectral~], [wave~] and [zerox~]
 
-g) New redesigned [output~] abstraction
+<strong>G)</strong> New redesigned [output~] abstraction
 
 ———————————————————————————————————————————
 
