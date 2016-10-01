@@ -73,7 +73,6 @@
 
 - finish filtercoeff~
 - finish cascade~
-- fix degrade args
 
 - test and compare efficiency difference between new alphanumeric objects and cyclone libs.
 
@@ -86,5 +85,4 @@
 - hilbert~ to 6th order and cycle's sinusoid - fix hilbert~ (cyclone/hilbert~)
 - Remaining outdated objects
 
-- make teeth~ as an external
 - make rect~ / tri~ and saw~ as externals
