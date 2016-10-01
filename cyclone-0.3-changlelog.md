@@ -4,13 +4,13 @@
 --------------------------------------------
 
 <strong>About Cyclone 0.3:</strong>
-- In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (a total of 54 objects) - but also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them.
+- In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (which affects 54 objects) - but also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them as usual.
 
 ----------------------------------------------
 
 <strong>Changelog</strong> (changes from version 0.2beta):
 
-(still unreleased, so this is a preview list that is in constant change)
+(cyclone 0.3 is still unreleased, so this is a preview list that is in constant change)
 
 <strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
