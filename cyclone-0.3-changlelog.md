@@ -21,7 +21,7 @@ Restoring the cyclone library, but only including the subset of 12 non-alphanume
 
 - * Partially updated
 
-Assorted Fixes (45 Objects affected), including:
+Assorted Fixes (46 Objects affected), including:
 - 23 objects that were also updated to Max5+:
 
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -48,7 +48,7 @@ Assorted Fixes (45 Objects affected), including:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 
-- 22 objects that were up to date or not yet updated:
+- 23 objects that were up to date or not yet updated:
 	- [play~]  - fixed number of channels (not yet updated)
 	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
@@ -61,8 +61,9 @@ Assorted Fixes (45 Objects affected), including:
 	- [click~] - max setable size to 256
 	- [line~] - max pair to 128
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
-	- [allpass~] - default max delay to 10ms - fixed output for delay = 0 and coef = 0 (was giving 	total silence) -allow blow ups
-	- [comb~] - default max delay to 10ms / allowing blowups / ff input for delay = 0
+	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
+	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
+        - [teeth~] - made teeth~ abstraction into a compiled object, added full compatibility/functionality
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [append] - fixed useless inlet bug
@@ -85,12 +86,11 @@ New redesigned [output~] abstraction
 In progress (to be finished by the final release):
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating remaining objects (about eight of them)
+   - Finish updating remaining objects
    - Still revising and Rewriting the whole documentation (yet to include meta and related objects)
    - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
 
 - Low priority (a final release can be made available before this is finished)
    - Still working on some known bugs (but not all known bugs will be fixed by the final release)
-   - Make teeth~ as a compiled external instead of an abstraction
    - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
    - Make number~ as a compiled GUI external instead of an abstraction
