@@ -83,7 +83,7 @@ New redesigned [output~] abstraction
 
 ———————————————————————————————————————————
 
-In progress (to be finished by the final release):
+In progress:
 
 - High priority (a final release won’t be available until this is complete):
    - Finish updating remaining objects
