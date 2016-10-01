@@ -18,7 +18,7 @@
 <strong>B)</strong> 45 New objects: 
 - compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~], [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~], [rimuns] *, [rimuns~] *, [round], [round~], [saw~], [scale], [scale~], [selector~], [thresh~], [tri~] and [trunc~]
 
-(*Alphanumeric versions of objects in the cyclone library) 
+*Alphanumeric versions of objects in the cyclone library
 
 -  Abstractions: [number~], [rect~], [saw~] and [tri~]
 
