@@ -1,13 +1,9 @@
-<strong>Cyclone 0.3</strong> 
-
---------------------------------------------
-
 <strong>Cyclone: A set of Pure Data objects cloned from Max/MSP</strong>
 - Cyclone expands Pure Data with objects cloned from cycling74's Max/MSP. It thus provides some level of compatibility between the two environments, helping users of both systems in the development of equivalent patches.
 
 --------------------------------------------
 
-<strong>About the cyclone 0.3:</strong>
+<strong>About Cyclone 0.3:</strong>
 - In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (a total of 54 objects) - but also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them.
 
 ----------------------------------------------
