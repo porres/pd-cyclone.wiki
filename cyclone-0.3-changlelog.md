@@ -16,11 +16,11 @@
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 <strong>B)</strong> 45 New objects: 
-- compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~], [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~], [rimuns] *, [rimuns~] *, [round], [round~], [saw~], [scale], [scale~], [selector~], [thresh~], [tri~] and [trunc~]
+- <strong>Compiled externals:</strong> [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [number~], [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rect~], [rimuns] *, [rimuns~] *, [round], [round~], [saw~], [scale], [scale~], [selector~], [thresh~], [tri~] and [trunc~]
 
 *Alphanumeric versions of objects in the cyclone library
 
--  Abstractions: [number~], [rect~], [saw~] and [tri~]
+-  <strong>Abstractions:</strong> [number~], [rect~], [saw~] and [tri~]
 
 <strong>C)</strong> 48 Objects Updated to Max5+: [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
