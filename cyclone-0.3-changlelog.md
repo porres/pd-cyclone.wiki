@@ -8,7 +8,7 @@
 
 ----------------------------------------------
 
-<strong>Changelog</strong> (changes from version 0.2beta):
+<strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta):
 
 (cyclone 0.3 is still unreleased, so this is a preview list that is in constant change)
 
