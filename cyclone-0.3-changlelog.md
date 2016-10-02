@@ -93,7 +93,7 @@
    - Still revising and Rewriting the whole documentation (yet to include meta and related objects)
    - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
 
-- Low priority (a final release can be made available before doing this. If so, these will go to the next 0.4 version)
+- Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
    - Still working on some known bugs (although not all known bugs shall be fixed by the final release)
    - New [unjoin] object 
    - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
