@@ -103,13 +103,13 @@
 
 <strong>To do for the next release (cyclone 0.4):</strong>
 
-- create a [buffer~]  object for handling multichannel
-- create a [transport] object for dealing with max time format
-- new [filterdesign] object
+- Create a new [buffer~]  object for handling multichannel
+- Create a new [transport] object for dealing with max time format
+- New [filterdesign] object
 - Make number~ as a compiled GUI external instead of an abstraction
-- fix remaining bugs left from 0.3 and probably some new ones
-- deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
-- maybe also allowing cyclone to be compiled as a big single library
+- Fix remaining bugs left from 0.3 and probably some new ones
+- Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
+- Maybe also allowing cyclone to be compiled as a big single library in the same way it once used to be
 
 --------------------------------------------------
 
