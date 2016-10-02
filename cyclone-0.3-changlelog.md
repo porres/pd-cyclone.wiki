@@ -94,7 +94,7 @@ In progress for cyclone 0.3:
    - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
 
 - Low priority (a final release can be made available before doing this. If so, these will go to the next 0.4 version)
-   - Still working on some known bugs (but not all known bugs will be fixed by the final release)
+   - Still working on some known bugs (although not all known bugs shall be fixed by the final release)
    - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
    - Make number~ as a compiled GUI external instead of an abstraction
    - New [unjoin] object 
@@ -106,6 +106,7 @@ To do for the next release (cyclone 0.4)
 - create a [buffer~]  object for handling multichannel
 - create a [transport] object for dealing with max time format
 - new [filterdesign] object
+- fix remaining bugs left from 0.3 and probably some new ones
 
 --------------------------------------------------
 
