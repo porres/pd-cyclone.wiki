@@ -97,6 +97,7 @@
    - Still working on some known bugs (although not all known bugs shall be fixed by the final release)
    - New [unjoin] object 
    - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
+   - Cleaning up and reorganising the new build system
 
 -------------------------------------------------
 
@@ -108,6 +109,7 @@
 - Make number~ as a compiled GUI external instead of an abstraction
 - fix remaining bugs left from 0.3 and probably some new ones
 - deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
+- maybe also allowing cyclone to be compiled as a big single library
 
 --------------------------------------------------
 
