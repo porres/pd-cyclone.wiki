@@ -101,7 +101,7 @@
 
 -------------------------------------------------
 
-<strong>To do for the next release (cyclone 0.4)</strong>
+<strong>To do for the next release (cyclone 0.4):</strong>
 
 - create a [buffer~]  object for handling multichannel
 - create a [transport] object for dealing with max time format
