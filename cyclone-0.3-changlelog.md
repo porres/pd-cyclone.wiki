@@ -86,7 +86,7 @@
 
 ———————————————————————————————————————————
 
-In progress for cyclone 0.3:
+<strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
    - Finish updating remaining objects
@@ -101,7 +101,7 @@ In progress for cyclone 0.3:
 
 -------------------------------------------------
 
-To do for the next release (cyclone 0.4)
+<strong>To do for the next release (cyclone 0.4)</strong>
 
 - create a [buffer~]  object for handling multichannel
 - create a [transport] object for dealing with max time format
