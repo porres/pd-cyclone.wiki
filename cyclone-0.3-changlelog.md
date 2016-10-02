@@ -95,9 +95,8 @@
 
 - Low priority (a final release can be made available before doing this. If so, these will go to the next 0.4 version)
    - Still working on some known bugs (although not all known bugs shall be fixed by the final release)
-   - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
-   - Make number~ as a compiled GUI external instead of an abstraction
    - New [unjoin] object 
+   - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
 
 -------------------------------------------------
 
@@ -106,7 +105,9 @@
 - create a [buffer~]  object for handling multichannel
 - create a [transport] object for dealing with max time format
 - new [filterdesign] object
+- Make number~ as a compiled GUI external instead of an abstraction
 - fix remaining bugs left from 0.3 and probably some new ones
+- deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
 
 --------------------------------------------------
 
