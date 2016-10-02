@@ -113,8 +113,6 @@
 
 --------------------------------------------------
 
-<strong>Changelog of earlier versions:</strong>
-
-0.1-alpha50 to 0.1-alpha57 and 0.2-beta1
+<strong>Changelog of earlier versions:</strong> (0.1-alpha50 to 0.1-alpha57 and 0.2-beta1)
 
 https://github.com/porres/pd-cyclone/blob/master/maintenance/changelog.txt
