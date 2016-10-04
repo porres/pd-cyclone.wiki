@@ -109,7 +109,7 @@
 - Make number~ as a compiled GUI external instead of an abstraction
 - Fix remaining bugs left from 0.3 and probably some new ones
 - Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
-- Maybe also allowing cyclone to be compiled as a big single library in the same way it once used to be
+- Cyclone originally used to also compile the objects in libraries (such as "hammer" for control objects and "sickle" for signal objects). But at some point in the Pd-Extended era, only single binaries were available. So maybe also allowing cyclone to be compiled as a big single library in the same way it once used to be
 
 --------------------------------------------------
 
