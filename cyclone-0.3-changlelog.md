@@ -22,9 +22,7 @@
 
 -  Abstractions: [number~], [rect~], [saw~] and [tri~]
 
-<strong>C)</strong> 48 Objects Updated to Max5+ (up to 7.2.5): [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~]*, [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
-
-*Partially updated
+<strong>C)</strong> 48 Objects Updated to Max5+ (up to 7.2.5): [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]
 
 <strong>D)</strong> Assorted Fixes (46 Objects affected), including:
 - 23 objects that were also updated to Max5+:
