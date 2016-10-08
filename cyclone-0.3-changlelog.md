@@ -4,7 +4,7 @@
 --------------------------------------------
 
 <strong>About Cyclone 0.3:</strong>
-- In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (up to 7.2.5), which affects 54 objects. We're also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them as usual.
+- In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (up to 7.2.5), which affects 55 objects. We're also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them as usual.
 
 ----------------------------------------------
 
