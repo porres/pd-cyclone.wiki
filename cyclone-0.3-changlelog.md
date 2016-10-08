@@ -45,7 +45,7 @@
 	- [+=~] - fixed the float input bug / outputs 0 when signal not connected
 	- [pong~] - wrapping bug fix 
 	- [buffir~] - fixed weird behaviour on 64 bits
-	- [record~] - fixed the output, the reset/append messages and number of channels (how was it updated?)
+	- [record~] - fixed the output, the reset/append messages and number of channels
 	- [cycle~] - fixed the DSP reset, made the cosine table symmetric & some bugs with wrapping through the table
 	- [matrix~] - fixed list input bug (was updating gain arg) 
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
