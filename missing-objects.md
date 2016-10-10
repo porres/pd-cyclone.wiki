@@ -1,0 +1,85 @@
+Missing stuff:
+	- transport
+	- buffer~
+	- matrixctrl
+	- omx stuff
+	- pattr stuff
+	- range slider
+	- multislider
+	- fft stuff like gizmo~, fbinshift~ 
+	- fffb~
+	- breakpoint graphs/[function] (i suppose tables do this though -DK)
+	- serial (is comport even still maintained? That was never vanilla anyways -DK)
+	- sxformat 
+	- umenu
+	- does pd vanilla have meters anymore? (or was that an extended thing)
+	- radiogroup (looks like you can select multiple boxes instead of just one? - DK)
+	- info~
+	- gain~
+	- zigzag~
+	- techno~
+	- number~
+	- levelmeter~
+	- pictctrl
+	- vdp
+	- kslider
+	- all js/java stuff (although i wouldn’t know where to start in figuring out how to stick in an interpreter, i suppose we have pdlua but that’s no vanilla - DK) 
+	- ubutton
+	- clocker 
+	- if
+	- gestalt
+	- led
+	- incdec
+	- ggate
+	- gswitch
+	- stretch~ (what’s the diff between granular and dirac based? - DK)
+	- dict
+	- pitchshift~
+	- hi (how do we do hid in pd anyways? - DK)
+	- waveform~ (i suppose our tables are a basic version of these - DK)
+	- filtergraph~
+	- zplane
+	- filedate
+	- suckah (i suppose this is jit though)
+	- strippath (the opposite of makefilename in a way? I suppose this one actually isn’t too hard, just strtok for / (or \ if windows,.. well , i guess that’s the tricky part, and i’ve never seen : in mac or linux - DK))
+	-  date
+	- bline (this shouldn’t be bad either? - DK)
+	- closebang
+	- follow
+	- conformpath
+	- slide (i see this in signal for some reason, is there a slide~? Or just misplaced)
+	- folder (just pipe in ls? Dunno how this works on windows)
+	- menubar
+	- quickthresh
+	- regex (this would be fun, i use regex every now and then in vim, but not sure how to build a regex interpreter, regex is a regular language right? I took an online class on that stuff once… - DK )
+	- dropfile
+	- poly~
+	- the inlet reversed binops (like !/, i actually missed those a few weeks ago - DK)
+	- fpic (actually doable right? You can stick picture in in tcl tk i think - DK)
+	- dial
+	- midiinfo (i used to use this a lot in my max days… - DK)
+	- defer
+	- deferlow
+	- begin~ (looks like a block but for connected stuff only? Says deprecated for poly~, also pass~ and mute~ - DK
+	- preset (used this a lot in my max days too - DK)
+	- error 
+	- relativepath
+	- setclock
+	- adstatus
+	- normalize~
+	- dspstate~
+	- dsptime~
+	- sflist~
+	- sfinfo~
+	- adoutput~
+	- rect~
+	- saw~
+	- tri~
+	- ezadc~ (i know, kinda pointless, but sitll - DK)
+	- ezdac~ (i guess alex’s abstraction with slider is better? - DK)
+	- pcontrol
+	- swatch/colorpicker
+	- spectroscope~ (is this the same as scope? - DK)
+	- groove~
+	- lcd (apparently deprecated)
+	- adsr~ (i know we have the abstraction in vanilla, i actually made this an external in my own library, i’m not sure exactly how close it is to the max one, i made it have retriggers and everything, it was a pain  - DK)
