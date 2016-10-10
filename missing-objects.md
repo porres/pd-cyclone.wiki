@@ -1,5 +1,5 @@
-Missing stuff:
-	- transport
+Missing stuff
+- transport
 	- buffer~
 	- matrixctrl
 	- omx stuff
