@@ -54,7 +54,6 @@ Missing stuff
 	- regex (this would be fun, i use regex every now and then in vim, but not sure how to build a regex interpreter, regex is a regular language right? I took an online class on that stuff once… - DK )
 	- dropfile
 	- poly~
-	- the inlet reversed binops (like !/, i actually missed those a few weeks ago - DK)
 	- fpic (actually doable right? You can stick picture in in tcl tk i think - DK)
 	- dial
 	- midiinfo (i used to use this a lot in my max days… - DK)
@@ -72,9 +71,6 @@ Missing stuff
 	- sflist~
 	- sfinfo~
 	- adoutput~
-	- rect~
-	- saw~
-	- tri~
 	- ezadc~ (i know, kinda pointless, but sitll - DK)
 	- ezdac~ (i guess alex’s abstraction with slider is better? - DK)
 	- pcontrol
