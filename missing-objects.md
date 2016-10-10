@@ -1,6 +1,6 @@
-Missing stuff
-- transport
+- Missing objects:
 	- buffer~
+	- transport
 	- matrixctrl
 	- omx stuff
 	- pattr stuff
