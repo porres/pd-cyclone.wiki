@@ -8,7 +8,7 @@ Missing stuff
 	- multislider
 	- fft stuff like gizmo~, fbinshift~ 
 	- fffb~
-	- breakpoint graphs/[function] (i suppose tables do this though -DK)
+	- function (breakpoint graphs)
 	- serial (is comport even still maintained? That was never vanilla anyways -DK)
 	- sxformat 
 	- umenu
