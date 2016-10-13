@@ -27,11 +27,11 @@
 <strong>D)</strong> Assorted Fixes (46 Objects affected), including:
 - 23 objects that were also updated to Max5+:
 
-	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
-	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
-	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
-	- [bitnot~] - fixed for 64 bits
-	- [bitshift~] - fixed for 64 bits
+	- [bitand~] - fixed for 64 bits, filtering denormals & fixing the secondary inlet behaviour
+	- [bitor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
+	- [bitxor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
+	- [bitnot~] - fixed for 64 bits, filtering denormals
+	- [bitshift~] - fixed for 64 bits, filtering denormals
 	- [offer] - y values are only int
 	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
