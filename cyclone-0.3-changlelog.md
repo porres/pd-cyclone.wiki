@@ -77,7 +77,7 @@
 	- [asin] - removed protection against nan (was unchecked)
 	- [acos] - removed protection against nan (was unchecked)
 
-<strong>E)</strong> Name changes to lowcase and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
+<strong>E)</strong> Objects' namea to lowcase by default and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
 <strong>F)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [70 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [average~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [line~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rand~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [train~], [vectral~], [wave~] and [zerox~]
 
