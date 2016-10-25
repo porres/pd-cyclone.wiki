@@ -10,7 +10,7 @@
 
 <strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta):
 
-(cyclone 0.3 is still unreleased, so this is a preview list that is in constant change)
+Changes according to the last commits on this repository (still in constant change) in respect to Cyclone 0.2beta1
 
 <strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
@@ -112,6 +112,6 @@
 
 --------------------------------------------------
 
-<strong>Changelog of earlier versions:</strong> (0.1-alpha50 to 0.1-alpha57 and 0.2-beta)
+<strong>Changelog of earlier versions:</strong> (0.1-alpha50 to 0.1-alpha57 and 0.2-beta1)
 
 https://github.com/porres/pd-cyclone/blob/master/maintenance/changelog.txt
