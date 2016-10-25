@@ -8,9 +8,9 @@
 
 ----------------------------------------------
 
-<strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta):
+<strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta1):
 
-Changes according to the last commits on this repository (still in constant change) in respect to Cyclone 0.2beta1
+Changes according to the last commits on this repository (still in constant change) in respect to Cyclone 0.2beta1 - the current version at the time of the forking.
 
 <strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
@@ -67,7 +67,7 @@ Changes according to the last commits on this repository (still in constant chan
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
-	- [teeth~] - made teeth~ abstraction into a compiled object, added full compatibility/functionality
+	- [teeth~] - made teeth~ abstraction that was provided by porres and included in alpha57 into a compiled object based on the new rewrite of comb~, thus adding full compatibility/functionality to the external
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [append] - fixed useless inlet bug
