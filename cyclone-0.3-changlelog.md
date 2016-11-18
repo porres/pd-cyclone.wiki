@@ -23,10 +23,13 @@ Changes according to the last commits on this repository (still in constant chan
 -  Abstractions: [number~], [rect~], [saw~] and [tri~]
 
 <strong>C)</strong> 48 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]:
-- 6 objects still remaining to be updated to Max5+, for a total of 54 updated objects: [average~], [play~], [capture], [mousefilter], [table] and [zl].
+
+- 1 object partially uodated: [play~]
+
+- 5 objects still remaining to be updated to Max5+, for a total of 54 updated objects: [average~], [capture], [mousefilter], [table] and [zl].
 
 <strong>D)</strong> Assorted Fixes (46 Objects affected), including:
-- 23 objects that were also updated to Max5+:
+- 24 objects that were also updated to Max5+:
 
 	- [bitand~] - fixed for 64 bits, filtering denormals & fixing the secondary inlet behaviour
 	- [bitor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
@@ -51,9 +54,9 @@ Changes according to the last commits on this repository (still in constant chan
 	- [matrix~] - fixed list input bug (was updating gain arg) 
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
+	- [play~]  - fixed number of channels (not yet fully updated)
 
-- 23 objects that were up to date or not yet updated:
-	- [play~]  - fixed number of channels (not yet updated)
+- 22 objects that were up to date or not yet updated:
 	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
