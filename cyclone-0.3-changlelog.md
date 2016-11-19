@@ -52,7 +52,7 @@ Changes according to the last commits on this repository (still in constant chan
 	- [matrix~] - fixed list input bug (was updating gain arg) 
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
-	- [play~]  - fixed number of channels (not yet fully updated)
+	- [play~]  - fixed number of channels
 
 - 22 objects that were up to date or not yet updated:
 	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
