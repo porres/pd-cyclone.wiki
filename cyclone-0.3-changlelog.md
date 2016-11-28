@@ -24,7 +24,7 @@ Changes according to the last commits on this repository (still in constant chan
 
 <strong>C)</strong> 50 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~]:
 
-- 5 objects still remaining to be updated to Max5+ (for a total of 54 updated objects): [average~], [capture], [mousefilter], [table] and [zl].
+- 4 control objects still remaining to be updated to Max5+ (for a total of 54 updated objects): [capture], [mousefilter], [table] and [zl].
 
 <strong>D)</strong> Assorted Fixes (46 Objects affected), including:
 - 24 objects that were also updated to Max5+:
