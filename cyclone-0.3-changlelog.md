@@ -26,9 +26,10 @@ Changes according to the last commits on this repository (still in constant chan
 
 - 4 control objects still remaining to be updated to Max5+ (for a total of 54 updated objects): [capture], [mousefilter], [table] and [zl].
 
-<strong>D)</strong> Assorted Fixes (46 Objects affected), including:
-- 24 objects that were also updated to Max5+:
+<strong>D)</strong> Assorted Fixes (47 Objects affected), including:
+- 25 objects that were also updated to Max5+:
 
+	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits, filtering denormals & fixing the secondary inlet behaviour
 	- [bitor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
 	- [bitxor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
