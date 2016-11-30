@@ -4,7 +4,7 @@
 --------------------------------------------
 
 <strong>About Cyclone 0.3:</strong>
-- Based on 4.0 at first, Cyclone was originally developed from 2002 to 2005. This was in the Max 4 era, but development in Max 4 went up to 2007 and some features in Max 4 never made into cyclone. 
+- Based on 4.0 at first, Cyclone was originally developed from 2002 to 2005. This was in the Max 4 era, but development in Max 4 went up to 2007 and some features included in Max 4.1 and onward never made into cyclone. 
 
 - In Cyclone 0.3, we’re mainly updating the library to include missing functionalities from Max 4 and updates from Max 5+ versions - up to the current latest version of Max 7 (Max 7.3.1 when last checked). 
 
