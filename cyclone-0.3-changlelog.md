@@ -4,7 +4,11 @@
 --------------------------------------------
 
 <strong>About Cyclone 0.3:</strong>
-- In this version, we’re mainly updating cyclone to include new functionalities from Max 5+ versions (up to 7.3.1), which affects 54 objects. We're also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them as usual.
+- Based on 4.0 at first, Cyclone was originally developed from 2002 to 2005. This was in the Max 4 era, but development in Max 4 went up to 2007 and some features in Max 4 never made into cyclone. 
+
+- In Cyclone 0.3, we’re mainly updating the library to include missing functionalities from Max 4 and updates from Max 5+ versions - up to the current latest version of Max 7 (Max 7.3.1 when last checked). 
+
+- We're also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them as usual.
 
 ----------------------------------------------
 
