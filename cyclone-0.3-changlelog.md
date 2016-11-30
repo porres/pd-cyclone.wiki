@@ -34,11 +34,11 @@ Changes according to the last commits on this repository (still in constant chan
 - 25 objects that were also updated to Max5+:
 
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
-	- [bitand~] - fixed for 64 bits, filtering denormals & fixing the secondary inlet behaviour
-	- [bitor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
-	- [bitxor~] - fixed for 64 bit, filtering denormals & fixing the secondary inlet behaviour
-	- [bitnot~] - fixed for 64 bits, filtering denormals
-	- [bitshift~] - fixed for 64 bits, filtering denormals
+	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
+	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitnot~] - fixed for 64 bits
+	- [bitshift~] - fixed for 64 bits
 	- [offer] - y values are only int
 	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
