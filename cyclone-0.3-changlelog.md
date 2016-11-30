@@ -93,15 +93,14 @@ Changes according to the last commits on this repository (still in constant chan
 
 - High priority (a final release won’t be available until this is complete):
    - Finish updating remaining objects
-   - Still revising and Rewriting the whole documentation (yet to include meta and related objects)
-   - Still working on some of the new objects (such as [filtercoeff~] / [cascade~] and others)
+   - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
-   - Still working on some known bugs (although not all known bugs shall be fixed by the final release)
-   - Make rect~ / tri~ and saw~ as compiled externals instead of abstractions
-   - Cleaning up and reorganising the new build system
-   - new objects: unjoin / tapin~ / tapout~ 
-   - Think about cyclist, maxmode and other libraries (such as "hammer" for control objects and "sickle" for signal objects)
+   - Work on known bugs (not all known bugs will make the 0.3 release anyway)
+   - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
+   - Work on even newer objects (such unjoin / tapin~ / tapout~)
+   - Make rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
+   - Finish cleaning up and reorganising the new build system
 
 -------------------------------------------------
 
@@ -110,7 +109,6 @@ Changes according to the last commits on this repository (still in constant chan
 - Create a new [buffer~]  object for handling multichannel and buffer~ related objects
 - Create a new [transport] object for dealing with max time format
 - create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl
-- Make number~ as a compiled GUI external instead of an abstraction 
 - Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
 - Keep fixing bugs
 
