@@ -29,8 +29,9 @@ Changes in respect to Cyclone 0.2beta1 - the current version at the time of the 
 <strong>D)</strong> 50 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
 <strong>E)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. These may be considered "bugs" as cyclone used to be proposed as a Max 4 compatible library and has features up to Max 4.6.
-- [linedrive] considered a control object (Max) instead of a signal object (MSP), this happened when Max/MSP got merged as one entity into the Max 4 era - refelcting in the object's code being moved to the set of control objects.
-- 
+
+[linedrive] considered a control object (Max) instead of a signal object (MSP), this happened when Max/MSP got merged as one entity into the Max 4 era - refelcting in the object's code being moved to the set of control objects.
+
 
 
 <strong>F)</strong> Assorted Fixes (47 Objects affected), including:
