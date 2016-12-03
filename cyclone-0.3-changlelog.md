@@ -30,7 +30,7 @@ Changes in respect to Cyclone 0.2beta1 - the current version at the time of the 
 
 <strong>E)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. These may be considered "bugs" as cyclone used to be proposed as a Max 4 compatible library and has features up to Max 4.6.
 
-* [linedrive] considered a control object (Max) instead of a signal object (MSP), this happened when Max/MSP got merged as one entity into the Max 4 era - refelcting in the object's code being moved to the set of control objects.
+* [linedrive] is now considered a control object (Max) instead of a signal object (MSP). At the time of Max 4.0, it used to be distributed in the MSP package, but this changed when Max/MSP got merged as one entity into the Max 4 era - this refelcts in the object's code being moved to the set of control objects and counted as such, nothing else.
 
 
 
