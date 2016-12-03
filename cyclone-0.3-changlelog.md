@@ -4,7 +4,7 @@
 --------------------------------------------
 
 <strong>About Cyclone 0.3:</strong>
-- Based on 4.0 at first, Cyclone was originally developed from 2002 to 2005. This was in the Max 4 era, which went up to 2007 (with Max 4.6.3) and some features included in Max after 4.0 never made into cyclone. In Cyclone 0.3, we’re mainly updating the library to include missing functionalities from Max 4 and updates from Max 5+ versions - up to the current latest version of Max 7 (Max 7.3.1 when last checked). 
+- Based on 4.0 at first, Cyclone was originally developed from 2002 to 2005. This was in the Max 4 era - which went up to 2007 (with Max 4.6.3) - and some features included in Max after 4.0 never made into cyclone. In Cyclone 0.3, we’re mainly updating the library to include missing functionalities from Max 4 and updates from Max 5+ versions - up to the current latest version (Max 7.3.1 when last checked). 
 
 - We're also adding new objects and completely rewriting the documentation, besides searching for bugs and fixing them.
 
@@ -12,21 +12,28 @@
 
 <strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta1):
 
-Changes according to the last commits on this repository (still in constant change) in respect to Cyclone 0.2beta1 - the current version at the time of the forking.
+Changes in respect to Cyclone 0.2beta1 - the current version at the time of the forking.
 
-<strong>A)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'), which are: 
+<strong>A)</strong> Restoring the original cyclone goal of Max/MSP compatibility.
+
+<strong>B)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'). These were put in cyclone 0.2 into a newely named library ('nettles') but they are now restored to the original cyclone library. The objects are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
-<strong>B)</strong> 45 New objects: 
+<strong>C)</strong> 45 New objects: 
 - Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
 *Alphanumeric versions of objects in the cyclone library
 
 -  Abstractions: [number~], [rect~], [saw~] and [tri~]
 
-<strong>C)</strong> 50 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
+<strong>D)</strong> 50 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
-<strong>D)</strong> Assorted Fixes (47 Objects affected), including:
+<strong>E)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. These may be considered "bugs" as cyclone used to be proposed as a Max 4 compatible library and has features up to Max 4.6.
+- [linedrive] considered a control object (Max) instead of a signal object (MSP), this happened when Max/MSP got merged as one entity into the Max 4 era - refelcting in the object's code being moved to the set of control objects.
+- 
+
+
+<strong>F)</strong> Assorted Fixes (47 Objects affected), including:
 - 25 objects that were also updated to Max5+:
 
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
