@@ -14,7 +14,7 @@
 
 Changes in respect to Cyclone 0.2beta1 - the current version at the time of the forking.
 
-<strong>A)</strong> Restoring the original cyclone goal of Max/MSP compatibility in the project's 'readme'.
+<strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
 <strong>B)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'). These were put in cyclone 0.2 into a newely named library ('nettles') but they are now restored to the original cyclone library. The objects are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
