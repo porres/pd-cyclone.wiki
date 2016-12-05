@@ -9,7 +9,7 @@
 
 	- Since the original author abandoned the project in 2005 at version 0.1alpha55, cyclone was incorporated in Pd-Extended where it had only a minor update (0.1alpha56). After the Pd Extended era, a new maintenance phase released cyclone 0.2beta, still closely related to the latest 0.1alpha releases.
 
-- Updating the library to Max 7:
+- Cyclone 0.3 is up to date with Max 7:
 
 	- Early developments in cyclone were based on Max 4.0 and some features included in Max after 4.0 were never adopted. Cyclone 0.3 updates the library by including missing functionalities from Max 4 and updates from Max 5+ versions up to the current latest version (Max 7.3.1 when last checked). 
 
