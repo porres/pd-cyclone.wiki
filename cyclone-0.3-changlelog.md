@@ -7,7 +7,7 @@
 
 - Cyclone 0.3 is up to date with Max 7:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0 and it still had missing functionalities from latest versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
+	- Cyclone development starts in 2002 at the time of Max 4.0 and its latest development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
 
 - The major overhaul since 2005:
 
