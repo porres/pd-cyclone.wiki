@@ -19,7 +19,7 @@
 
 <strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta1):
 
-Changes in respect to Cyclone 0.2beta1 - the current version at the time of the forking.
+Changes in respect to Cyclone 0.2beta1: 
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
