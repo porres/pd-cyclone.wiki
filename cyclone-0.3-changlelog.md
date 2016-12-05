@@ -9,11 +9,11 @@
 
 	- Cyclone development starts in 2002 at the time of Max 4.0 and it still had missing functionalities from latest versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
 
-- Cyclone 0.3 also adds new objects and presents a completely rewriten documentation, besides numerous bug fixes.
-
-- Cyclone 0.3 is the major overhaul since 2005:
+- The major overhaul since 2005:
 
 	- Since the original author abandoned the project in 2005 at version 0.1alpha55, cyclone was incorporated in Pd-Extended where it had only a minor update (0.1alpha56). After the Pd Extended era, a new maintenance phase released cyclone 0.2beta, still closely related to the latest 0.1alpha releases.
+
+- This release also adds new objects and presents a completely rewriten documentation, besides numerous bug fixes.
 
 ----------------------------------------------
 
