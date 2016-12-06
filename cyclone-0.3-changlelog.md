@@ -47,7 +47,7 @@
 
 - Objects that also required updates to Max5+ (4 objects): 
 	- [capture] - input for anything (not yet)
-	- [coll] - renumber2 method
+	- [coll] - renumber2 method / 2nd argument
 	- [sustain] - bang method (?)
 	- [uzi] - was missing the 2nd argument 
 	- [zl] - some methods (not yet)
