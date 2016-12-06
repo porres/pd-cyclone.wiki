@@ -81,7 +81,7 @@
 	- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
-        - [index~] - fixed the input channel clipping
+	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
