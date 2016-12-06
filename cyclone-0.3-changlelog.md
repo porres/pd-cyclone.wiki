@@ -38,16 +38,24 @@
 
 <strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may be consired "bugs".
 
-	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
-	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
-	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
-	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
-	- [bitnot~] - fixed for 64 bits
-	- [bitshift~] - fixed for 64 bits
-	- [offer] - y values are only int
+- Objects that didn't require updates to Max5+ (5 objects): 
+	- [anal] - Max size to 16384
+	- [slide~] - reset/slide_up/slide_down methods
+	- [mousestate] - mode method
+	- [substitute] - 3rd argument (not yet)
+	- [funbuf] - cut message (not yet)
+
+- Objects that also required updates to Max5+ (4 objects): 
+	- [capture] - input for anything (not yet)
+	- [coll] - renumber2 method
+	- [sustain] - bang method (?)
+	- [uzi] - was missing the 2nd argument 
 
 
-<strong>G)</strong> Assorted Fixes (48 Objects affected), including:
+	- [zl] - some methods (not yet)
+
+
+<strong>G)</strong> Assorted Fixes (47 Objects affected), including:
 - 25 objects that were also updated to Max5+:
 
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
@@ -57,12 +65,12 @@
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
 	- [offer] - y values are only int
-	- [coll] - input order, renumber2 method missing (still has known bugs remaining to be fixed)
+	- [coll] - input order (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
 	- [mtr] - input for anythings
 	- [sustain] - input methods, order of flushing noteoffs
 	- [funnel] - fixed the bang method
-	- [uzi]: - fixed the ever missing 2nd argument & default arg
+	- [uzi]: - fixed the default arg
 	- [curve~] - fixed factor (argument/3rd inlet) & max truplets
 	- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: 		crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, 		added properties windows!
 	- [count~] - fixed the min message, set message and 2nd inlet 
@@ -76,13 +84,12 @@
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 23 objects that were up to date or not yet updated:
+- 22 objects that were up to date or not yet updated:
 	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
-	- [anal] - Max size to 16384
 	- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
@@ -95,7 +102,7 @@
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [append] - fixed useless inlet bug
-	- [slide~] - added missing reset/slide_up/slide_down message methods, fixed reaching 		target outputs. 
+	- [slide~] - fixed the output reaching the target 
 	- [sampstoms~] - float input now reflects on signal output
 	- [mstosamps~] - float input now reflects on signal output
 	- [asin] - removed protection against nan (was unchecked)
