@@ -36,9 +36,15 @@
 
 <strong>E)</strong> 51 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
-<strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. These may be considered "bugs" as cyclone can be considered a Max 4 compatible library.
+<strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may be consired "bugs".
 
-* wait for it...
+	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
+	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
+	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitxor~] - fixed for 64 bit & fixing the secondary inlet behaviour
+	- [bitnot~] - fixed for 64 bits
+	- [bitshift~] - fixed for 64 bits
+	- [offer] - y values are only int
 
 
 <strong>G)</strong> Assorted Fixes (48 Objects affected), including:
