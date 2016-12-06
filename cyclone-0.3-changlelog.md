@@ -41,7 +41,7 @@
 * wait, there's more
 
 
-<strong>G)</strong> Assorted Fixes (47 Objects affected), including:
+<strong>G)</strong> Assorted Fixes (48 Objects affected), including:
 - 25 objects that were also updated to Max5+:
 
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
@@ -70,7 +70,7 @@
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 22 objects that were up to date or not yet updated:
+- 23 objects that were up to date or not yet updated:
 	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
@@ -80,6 +80,7 @@
 	- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
+        - [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
