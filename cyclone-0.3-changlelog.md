@@ -34,12 +34,11 @@
 
 *Alphanumeric versions of objects in the cyclone library
 
-<strong>E)</strong> 50 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
+<strong>E)</strong> 51 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
 <strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. These may be considered "bugs" as cyclone can be considered a Max 4 compatible library.
 
-* [linedrive] is now considered a control object (Max) instead of a signal object (MSP). At the time of Max 4.0, it used to be distributed in the MSP package, but this changed when Max/MSP got merged as one entity into the Max 4 era - this refelcts in the object's code being moved to the set of control objects and counted as such, nothing else.
-* wait, there's more
+* wait for it...
 
 
 <strong>G)</strong> Assorted Fixes (48 Objects affected), including:
