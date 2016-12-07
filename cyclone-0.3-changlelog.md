@@ -94,7 +94,7 @@ Find detailed changelog below
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
-	- [kink~] - fixed restrains for argument and signal input on 2nd inlet (?)
+	- [kink~] - fixed restrains for argument
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
 	- [index~] - fixed the input channel clipping
