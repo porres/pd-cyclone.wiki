@@ -44,7 +44,7 @@
 	- [mousestate] - mode method (not yet)
 	- [substitute] - 3rd argument (not yet)
 	- [funbuf] - cut message (not yet)
-	- [vectral~] - clear / size methods
+	- [vectral~] - clear / size methods (not yet)
 
 - Objects that also required updates to Max5+ (4 objects): 
 	- [capture] - input for anything (not yet)
