@@ -11,7 +11,7 @@ When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was
 
 - 1) Objects updated up to Max 7:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
+	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked).
 
 - 2) New objects 
 
@@ -44,6 +44,12 @@ Find detailed changelog below
 
 <strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may be consired "bugs".
 
+- Objects that also required updates to Max5+ (4 objects): 
+	- [uzi] - was missing the 2nd argument 
+	- [capture] - input for anything (not yet)
+	- [coll] - renumber2 method / 2nd argument (not yet)
+	- [zl] - some methods (not yet)
+
 - Objects that didn't require updates to Max5+ (6 objects): 
 	- [anal] - Max size to 16384
 	- [slide~] - reset/slide_up/slide_down methods
@@ -52,15 +58,8 @@ Find detailed changelog below
 	- [funbuf] - cut message (not yet)
 	- [vectral~] - clear / size methods (not yet)
 
-- Objects that also required updates to Max5+ (4 objects): 
-	- [capture] - input for anything (not yet)
-	- [coll] - renumber2 method / 2nd argument
-	- [uzi] - was missing the 2nd argument 
-	- [zl] - some methods (not yet)
-
-
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
-- 25 objects that were also updated to Max5+:
+- 25 objects that were also updated:
 
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
