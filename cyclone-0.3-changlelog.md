@@ -32,11 +32,11 @@ Find detailed changelog below
 
 <strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is now included as an extra "attribute".
 
-<strong>D)</strong> 45 New objects: 
+<strong>D)</strong> 45 New objects, including: 
 
--  Abstractions: [number~], [rect~], [saw~] and [tri~]
+-  4 Abstractions: [number~], [rect~], [saw~] and [tri~]
 
-- Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
+- 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
 *Alphanumeric versions of objects in the cyclone library
 
