@@ -119,7 +119,7 @@
 <strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating remaining objects ([capture], [mousefilter], [table] and [zl]).
+   - Finish updating remaining objects
    - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
