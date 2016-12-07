@@ -5,7 +5,7 @@
 
 <strong>About Cyclone 0.3:</strong>
 
-Cyclone history and context:
+Cyclone's history and contextualization:
 
 When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2beta" was released, still closely related to the latest 0.1alpha releases. This new cyclone 0.3 release is the major overhaul since 2005 and includes:
 
