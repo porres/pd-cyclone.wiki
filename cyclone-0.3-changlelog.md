@@ -44,11 +44,12 @@ Find detailed changelog below
 
 <strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may be consired "bugs".
 
-- Objects that also required updates to Max5+ (4 objects): 
+- Objects that also required updates to Max5+ (5 objects): 
 	- [uzi] - was missing the 2nd argument 
 	- [capture] - input for anything (not yet)
 	- [coll] - renumber2 method / 2nd argument (not yet)
 	- [zl] - some methods (not yet)
+	- [onebang] - no method for ‘stop' / anything - no right outlet
 
 - Objects that didn't require updates to Max5+ (6 objects): 
 	- [anal] - Max size to 16384
@@ -124,7 +125,7 @@ Find detailed changelog below
 <strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating objects not yet updated until reaching the total of 62 objects in need of updates
+   - Finish updating objects not yet updated until reaching the total of 63 objects in need of updates
    - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
