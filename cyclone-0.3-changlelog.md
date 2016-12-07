@@ -124,7 +124,7 @@ Find detailed changelog below
 <strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating remaining objects
+   - Finish updating objects not yet updated until reaching the total of 62 objects in need of updates
    - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
