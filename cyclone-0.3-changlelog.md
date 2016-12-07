@@ -11,7 +11,7 @@ When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was
 
 - Updating objects to Max 7:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0 and its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
+	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version (Max 7.3.1 when last checked). 
 
 - Adding new objects and presenting a completely rewriten documentation, besides numerous bug fixes.
 
