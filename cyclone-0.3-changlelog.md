@@ -52,10 +52,10 @@ Find detailed changelog below
 
 - Objects that didn't require updates to Max5+ (7 objects): 
 	- [anal] - Max size to 16384
+	- [substitute] - 1st only mode
 	- [onebang] - no method for ‘stop' / anything - no right outlet
 	- [slide~] - reset/slide_up/slide_down methods
 	- [mousestate] - mode method (not yet)
-	- [substitute] - 3rd argument (not yet)
 	- [funbuf] - cut message (not yet)
 	- [vectral~] - clear / size methods (not yet)
 
