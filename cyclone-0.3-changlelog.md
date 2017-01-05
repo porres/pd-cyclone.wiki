@@ -32,9 +32,9 @@ Find detailed changelog below
 
 <strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is now included as an extra "attribute".
 
-<strong>D)</strong> 45 New objects, including: 
+<strong>D)</strong> 46 New objects, including: 
 
--  4 Abstractions: [number~], [rect~], [saw~] and [tri~]
+-  5 Abstractions: [buffer~], [number~], [rect~], [saw~] and [tri~]
 
 - 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
@@ -60,8 +60,8 @@ Find detailed changelog below
 	- [vectral~] - clear / size methods (not yet)
 
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
-- 25 objects that were also updated:
-
+- 26 objects that were also updated:
+	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
 	- [bitor~] - fixed for 64 bit & fixing the secondary inlet behaviour
@@ -88,8 +88,7 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 22 objects that were up to date or not yet updated:
-	- [mousefilter] - it wasn't filtering on the click moment (not yet updated)
+- 21 objects that were up to date:
 	- [!/] - div by 0 is now 0
 	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
@@ -132,14 +131,13 @@ Find detailed changelog below
    - Work on known bugs (not all known bugs will make the 0.3 release anyway)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
    - Work on even newer objects (such unjoin / tapin~ / tapout~)
-   - Make rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
    - Finish cleaning up and reorganising the new build system
 
 -------------------------------------------------
 
 <strong>To do for the next release (cyclone 0.4):</strong>
 
-- Create a new [buffer~]  object for handling multichannel and buffer~ related objects
+- Make buffer~ / rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
 - Create a new [transport] object for dealing with max time format
 - create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl
 - Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progess" list
