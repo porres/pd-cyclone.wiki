@@ -69,7 +69,7 @@ Find detailed changelog below
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
 	- [offer] - y values are only int
-	- [funbuff] - no otput on 2nd inlet for find method / floats converted to int on input
+	- [funbuff] - no output on 2nd inlet for find method / floats converted to int on input / set shouldn't clear contents
 	- [slide~] - fixed the output reaching the target 
 	- [coll] - input order (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
