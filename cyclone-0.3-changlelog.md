@@ -55,7 +55,7 @@ Find detailed changelog below
 	- [substitute] - 1st only mode
 	- [onebang] - no method for ‘stop' / anything - no right outlet
 	- [slide~] - reset/slide_up/slide_down methods
-	- [funbuf] - clipboard operations
+	- [funbuff] - clipboard operations
 	- [mousestate] - mode methods (not yet)
 	- [vectral~] - clear / size methods (not yet)
 
@@ -69,7 +69,7 @@ Find detailed changelog below
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
 	- [offer] - y values are only int
-	- [funbuff] - find method
+	- [funbuff] - no otput on 2nd inlet for find method / floats converted to int on input
 	- [slide~] - fixed the output reaching the target 
 	- [coll] - input order (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
