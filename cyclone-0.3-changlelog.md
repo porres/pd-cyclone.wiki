@@ -7,7 +7,7 @@
 
 Cyclone's history and contextualization:
 
-When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2beta" was released, still closely related to the latest 0.1alpha releases. This new cyclone 0.3 release is the major overhaul since 2005 and includes:
+When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2beta" was released, still closely related to the latest 0.1alpha releases. This new cyclone 0.3 release is the major overhaul since 2005 and includes:
 
 - 1) Objects updated up to Max 7:
 
@@ -15,7 +15,7 @@ When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was
 
 - 2) New objects 
 
-- 3) Completely rewriten documentation
+- 3) Completely rewritten documentation
 
 - 4) Numerous bug fixes
 
@@ -30,7 +30,7 @@ Find detailed changelog below
 <strong>B)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'). Cyclone 0.2beta had these objects into a newely library named 'nettles' but they are now restored in the original cyclone library. The objects are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
-<strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is now included as an extra "attribute".
+<strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is will be soon reeintroduced as an extra "attribute".
 
 <strong>D)</strong> 46 New objects, including: 
 
@@ -38,13 +38,13 @@ Find detailed changelog below
 
 - 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
-*Alphanumeric versions of objects in the cyclone library
+*Alphanumeric versions of the objects in the cyclone library
 
-<strong>E)</strong> 52 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~] , [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
+<strong>E)</strong> 51 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
-<strong>F)</strong> Updates/Missing fucntionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may be consired "bugs".
+<strong>F)</strong> Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs".
 
-- Objects that also required updates to Max5+ (4 objects): 
+- Objects that also required updates to Max5+ as listed above (4 objects): 
 	- [uzi] - was missing the 2nd argument 
 	- [capture] - input for anything (not yet)
 	- [coll] - renumber2 method / 2nd argument (not yet)
@@ -55,12 +55,12 @@ Find detailed changelog below
 	- [substitute] - 1st only mode
 	- [onebang] - no method for ‘stop' / anything - no right outlet
 	- [slide~] - reset/slide_up/slide_down methods
-	- [mousestate] - mode method (not yet)
-	- [funbuf] - cut message (not yet)
+	- [funbuf] - clipboard operations
+	- [mousestate] - mode methods (not yet)
 	- [vectral~] - clear / size methods (not yet)
 
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
-- 26 objects that were also updated:
+- 28 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -69,6 +69,8 @@ Find detailed changelog below
 	- [bitnot~] - fixed for 64 bits
 	- [bitshift~] - fixed for 64 bits
 	- [offer] - y values are only int
+	- [funbuff] - find method
+	- [slide~] - fixed the output reaching the target 
 	- [coll] - input order (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
 	- [mtr] - input for anythings
@@ -88,9 +90,8 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 21 objects that were up to date:
+- 19 objects that did not need updates:
 	- [!/] - div by 0 is now 0
-	- [funbuff] - find method
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
 	- [kink~] - fixed restrains for argument
@@ -105,7 +106,6 @@ Find detailed changelog below
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [append] - fixed useless inlet bug
-	- [slide~] - fixed the output reaching the target 
 	- [sampstoms~] - float input now reflects on signal output
 	- [mstosamps~] - float input now reflects on signal output
 	- [asin] - removed protection against nan (was unchecked)
@@ -115,20 +115,20 @@ Find detailed changelog below
 
 <strong>I)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [66 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
 
-<strong>J)</strong> Completely rewriten and redesigned documentation
+<strong>J)</strong> Completely rewritten and redesigned documentation
 
-<strong>K)</strong> New redesigned [output~] abstraction
+<strong>K)</strong> replaced the [output~] abstraction by an extra named [out~]
 
 ———————————————————————————————————————————
 
 <strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating objects not yet updated until reaching the total of 63 objects in need of updates
+   - Finish updating objects not yet updated
    - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
-- Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version)
-   - Work on known bugs (not all known bugs will make the 0.3 release anyway)
+- Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version's To Do list)
+   - Work on known bugs (not all known bugs will make the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
    - Work on even newer objects (such unjoin / tapin~ / tapout~)
    - Finish cleaning up and reorganising the new build system
