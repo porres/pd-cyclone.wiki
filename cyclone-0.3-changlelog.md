@@ -60,7 +60,7 @@ Find detailed changelog below
 	- [coll] - renumber2 method / 2nd argument
 	- [capture] - input for anything (not yet)
 	- [zl] - some methods (not yet)
-[comment] - some GUI functionalities and attributes (not yet) - this object will not be fulle compliant to Max 7, but will receive a partial upgrade plus some fixes. 
+	- [comment] - some GUI functionalities and attributes (not yet) - this object will not be fulle compliant to Max 7, but will receive a partial upgrade plus some fixes. 
 
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
 - 28 objects that were also updated:
