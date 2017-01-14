@@ -32,8 +32,7 @@ Find detailed changelog below
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is now as an extra "attribute".
-
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality introduced in Max 4.0.8 for not searching for a file and the threaded feature is now as an extra "attribute" (@threaded 0/1).
 
 <strong>D)</strong> 46 New objects, including: 
 
@@ -47,13 +46,7 @@ Find detailed changelog below
 
 <strong>F)</strong> Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs".
 
-- Objects that also required updates to Max5+ as listed above (4 objects): 
-	- [uzi] - was missing the 2nd argument 
-	- [coll] - renumber2 method / 2nd argument
-	- [capture] - input for anything (not yet)
-	- [zl] - some methods (not yet)
-
-- Objects that didn't require updates to Max5+ (7 objects): 
+- Objects that only needed updates from Max 4 and didn't require updates to Max5+ (7 objects): 
 	- [anal] - Max size to 16384
 	- [substitute] - 1st only mode
 	- [onebang] - no method for ‘stop' / anything - no right outlet
@@ -61,6 +54,13 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [mousestate] - mode methods (not yet)
 	- [vectral~] - clear / size methods (not yet)
+
+- Objects that also required updates to Max5+ (4 objects): 
+	- [uzi] - was missing the 2nd argument 
+	- [coll] - renumber2 method / 2nd argument
+	- [capture] - input for anything (not yet)
+	- [zl] - some methods (not yet)
+        - [comment] - some GUI functionalities and attributes (not yet) - this object will not be fulle compliant to Max 7, but will receive a partial upgrade plus some fixes. 
 
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
 - 28 objects that were also updated:
@@ -127,7 +127,8 @@ Find detailed changelog below
 <strong>In progress for cyclone 0.3:</strong>
 
 - High priority (a final release won’t be available until this is complete):
-   - Finish updating objects not yet updated
+   - Finish updating objects not yet updated: [mousestate], [vectral~], [capture], [zl] and [comment]
+
    - Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version's To Do list)
