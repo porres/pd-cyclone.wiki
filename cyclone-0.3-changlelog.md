@@ -47,19 +47,19 @@ Find detailed changelog below
 <strong>F)</strong> Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs".
 
 - Objects that only needed updates from Max 4 and didn't require updates to Max5+ (7 objects): 
-	- [anal] - Max size to 16384
+	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
-	- [onebang] - no method for ‘stop' / anything - no right outlet
-	- [slide~] - reset/slide_up/slide_down methods
+	- [onebang] - ‘stop' method / input for anything / right outlet
+	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
 	- [mousestate] - mode methods (not yet)
-	- [vectral~] - clear / size methods (not yet)
+	- [vectral~] - clear / size methods (not yet - object is also buggy and non functional)
 
 - Objects that also required updates to Max5+ (4 objects): 
-	- [uzi] - was missing the 2nd argument 
+	- [uzi] - 2nd argument 
 	- [coll] - renumber2 method / 2nd argument
 	- [capture] - input for anything (not yet)
-	- [zl] - some methods (not yet)
+	- [zl] - some missing methods (not yet)
 	- [comment] - some GUI functionalities and attributes (not yet) - this object will not be fulle compliant to Max 7, but will receive a partial upgrade plus some fixes. 
 
 <strong>G)</strong> Assorted Fixes (47 Objects affected), including:
