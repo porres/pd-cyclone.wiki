@@ -49,7 +49,7 @@ Find detailed changelog below
 
 - Objects that also required updates to Max5+ as listed above (4 objects): 
 	- [uzi] - was missing the 2nd argument 
-	- [coll] - renumber2 method / 2nd argument (still has known bugs to fix)
+	- [coll] - renumber2 method / 2nd argument
 	- [capture] - input for anything (not yet)
 	- [zl] - some methods (not yet)
 
