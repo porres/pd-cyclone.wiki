@@ -42,27 +42,21 @@ Find detailed changelog below
 
 *Alphanumeric versions of the objects in the cyclone library
 
-<strong>E)</strong> 52 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
+<strong>E)</strong> Updated objects (57 Objects affected), including:
+- 52 objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
-<strong>F)</strong> Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs".
+* Objects that also required updates to Max5+ (4 objects): 
+	- [uzi] - 2nd argument 
+	- [coll] - renumber2 method / 2nd argument
 
-- Objects that only needed updates from Max 4 and didn't require updates to Max5+ (7 objects): 
+- 5 Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
 	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
 	- [onebang] - ‘stop' method / input for anything / right outlet
 	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
-	- [mousestate] - mode methods (not yet)
-	- [vectral~] - clear / size methods (not yet - object is also buggy and non functional)
 
-- Objects that also required updates to Max5+ (4 objects): 
-	- [uzi] - 2nd argument 
-	- [coll] - renumber2 method / 2nd argument
-	- [capture] - input for anything (not yet)
-	- [zl] - some missing methods (not yet)
-	- [comment] - some GUI functionalities and attributes (not yet) - this object will not be fulle compliant to Max 7, but will receive a partial upgrade plus some fixes. 
-
-<strong>G)</strong> Assorted Fixes (47 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (47 Objects affected), including:
 - 28 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
@@ -114,13 +108,13 @@ Find detailed changelog below
 	- [asin] - removed protection against nan (was unchecked)
 	- [acos] - removed protection against nan (was unchecked)
 
-<strong>H)</strong> Objects' names to lowcase by default and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
+<strong>G)</strong> Objects' names to lowcase by default and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
-<strong>I)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [66 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
+<strong>H)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [66 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
 
-<strong>J)</strong> Completely rewritten and redesigned documentation
+<strong>I)</strong> Completely rewritten and redesigned documentation
 
-<strong>K)</strong> replaced the [output~] abstraction by an extra named [out~]
+<strong>J)</strong> replaced the [output~] abstraction by an extra named [out~]
 
 ———————————————————————————————————————————
 
