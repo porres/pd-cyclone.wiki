@@ -32,7 +32,7 @@ Find detailed changelog below
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is will be soon reeintroduced as an extra "attribute".
+<strong>C)</strong> Removing the extra "threaded" feature as a 2nd argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - this feature is now as an extra "attribute".
 
 
 <strong>D)</strong> 46 New objects, including: 
@@ -43,14 +43,14 @@ Find detailed changelog below
 
 *Alphanumeric versions of the objects in the cyclone library
 
-<strong>E)</strong> 51 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
+<strong>E)</strong> 52 Objects Updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll], [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] and [wave~].
 
 <strong>F)</strong> Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs".
 
 - Objects that also required updates to Max5+ as listed above (4 objects): 
 	- [uzi] - was missing the 2nd argument 
+	- [coll] - renumber2 method / 2nd argument (still has known bugs to fix)
 	- [capture] - input for anything (not yet)
-	- [coll] - renumber2 method / 2nd argument (not yet)
 	- [zl] - some methods (not yet)
 
 - Objects that didn't require updates to Max5+ (7 objects): 
