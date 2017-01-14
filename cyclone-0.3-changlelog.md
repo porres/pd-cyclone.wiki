@@ -47,7 +47,7 @@ Find detailed changelog below
 
 *Objects that also required updates from Max4: uzi (2nd argument) / coll (renumber2 method / 2nd argument).
 
-- 5 Updates/Missing functionalities from Max 4: Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
+- Updates/Missing functionalities from Max 4 (5 Objects affected): Some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
 	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
 	- [onebang] - ‘stop' method / input for anything / right outlet
