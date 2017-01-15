@@ -119,7 +119,7 @@ Find detailed changelog below
 
 ———————————————————————————————————————————
 
-<strong>In progress for cyclone 0.3:</strong>
+<strong>In progress for cyclone 0.3 (which is currently in "alpha stage"):</strong>
 
 - High priority (a final release won’t be available until this is complete):
    - For Beta Release: Finish updating objects not yet updated: [mousestate], [vectral~], [capture], [zl] and [comment]
