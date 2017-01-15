@@ -121,12 +121,12 @@ Find detailed changelog below
 
 <strong>In progress for cyclone 0.3 (which is currently in "alpha stage"):</strong>
 
-- High priority (a final release won’t be available until this is complete):
-   - For Beta Release: Finish updating objects not yet updated: [mousestate], [vectral~], [capture], [zl] and [comment]
+- High priority:
+   - For Beta Release: Finish updating objects not yet updated: [mousestate], [vectral~], [capture], [zl] and [comment].
 
    - For Final Release: Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
 
-- Low priority (a final release can be made available before doing this. If so, remaining items will go to the next 0.4 version's To Do list)
+- Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
    - Work on known bugs (not all known bugs will make the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
    - Work on even newer objects (such unjoin / tapin~ / tapout~)
