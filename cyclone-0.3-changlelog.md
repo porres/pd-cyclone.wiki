@@ -69,7 +69,7 @@ Find detailed changelog below
 	- [offer] - y values are only int
 	- [funbuff] - no output on 2nd inlet for find method / floats converted to int on input / set shouldn't clear contents / got rid of useless "reduce" and inexisting method
 	- [slide~] - fixed the output reaching the target 
-	- [coll] - input order (still has known bugs remaining to be fixed)
+	- [coll] - input order, 3rd outlet bang (still has known bugs remaining to be fixed)
 	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message (still has known 	bugs remaining to be fixed)
 	- [mtr] - input for anythings
 	- [sustain] - input methods, order of flushing noteoffs
