@@ -57,7 +57,7 @@ Find detailed changelog below
 *Objects that also required updates from Max4: uzi (2nd argument) / coll (renumber2 method / 2nd argument).
 
 
-<strong>F)</strong> Assorted Fixes (47 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (48 Objects affected), including:
 - 28 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
@@ -88,7 +88,7 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 19 objects that did not need updates:
+- 20 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
@@ -98,6 +98,7 @@ Find detailed changelog below
 	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width == 1 - also fixed the way phase onset actually works.
+	- [spike~] - fixed the time resolution (it was off by one sample).
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
 	- [teeth~] - made teeth~ abstraction that was provided by porres and included in alpha57 into a compiled object based on the new rewrite of comb~, thus adding full compatibility/functionality to the external
