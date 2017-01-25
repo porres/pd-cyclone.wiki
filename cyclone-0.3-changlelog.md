@@ -123,9 +123,9 @@ Find detailed changelog below
 <strong>In progress for cyclone 0.3 (which is currently in "alpha stage"):</strong>
 
 - High priority:
-   - For Beta Release: Finish updating objects not yet updated: [mousestate], [vectral~], [capture], [zl] and [comment].
+   - For Beta Release: Finish fixing and updating objects (still not updated objects are: [mousestate], [vectral~], [capture], [zl] and [comment]).
 
-   - For Final Release: Finish revising and Rewriting the whole documentation (yet to include meta and related objects)
+   - For Final Release: Finish revising and rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
    - Work on known bugs (not all known bugs will make the 0.3 release)
