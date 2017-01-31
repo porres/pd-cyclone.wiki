@@ -89,10 +89,11 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 19 objects that did not need updates:
+- 20 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
+	- [rampsmooth~] - fixed the bug where it was extrapolating the value for 1 sample (still has another known bug to be fixed).
 	- [kink~] - fixed restrains for argument
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
