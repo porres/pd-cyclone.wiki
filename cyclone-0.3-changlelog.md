@@ -47,7 +47,7 @@ Find detailed changelog below
 - 5 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
 	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
-	- [onebang] - ‘stop' method / input for anything / right outlet
+	- [onebang] - 'stop' method / input for anything / right outlet
 	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
 
