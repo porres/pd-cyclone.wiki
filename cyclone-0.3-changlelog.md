@@ -57,7 +57,7 @@ Find detailed changelog below
 
 
 <strong>F)</strong> Assorted Fixes (48 Objects affected), including:
-- 29 objects that were also updated:
+- 49 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
