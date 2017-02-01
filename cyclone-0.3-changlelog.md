@@ -31,7 +31,7 @@ Find detailed changelog below
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality introduced in Max 4.0.8 for not searching for a file and the threaded feature is now as an extra "attribute" (@threaded 0/1). The threaded behaviour is now the default, as it is compliant to Max's behaviour, the "@threaded 0" attribute is there to allow backwards compatibility to the old behavior. 
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now as an extra "attribute" (@threaded 0/1), and the threaded behaviour is now the default, as it is compliant to Max's behaviour, the "@threaded 0" attribute is there to allow backwards compatibility to the old behavior. 
 
 <strong>D)</strong> 46 New objects, including: 
 
@@ -53,7 +53,7 @@ Find detailed changelog below
 
 - 52 objects that were updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
-*Objects that also required updates from Max4: uzi (2nd argument) / coll (renumber2 method / 2nd argument).
+*Objects that also required updates from Max4: [uzi] (2nd argument) / [coll] (renumber2 method / 2nd argument).
 
 
 <strong>F)</strong> Assorted Fixes (48 Objects affected), including:
