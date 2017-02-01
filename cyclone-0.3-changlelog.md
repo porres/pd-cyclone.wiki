@@ -23,16 +23,15 @@ Find detailed changelog below
 
 ----------------------------------------------
 
-<strong>Cyclone 0.3 Changelog</strong> (changes from version 0.2beta1):
+<strong>Cyclone 0.3 Changelog</strong> (changes from the last versions in the 0.2beta stage):
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
-
 
 <strong>B)</strong> Restoring the cyclone library, but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'). Cyclone 0.2beta had these objects into a newely library named 'nettles' but they are now restored in the original cyclone library. The objects are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality introduced in Max 4.0.8 for not searching for a file and the threaded feature is now as an extra "attribute" (@threaded 0/1).
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality introduced in Max 4.0.8 for not searching for a file and the threaded feature is now as an extra "attribute" (@threaded 0/1). The threaded behaviour is now the default, as it is compliant to Max's behaviour, the "@threaded 0" attribute is there to allow backwards compatibility to the old behavior. 
 
 <strong>D)</strong> 46 New objects, including: 
 
