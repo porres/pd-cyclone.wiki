@@ -69,7 +69,7 @@ Find detailed changelog below
 	- [funbuff] - no output on 2nd inlet for find method / floats converted to int on input / set shouldn't clear contents / got rid of useless "reduce" and inexisting method
 	- [slide~] - fixed the output reaching the target 
 	- [coll] - input order, 3rd outlet bang (still has known bugs remaining to be fixed)
-	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message / current and ancient mode / maximum value (still has known bugs remaining to be fixed)
+	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message / current and ancient mode / maximum count value (still has known bugs remaining to be fixed)
 	- [mtr] - input for anythings
 	- [sustain] - input methods, order of flushing noteoffs
 	- [funnel] - fixed the bang method
