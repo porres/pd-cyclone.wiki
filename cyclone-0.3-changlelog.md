@@ -15,7 +15,7 @@ This cyclone 0.3 release is the major overhaul since 2005 and includes:
 
 - 2) New objects 
 
-- 3) Completely rewritten documentation (still in progress)
+- 3) Completely rewritten documentation
 
 - 4) Numerous bug fixes
 
@@ -114,7 +114,7 @@ Find detailed changelog below
 
 <strong>H)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [66 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
 
-<strong>I)</strong> Completely rewritten and redesigned documentation
+<strong>I)</strong> Completely rewritten and redesigned documentation  (still in progress)
 
 <strong>J)</strong> replaced the [output~] abstraction by an extra named [out~]
 
