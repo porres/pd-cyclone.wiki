@@ -51,7 +51,7 @@ Find detailed changelog below
 	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
 
-- 52 objects that were updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 52 objects that were updated to Max5+ (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max4: uzi (2nd argument) / coll (renumber2 method / 2nd argument).
 
@@ -69,7 +69,7 @@ Find detailed changelog below
 	- [funbuff] - no output on 2nd inlet for find method / floats converted to int on input / set shouldn't clear contents / got rid of useless "reduce" and inexisting method
 	- [slide~] - fixed the output reaching the target 
 	- [coll] - input order, 3rd outlet bang (still has known bugs remaining to be fixed)
-	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message / current and ancient mode / maximum count value / min-max args in any order (still has known bugs remaining to be fixed)
+	- [counter] - fixed starting value / 4th inlet bang behaviour / setmin message / current and ancient mode / maximum count value / min-max args in any order / state method in all inlets
 	- [mtr] - input for anythings
 	- [sustain] - input methods, order of flushing noteoffs
 	- [funnel] - fixed the bang method
