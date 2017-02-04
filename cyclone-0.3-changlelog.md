@@ -15,7 +15,7 @@ This cyclone 0.3 release is the major overhaul since 2005 and includes:
 
 - 2) New objects 
 
-- 3) Completely rewritten documentation
+- 3) Completely rewritten documentation (still in progress)
 
 - 4) Numerous bug fixes
 
