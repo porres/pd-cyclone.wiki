@@ -57,7 +57,7 @@ Find detailed changelog below
 *Objects that also required updates from Max 4: uzi (2nd argument) / coll (renumber2 method / 2nd argument).
 
 
-<strong>F)</strong> Assorted Fixes (49 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (50 Objects affected), including:
 - 29 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
@@ -93,7 +93,7 @@ Find detailed changelog below
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
-        - [capture~] - fixed data display
+	- [capture~] - fixed data display
 	- [rampsmooth~] - fixed the bug where it was extrapolating the value for 1 sample (still has another known bug to be fixed).
 	- [kink~] - fixed restrains for argument
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
