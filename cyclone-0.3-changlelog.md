@@ -52,7 +52,7 @@ Find detailed changelog below
 	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
 
-- 53 objects that were updated to include functionalities from Max 5 to Max 7 (up to 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 53 objects that were updated to include functionalities up to current Max's version (Max 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
