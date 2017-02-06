@@ -41,16 +41,17 @@ Find detailed changelog below
 
 *Alphanumeric versions of the objects in the cyclone library
 
-<strong>E)</strong> Updated objects (59 Objects affected), including:
+<strong>E)</strong> Updated objects (60 Objects affected), including:
 
 
-- 6 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
+- 7 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
 	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
 	- [mousestate] - mode 1 and 2
 	- [onebang] - 'stop' method / input for anything / right outlet
 	- [slide~] - reset / slide_up / slide_down methods
 	- [funbuff] - clipboard operations
+	- [vectral~] - size / clear messages
 
 - 53 objects that were updated to include functionalities up to current Max's version (Max 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
