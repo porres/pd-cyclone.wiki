@@ -130,7 +130,7 @@ Find detailed changelog below
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
-   - Work on known bugs (not all known bugs will make the 0.3 release)
+   - Work on known bugs (not all known bugs might be fixed by the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
    - Work on even newer objects (such unjoin / tapin~ / tapout~)
    - Finish cleaning up and reorganising the new build system
