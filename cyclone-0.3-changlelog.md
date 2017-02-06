@@ -126,8 +126,7 @@ Find detailed changelog below
 <strong>In progress for cyclone 0.3 (which is currently in "alpha stage"):</strong>
 
 - High priority for final release:
-   - Finish fixing and updating objects (still not updated objects are: [vectral~], [table], [zl] and [comment]).
-
+   - Finish fixing and updating objects - still outdated objects are: [comment], [table] and [zl].
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
