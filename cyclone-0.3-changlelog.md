@@ -101,7 +101,7 @@ Find detailed changelog below
 	- [click~] - max setable size to 256
 	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
-        - [past] - weird list behaviour
+        - [past] - bugs with list behaviour
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width = 1 / also fixed the way phase onset actually works
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
