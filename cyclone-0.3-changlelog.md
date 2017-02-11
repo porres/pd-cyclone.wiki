@@ -104,7 +104,7 @@ Find detailed changelog below
 	- [line~] - max pair to 128
 	- [past] - bugs with list behaviour
 	- [seq] - start message needed to restart sequence (still has known bugs to be fixed)
-	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples 	for width = 1 / also fixed the way phase onset actually works
+	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width = 1 / also improved the way phase onset actually works (not yet 100%)
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
 	- [teeth~] - newly written object based on the new rewrite of [comb~], adding full compatibility/functionality to the external and fixing bugs - this object was introduced in alpha57 as an abstraction by porres and made into a compiled object in 0.2beta2
