@@ -53,13 +53,13 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 53 objects that were updated to include functionalities up to current Max's version (Max 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 53 objects that were updated to current Max's version (Max 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
 
-<strong>F)</strong> Assorted Fixes (51 Objects affected), including:
-- 29 objects that were also updated:
+<strong>F)</strong> Assorted Fixes (52 Objects affected), including:
+- 30 objects that were also updated:
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -80,6 +80,7 @@ Find detailed changelog below
 	- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: 		crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, 		added properties windows!
 	- [count~] - fixed the min message, set message and 2nd inlet 
 	- [spike~] - fixed the time resolution (it was off by one sample)
+	- [linedrive] - default args
 	- [+=~] - fixed the float input bug / outputs 0 when signal not connected
 	- [pong~] - wrapping bug fix 
 	- [buffir~] - fixed weird behaviour on 64 bits
