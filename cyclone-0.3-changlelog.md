@@ -58,8 +58,9 @@ Find detailed changelog below
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
 
-<strong>F)</strong> Assorted Fixes (53 Objects affected), including:
-- 30 objects that were also updated:
+<strong>F)</strong> Assorted Fixes (54 Objects affected), including:
+- 31 objects that were also updated or will be updated:
+	- [comment] - (not yet updated) - improved the issue of not rendering the same in different platforms
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
