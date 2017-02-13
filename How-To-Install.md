@@ -10,7 +10,7 @@ You must then download the cyclone folder to the proper externals folder:
               - or Applications/Pd-0.47-1-64bit.app/Contents/Resources/extra
 
 
-<strong>F)</strong> Assorted Fixes (54 Objects affected), including:
-- 31 objects that were also updated or will be updated:
-	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
-	- [mousefilter] - it wasn't filterin
+<strong>In Mac OS:</strong>
+- Find your Pd app, usually in "Applications" and put the cyclone folder into the "extra" folder inside the application contents. It should be something like:
+	- Applications/Pd-0.47-1.app/Contents/Resources/extra
+	- or Applications/Pd-0.47-1-64bit.app/Contents/Resources/extra
