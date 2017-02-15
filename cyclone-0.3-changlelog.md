@@ -59,8 +59,9 @@ Find detailed changelog below
 
 
 <strong>F)</strong> Assorted Fixes (54 Objects affected), including:
-- 31 objects that were also updated or will be updated:
+- 32 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
+	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
@@ -92,7 +93,7 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 23 objects that did not need updates:
+- 22 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
@@ -104,7 +105,6 @@ Find detailed changelog below
 	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [past] - bugs with list behaviour
-	- [seq] - start message needed to restart sequence (still has known bugs to be fixed)
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width = 1 / also improved the way phase onset actually works (not yet 100%)
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
