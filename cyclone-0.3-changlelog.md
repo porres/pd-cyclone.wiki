@@ -11,7 +11,7 @@ This cyclone 0.3 release is the major overhaul since 2005 and includes:
 
 - 1) Objects updated up to Max 7:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version of Max (7.3.1 at the time of this writing).
+	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version of Max (7.3.2 at the time of this writing).
 
 - 2) New objects 
 
@@ -53,7 +53,7 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 53 objects that were updated to current Max's version (Max 7.3.1): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 53 objects that were updated to current Max's version (Max 7.3.2): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
