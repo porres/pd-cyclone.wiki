@@ -10,8 +10,8 @@ After you download and have the cyclone folder, this is what you should do...
 
 - First: Put the cyclone folder in the right place:
 	- Find your Pd app, usually in "Applications", right click on it and chose "Show package contents". Now you can navigate on its folders and go to "Resources". Next, find the "extra" folder and put the cyclone folder in there! The complete path should look something like this:
-        - Applications/Pd-0.47-1.app/Contents/Resources/extra
-        - or Applications/Pd-0.47-1.app/Contents/Resources/extra
+        - Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
+        - or Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
 
 
 - Second: add the cyclone path, following these steps:
