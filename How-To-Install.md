@@ -7,9 +7,9 @@ After you download and have the cyclone folder, this is what you should do...
 <strong>In Mac OS:</strong>
 
 - First: Put the cyclone folder in the right place:
-	- Go Find your Pd app, usually in "Applications", right click on it and chose "Show package contents" so you can navigate on its folders. Go to "Resources" and then search and put the cyclone folder into the "extra" folder, the path should look something like thi menu
-        - Cplications/Pd-0.47-1.app/Contents/Resources/extrath"
-        - click on "New" and navigate to the cyclone extra folder. Note that you 
+	- Find your Pd app, usually in "Applications", right click on it and chose "Show package contents". Now you can navigate on its folders and go to "Resources". Next, find the "extra" folder and put the cyclone folder in there! The complete path should look something like this:
+        - Applications/Pd-0.47-1.app/Contents/Resources/extra
+        - or Applications/Pd-0.47-1.app/Contents/Resources/extra
 
 
 - Second: add the cyclone path, following these steps:
