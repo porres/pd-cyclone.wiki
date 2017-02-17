@@ -4,7 +4,7 @@ Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to wo
 
 You need to install cyclone in the proper folder, according to your operating system, otherwise the documentation won't work properly. Please check this document which has some useful information on how to install externals in general http://puredata.info/docs/faq/how-do-i-install-externals-and-help-files
 
-So, after downloading the cyclkone folder, you also need to add cyclone to your path if you want to call the externals without the namespace prefix "cyclone/"
+So, after downloading the cyclone folder, you also need to add cyclone to your path if you want to call the externals without the namespace prefix "cyclone/"
 
 And you'll also have to install the "cyclone" library to load the non alphanumeric objects (which are: [!-], [!-~], [!/], [!/~], [!=~], [%~], [+=~], [<=~], [<~], [==~], [>=~] and [>~]).
 
