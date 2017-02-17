@@ -4,6 +4,8 @@ Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to wo
 
 After you download and have the cyclone folder, this is what you should do...
 
+--------------
+
 <strong>In Mac OS:</strong>
 
 - First: Put the cyclone folder in the right place:
@@ -17,6 +19,8 @@ After you download and have the cyclone folder, this is what you should do...
         - Chose "Path"
         - click on "New" and navigate to the cyclone extra folder. Note that you 
 
+
+-----------
 
 <strong>In Windows:</strong>
 - Find your Pd app, usually in "Applications" and put the cyclone folder into the "extra" folder inside the application contents. It should be something like:
