@@ -6,7 +6,7 @@ You must then download the cyclone folder to the proper externals folder:
 
 <strong>In Mac OS:</strong>
 
-- First: - Put the cyclone folder in the right place;
+- First: Put the cyclone folder in the right place;
 
 Find your Pd app, usually in "Applications", right click on it and chose "Show package contents" so you can navigate on its folders. Go to "Resources" and then search and put the cyclone folder into the "extra" folder, the path should look something like this:
 	- Applications/Pd-0.47-1.app/Contents/Resources/extra
