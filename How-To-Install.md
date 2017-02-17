@@ -20,8 +20,17 @@ After you download and have the cyclone folder, this is what you should do...
 
 - Third: add the cyclone folder to the Path:
 	- Go to Pd's preference menu
-        - Chose "Path"
-        - click on "New" and navigate to the cyclone extra folder. Note that you 
+	- Chose "Path"
+	- Click on "New"
+	- Navigate to your alias folder, double click on it to select it
+	- The path to cyclone's folder should be listed now, hit OK and you're done
+
+- Fourth: Install the cyclone library:
+	- Go to Pd's preference menu
+	- Chose "Startup"
+	- Click on "New"
+	- Type "cyclone" and click ok
+	- The cyclone library should be listed now, hit OK and you're done
 
 -----------
 
