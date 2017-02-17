@@ -41,19 +41,14 @@ After you download and have the cyclone folder, this is what you should do...
         - Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
         - or Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
 
-
-- Second: Create an alias so you can easily add the folder to the path:
-	- Select the cyclone folder inside the extra folder of your Pd app, right click and select "Make Alias"
-	- This creates an alias folder that you can move somewhere convenient, like your Desktop for instance.
-
-- Third: add the cyclone folder to the Path:
+- Second: add the cyclone folder to the Path:
 	- Go to Pd's preference menu
 	- Chose "Path"
 	- Click on "New"
 	- Navigate to your alias folder, double click on it to select it
 	- The path to cyclone's folder should be listed now, hit OK and you're done
 
-- Fourth: Install the cyclone library:
+- Third: Install the cyclone library:
 	- Go to Pd's preference menu
 	- Chose "Startup"
 	- Click on "New"
@@ -70,19 +65,14 @@ After you download and have the cyclone folder, this is what you should do...
         - Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
         - or Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
 
-
-- Second: Create an alias so you can easily add the folder to the path:
-	- Select the cyclone folder inside the extra folder of your Pd app, right click and select "Make Alias"
-	- This creates an alias folder that you can move somewhere convenient, like your Desktop for instance.
-
-- Third: add the cyclone folder to the Path:
+- Second: add the cyclone folder to the Path:
 	- Go to Pd's preference menu
 	- Chose "Path"
 	- Click on "New"
 	- Navigate to your alias folder, double click on it to select it
 	- The path to cyclone's folder should be listed now, hit OK and you're done
 
-- Fourth: Install the cyclone library:
+- Third: Install the cyclone library:
 	- Go to Pd's preference menu
 	- Chose "Startup"
 	- Click on "New"
