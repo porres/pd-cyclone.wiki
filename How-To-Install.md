@@ -5,10 +5,17 @@ Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to wo
 You must then download the cyclone folder to the proper externals folder:
 
 <strong>In Mac OS:</strong>
-- Find your Pd app, usually in "Applications" and put the cyclone folder into the "extra" folder inside the application contents. It should be something like:
+
+- First: - Put the cyclone folder in the right place;
+
+Find your Pd app, usually in "Applications", right click on it and chose "Show package contents" so you can navigate on its folders. Go to "Resources" and then search and put the cyclone folder into the "extra" folder, the path should look something like this:
 	- Applications/Pd-0.47-1.app/Contents/Resources/extra
 	- or Applications/Pd-0.47-1-64bit.app/Contents/Resources/extra
 
+- Second: add the cyclone path, following these steps:
+	- Go to Pd's preference menu
+        - Chose "Path"
+        - click on "New" and navigate to the cyclone extra folder. Note that you 
 
 
 <strong>In Windows:</strong>
