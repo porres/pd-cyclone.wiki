@@ -2,7 +2,11 @@ Installing "Cyclone 0.3 alpha 1":
 
 Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to work in any other version or in Pd Extended and Purr Data. You can download the relase from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (also known as the 'deken' plug-in).
 
-After you download and have the cyclone folder, this is what you should do...
+You need to install cyclone in the proper folder, according to your operating system, otherwise the documentation won't work properly and some objects won't work as well or will cause name clashes with vanilla objects. 
+
+Then you also need to add cyclone to your path if you want to call the externals without the namespace prefix "cyclone/" and you'll also have to install the "cyclone" library to load the non alphanumeric objects (which are: [!-], [!-~], [!/], [!/~], [!=~], [%~], [+=~], [<=~], [<~], [==~], [>=~] and [>~]).
+
+After you download and have the cyclone folder, these are the steps you need to follow:
 
 --------------
 
@@ -78,4 +82,4 @@ After you download and have the cyclone folder, this is what you should do...
 
 -----------
 
-
+If you don't add cyclone to your path or startup, you can still load cyclone with the [declare] object inside a patch to add the folder to the path (with [declare -stdpath cyclone]) or to add the library [declare -stdlib cyclone], check [declare]'s help file for more info on loading libraries.
