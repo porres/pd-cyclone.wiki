@@ -30,30 +30,29 @@ After you download and have the cyclone folder, this is what you should do...
 	- Chose "Startup"
 	- Click on "New"
 	- Type "cyclone" and click ok
-	- The cyclone library should be listed now, hit OK and you're done
+	- The cyclone library should be listed now, hit "OK" and you're done
 
 -----------
 
 <strong>In Windows:</strong>
 
 - First: Put the cyclone folder in the right place:
-	- Find your Pd app, usually in "Applications", right click on it and chose "Show package contents". Now you can navigate on its folders and go to "Resources". Next, find the "extra" folder and put the cyclone folder in there! The complete path should look something like this:
-        - Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
-        - or Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
+	- Find your Pd application where you installed it, like "program files". Inside the Pd folder, go to "extra" and put the cyclone folder in there! The complete path should look something like this:
+        - C:\Program Files (x86)\Pd\extra\cyclone
 
 - Second: add the cyclone folder to the Path:
 	- Go to Pd's preference menu
 	- Chose "Path"
 	- Click on "New"
-	- Navigate to your alias folder, double click on it to select it
-	- The path to cyclone's folder should be listed now, hit OK and you're done
+	- Navigate to where you put the cyclone folder, select it and click "OK"
+	- The path to cyclone's folder should be listed now, hit "OK" and you're done
 
 - Third: Install the cyclone library:
 	- Go to Pd's preference menu
 	- Chose "Startup"
 	- Click on "New"
-	- Type "cyclone" and click ok
-	- The cyclone library should be listed now, hit OK and you're done
+	- Type "cyclone" and click "OK"
+	- The cyclone library should be listed now, hit "OK" and you're done
 
 
 -----------
@@ -61,21 +60,22 @@ After you download and have the cyclone folder, this is what you should do...
 <strong>In Linux:</strong>
 
 - First: Put the cyclone folder in the right place:
-	- Find your Pd app, usually in "Applications", right click on it and chose "Show package contents". Now you can navigate on its folders and go to "Resources". Next, find the "extra" folder and put the cyclone folder in there! The complete path should look something like this:
-        - Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
-        - or Applications/Pd-0.47-1.app/Contents/Resources/extra/cyclone
+	- Find the "pd-externals" folder in your home and put the cyclone folder in there
 
 - Second: add the cyclone folder to the Path:
 	- Go to Pd's preference menu
 	- Chose "Path"
 	- Click on "New"
-	- Navigate to your alias folder, double click on it to select it
-	- The path to cyclone's folder should be listed now, hit OK and you're done
+	- Navigate to pd-externals/cyclone, select it and click "OK"
+	- The path to cyclone's folder should be listed now, hit "OK" and you're done
 
 - Third: Install the cyclone library:
 	- Go to Pd's preference menu
 	- Chose "Startup"
 	- Click on "New"
-	- Type "cyclone" and click ok
-	- The cyclone library should be listed now, hit OK and you're done
+	- Type "cyclone" and click "OK"
+	- The cyclone library should be listed now, hit "OK" and you're done
+
+-----------
+
 
