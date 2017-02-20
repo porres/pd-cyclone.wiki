@@ -5,11 +5,11 @@
 
 <strong>About Cyclone 0.3</strong>
 
-Contextualization: When the original author abandoned cyclone in 2005 at version 0.1alpha55, it was incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2beta" was released, still closely related to the latest 0.1alpha releases. 
+Background: the original author abandoned cyclone in 2005 at version 0.1alpha55 and it then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2beta" was released, still closely related to the latest '0.1alpha' releases. 
 
-This cyclone 0.3 release is the major overhaul since 2005 and includes:
+The cyclone 0.3 release is the major overhaul since 2005 and includes:
 
-- 1) Objects updated up to Max 7:
+- 1) Objects updated up to the latest Max:
 
 	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development still had missing functionalities from later versions of Max/MSP 4, but this release includes them as well as updates up to the current latest version of Max (7.3.2 at the time of this writing).
 
@@ -27,11 +27,11 @@ Find detailed changelog below
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Restoring the library named 'cyclone', but only including the subset of 12 non-alphanumeric objects (also known as ‘nettles'). Cyclone 0.2beta had these objects into a newely named library called 'nettles' but they are now restored in the original cyclone library. The objects are: 
+<strong>B)</strong> Restoring the library named 'cyclone', but only including the subset of 12 non-alphanumeric objects. Cyclone 0.2beta had these objects into a newly named library called 'nettles' but they are now restored in the original cyclone library. The objects are: 
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now as an extra "attribute" (@threaded 0/1), and the threaded behaviour is now the default, as it is compliant to Max's behaviour, the "@threaded 0" attribute is there to allow backwards compatibility to the old behavior. 
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default (as it is compliant to Max's behaviour). 
 
 <strong>D)</strong> 46 New objects, including: 
 
@@ -39,7 +39,7 @@ Find detailed changelog below
 
 - 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
-*Alphanumeric versions of the objects in the cyclone library
+* Alphanumeric versions of the objects in the cyclone sublibrary
 
 <strong>E)</strong> Updated objects (60 Objects affected), including:
 
