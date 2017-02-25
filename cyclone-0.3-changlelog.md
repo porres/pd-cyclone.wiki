@@ -41,7 +41,7 @@ Find detailed changelog below
 
 * Alphanumeric versions of the objects in the cyclone sublibrary
 
-<strong>E)</strong> Updated objects (60 Objects affected), including:
+<strong>E)</strong> Updated objects (59 Objects affected), including:
 
 
 - 7 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
@@ -53,7 +53,7 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 53 objects that were updated to current Max's version (Max 7.3.2): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [log~], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 52 objects that were updated to current Max's version (Max 7.3.2): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
@@ -117,13 +117,13 @@ Find detailed changelog below
 	- [asin] - removed protection against nan (was unchecked)
 	- [acos] - removed protection against nan (was unchecked)
 
-<strong>G)</strong> Objects' names to lowcase by default and avoiding nameclash  [19 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [abs~], [log~], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
+<strong>G)</strong> Objects' names to lowcase by default and avoiding nameclash  [17 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
-<strong>H)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [66 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [abs~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [log~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
+<strong>H)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [64 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
 
 <strong>I)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
 
-<strong>J)</strong> replaced the [output~] abstraction by an extra named [out~]
+<strong>J)</strong> replaced the [output~] abstraction by an extra named [out~] and deleted redundanct objects [abs~] and [log~] cause now vanilla also has these objects with the exact same function/behaviour.  
 
 ———————————————————————————————————————————
 
