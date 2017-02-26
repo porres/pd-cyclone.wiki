@@ -119,11 +119,11 @@ Find detailed changelog below
 
 <strong>G)</strong> Objects' names to lowcase by default and avoiding nameclash  [17 Objects affected]: [line~], [scope~], [uzi], [borax], [bucket], [decode], [histo], [peak], [trough], [clip], [pow~], [clip~], [snapshot~], [table], [mousestate], [togedge] and [append]
 
-<strong>H)</strong> Fixing proper input types for signal objects, (mostly not allowing float input in main signal input) [64 objects affected]: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
+<strong>H)</strong> Fixing proper input types for signal objects (mostly not allowing float input in main signal input), 64 objects affected: [==~ ], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~], [+=~], [acos~], [acosh~], [allpass~], [asin~], [asinh~], [atan~], [atan2~], [atanh~], [avg~], [bitand~], [bitor~], [bitxor~], [buffir~], [capture~], [cartopol~], [click~], [clip~], [comb~], [cosh~], [cosx~], [curve~], [delay~], [delta~], [deltaclip~], [edge~], [frameaccum~], [framedelta~], [index~], [kink~], [lookup~], [lores~], [matrix~], [minmax~], [maximum~], [minimum~], [onepole~], [peakamp~], [phasewrap~], [pink~], [poltocar~], [pow~], [rampsmooth~], [reson~], [sah~], [sinh~], [sinx~], [slide~], [spike~], [svf~], [tanh~], [tanx~], [vectral~], [wave~] and [zerox~]
 
-<strong>I)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
+<strong>I)</strong> replaced the [output~] abstraction by an extra named [out~] and deleted redundanct objects [abs~] and [log~] cause now vanilla also has these objects with the exact same function/behaviour.  
 
-<strong>J)</strong> replaced the [output~] abstraction by an extra named [out~] and deleted redundanct objects [abs~] and [log~] cause now vanilla also has these objects with the exact same function/behaviour.  
+<strong>J)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
 
 ———————————————————————————————————————————
 
