@@ -31,7 +31,7 @@ Find detailed changelog below
 - [!-], [!/], [==~], [!=~], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
 
-<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default (as it is compliant to Max's behaviour). 
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default and the threaded feature is also being introduced to the dump method (as it is compliant to Max's behaviour). 
 
 <strong>D)</strong> 46 New objects, including: 
 
