@@ -11,7 +11,7 @@ The cyclone 0.3 release is the major overhaul since 2005 and includes:
 
 - 1) Objects updated up to the latest Max:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development (0.2 beta) still had missing functionalities from later versions of Max 4, but this release includes them as well as updates up to the current latest version of Max (7.3.2 at the time of this writing).
+	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development (0.2 beta) still had missing functionalities from later versions of Max 4, but this release includes them as well as updates up to the current latest version of Max (7.3.3 at the time of this writing).
 
 - 2) New objects 
 
@@ -33,11 +33,11 @@ Find detailed changelog below
 
 <strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default and the threaded feature is also being introduced to the dump method (as it is compliant to Max's behaviour). 
 
-<strong>D)</strong> 46 New objects, including: 
+<strong>D)</strong> 47 New objects, including: 
 
 -  5 Abstractions: [buffer~], [number~], [rect~], [saw~] and [tri~]
 
-- 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
+- 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [listfunnel], [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~] and [trunc~]
 
 * Alphanumeric versions of the objects in the cyclone sublibrary
 
@@ -53,7 +53,7 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 52 objects that were updated to current Max's version (Max 7.3.2): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 52 objects that were updated to current Max's version (Max 7.3.3): [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [tert~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~],[poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
