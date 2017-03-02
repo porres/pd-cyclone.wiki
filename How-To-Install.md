@@ -12,10 +12,9 @@ It is best that you install cyclone by including it in one of the Standard Paths
 
 -----------
 
-So, after downloading the cyclone folder, you also need to add cyclone to "Path", so you can load externals automatically. 
+So, after downloading the cyclone folder to one of the Standard Paths, you also need to add it to the "Path" so you can load externals automatically. 
 
 You'll also have to install the "cyclone" library to load the non alphanumeric objects (which are: [!-], [!-~], [!/], [!/~], [!=~], [%~], [+=~], [<=~], [<~], [==~], [>=~] and [>~]).
-
 
 If you don't add cyclone to your path and/or startup, you can still load cyclone with the [declare] object inside a patch to add the folder to the path (with [declare -stdpath cyclone]) or to add the library [declare -stdlib cyclone]. Check [declare]'s help file for more info on loading libraries.
 
