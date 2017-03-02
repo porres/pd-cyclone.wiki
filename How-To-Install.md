@@ -8,7 +8,7 @@ Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to wo
 
 -----------
 
-It is best that you install cyclone by including it in one of the Standard Paths, according to your operating system. If you install it via Pd's external installer, this is usually taken care of. Please check this document which has some useful information on how to install externals in general [HOWTO Install and Load Externals in Pd (pdf)](https://sites.google.com/site/porres/Using%20Pd%20Externals.pdf?attredirects=0&d=1) 
+It is best that you install cyclone by including it in one of the Standard Paths, according to your operating system. If you install it via Pd's external installer, this is usually taken care of. Please check this document which has some useful information on how to install externals in general: [HOWTO Install and Load Externals in Pd (pdf)](https://sites.google.com/site/porres/Using%20Pd%20Externals.pdf?attredirects=0&d=1) 
 
 -----------
 
