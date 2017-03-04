@@ -58,7 +58,7 @@ Find detailed changelog below
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
 
-<strong>F)</strong> Assorted Fixes (54 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (55 Objects affected), including:
 - 32 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
@@ -93,10 +93,11 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 22 objects that did not need updates:
+- 23 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
+	- [buddy] - fixed the bang method
 	- [capture~] - fixed data display
 	- [rampsmooth~] - fixed the bug where it was extrapolating the value for 1 sample (still has another known bug to be fixed).
 	- [kink~] - fixed restrains for argument
