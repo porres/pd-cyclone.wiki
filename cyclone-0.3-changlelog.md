@@ -82,7 +82,7 @@ Find detailed changelog below
 	- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: 		crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, 		added properties windows!
 	- [count~] - fixed the min message, set message and 2nd inlet 
 	- [spike~] - fixed the time resolution (it was off by one sample)
-	- [linedrive] - default args
+	- [linedrive] - default args, clip output values
 	- [+=~] - fixed the float input bug / outputs 0 when signal not connected
 	- [pong~] - wrapping bug fix 
 	- [buffir~] - fixed weird behaviour on 64 bits
