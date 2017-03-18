@@ -16,7 +16,7 @@ Please check this pdf document which has some useful information on how to insta
 
 So, after downloading the cyclone folder to one of the Standard Paths, you also need to add it to the "Path" so you can load externals automatically. 
 
-You'll also have to install the "cyclone" library to load the non alphanumeric objects (which are: [!-], [!-~], [!/], [!/~], [!=~], [%~], [+=~], [<=~], [<~], [==~], [>=~] and [>~]).
+You'll also have to install the "cyclone" library to load the non alphanumeric objects, which are: !- , !-~ , !/ , !/~ , !=~ , %~ , +=~ , <=~ , <~ , ==~ , >=~ and >~ 
 
 If you don't add cyclone to your path and/or startup, you can still load cyclone with the [declare] object inside a patch to add the folder to the path (with [declare -stdpath cyclone]) or to add the library [declare -stdlib cyclone]. Check [declare]'s help file for more info on loading libraries.
 
