@@ -101,7 +101,7 @@ Find detailed changelog below
 	- [bondo] - fixed the symbol method/selector
 	- [cycle] - fixed the symbol method/selector
 	- [capture~] - fixed data display
-	- [rampsmooth~] - fixed the bug where it was extrapolating the value for 1 sample (still has another known bug to be fixed).
+	- [rampsmooth~] - fixed the bug where it was extrapolating the value for 1 sample, allowed the update of ramp values while the ramp is still running.
 	- [kink~] - fixed restrains for argument
 	- [rand~] - neg input becomes 0, workaround to allow max freq input = sample rate;
 	- [click~] - max setable size to 256
