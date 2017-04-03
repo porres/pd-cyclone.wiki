@@ -135,7 +135,7 @@ peak output numbers greater than the previous
 peakamp~ Signal's peak amplitude
 peek~ read/write to arrays/buffer~
 phaseshift~ 2nd order allpass filter
-phasewrap~ wrap between π & -π
+phasewrap~ wrap between pi and -pi
 pink~ pink noise
 play~ array/buffer~ player
 plusequals~ alias of +=~
