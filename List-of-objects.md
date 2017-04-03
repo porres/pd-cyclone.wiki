@@ -22,10 +22,16 @@
 >=~ signal greater than or equal to
 
 >~ signal greater than
+
 accum accumulate to a value
+
 acos arc cosine function
+
 acos~ signal arc cosine function
+
 acosh hyperbolic arc cosine function
+
+
 acosh~ signal hyperbolic ard cosine function
 active report window activity
 allpass~ allpass filter
