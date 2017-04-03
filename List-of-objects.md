@@ -1,14 +1,26 @@
 !- reverse minus
+
 !-~ signal reverse minus
+
 !/ reverse division
+
 !/~ reverse signal division
+
 !=~ signal not equals
+
 %~ signal modulo
+
 +=~ signal accumulator
+
 <=~ signal less than or equal to
+
 <~ signal less than
+
 ==~ signal equal to
+
+
 >=~ signal greater than or equal to
+
 >~ signal greater than
 accum accumulate to a value
 acos arc cosine function
