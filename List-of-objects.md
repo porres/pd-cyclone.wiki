@@ -18,10 +18,9 @@
 
 ==~ signal equal to
 
+[>=~] signal greater than or equal to
 
->=~ signal greater than or equal to
-
->~ signal greater than
+[>~] signal greater than
 
 accum accumulate to a value
 
