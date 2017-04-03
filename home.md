@@ -4,5 +4,5 @@ Welcome to cyclone's wiki
 
 - For a detailed changelog, see: https://github.com/porres/pd-cyclone/wiki/cyclone-0.3-changlelog
 
-- And you may find one day a list of objects here: https://github.com/porres/pd-cyclone/wiki/List-of-objects
+- A list of objects is found here: https://github.com/porres/pd-cyclone/wiki/List-of-objects
 
