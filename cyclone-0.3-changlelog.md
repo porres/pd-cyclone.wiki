@@ -58,7 +58,7 @@ Find detailed changelog below
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
 
-<strong>F)</strong> Assorted Fixes (57 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (58 Objects affected), including:
 - 32 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
@@ -77,7 +77,7 @@ Find detailed changelog below
 	- [mtr] - input for anythings
 	- [sustain] - input methods, order of flushing noteoffs
 	- [funnel] - fixed the bang method
-	- [uzi]: - fixed the default arg
+	- [uzi] - fixed the default arg
 	- [curve~] - fixed factor (argument/3rd inlet) & max truplets
 	- [scope~] - several bug fixes (ike many default values; subpatch freeze bug; x/y mode: 		crash/freeze in 64bits and lines instead of points - aded y mode only, added drawstyle, 		added properties windows!
 	- [count~] - fixed the min message, set message and 2nd inlet 
@@ -93,7 +93,7 @@ Find detailed changelog below
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 
-- 25 objects that did not need updates:
+- 26 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
@@ -114,6 +114,7 @@ Find detailed changelog below
 	- [teeth~] - newly written object based on the new rewrite of [comb~], adding full compatibility/functionality to the external and fixing bugs - this object was introduced in alpha57 as an abstraction by porres and made into a compiled object in 0.2beta2
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
+	- [thresh] - fixed input message types and errors
 	- [append] - fixed useless inlet bug
 	- [sampstoms~] - float input now reflects on signal output
 	- [mstosamps~] - float input now reflects on signal output
