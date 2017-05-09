@@ -111,7 +111,7 @@ Find detailed changelog below
 	- [sprintf] - added missing 'symout' argument, fixed behaviour without arguments, not allowing bangs in secondary inlets 
 	- [pv] - got rid of annoying error with [send] sharing the same name, made it instantiate without arguments
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width = 1 / also improved the way phase onset actually works
-        - [poke~] -  fixed to automatic redrawing
+	- [poke~] -  fixed to automatic redrawing
 	- [allpass~] - default max delay to 10ms - / corrected the filter formula -allow blow ups
 	- [comb~] - default max delay to 10ms / allowing blowups / corrected the filter formula
 	- [teeth~] - newly written object based on the new rewrite of [comb~], adding full compatibility/functionality to the external and fixing bugs - this object was introduced in alpha57 as an abstraction by porres and made into a compiled object in 0.2beta2
