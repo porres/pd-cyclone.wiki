@@ -27,11 +27,9 @@ Find detailed changelog below
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Restoring the library named 'cyclone', but only including the subset of 12 non-alphanumeric objects. Cyclone 0.2beta had these objects into a newly named library called 'nettles' but they are now restored in the original cyclone library. 
+<strong>B)</strong> Restoring the library named 'cyclone', but only including the subset of 12 non-alphanumeric objects. Cyclone 0.2beta had these objects into a newly named library called 'nettles' but they are now restored in the original cyclone library. The objects are: 
 
-- The objects are: - [+=~], [!/], [==~], [!=~], fixed the float input bug / outputs 0 when signal not connected
-
-- [!-], [!/], [==~ ], [!=~ ], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
+- [!-] - [!/] - [==~ ] - [!=~ ] - [<~] - [<=~] - [>~] - [>=~] - [!-~] - [!/~] - [%~] and [+=~]
 
 
 <strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default and the threaded feature is also being introduced to the dump method (as it is compliant to Max's behaviour). 
@@ -55,7 +53,7 @@ Find detailed changelog below
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 52 objects that were updated to current Max's version; [+=~], [acos~], [acosh~], [asin~], [atanh~], [average~], [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 52 objects that were updated to current Max's version; [+=~] - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
