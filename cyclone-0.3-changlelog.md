@@ -28,7 +28,8 @@ Find detailed changelog below
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
 <strong>B)</strong> Restoring the library named 'cyclone', but only including the subset of 12 non-alphanumeric objects. Cyclone 0.2beta had these objects into a newly named library called 'nettles' but they are now restored in the original cyclone library. 
-The objects are: - [!-], [!/], [==~], [!=~], fixed the float input bug / outputs 0 when signal not connected
+
+- The objects are: - [+=~], [!/], [==~], [!=~], fixed the float input bug / outputs 0 when signal not connected
 
 - [!-], [!/], [==~ ], [!=~ ], [<~], [<=~], [>~], [>=~], [!-~], [!/~], [%~] and [+=~]
 
