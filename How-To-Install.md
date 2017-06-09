@@ -1,6 +1,6 @@
 -----------
 
-Installing "Cyclone 0.3 alpha 1":
+Installing "Cyclone 0.3 beta 2":
 
 -----------
 
