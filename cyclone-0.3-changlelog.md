@@ -131,7 +131,7 @@ Find detailed changelog below
 
 ———————————————————————————————————————————
 
-<strong>In progress for cyclone 0.3 (which is currently in "alpha stage"):</strong>
+<strong>In progress for cyclone 0.3 (which is currently in "beta stage"):</strong>
 
 - High priority for final release:
    - Finish fixing and updating objects - still outdated objects are: [comment], [seq], [table] and [zl].
