@@ -4,7 +4,7 @@ Installing "Cyclone 0.3 alpha 1":
 
 -----------
 
-Cyclone 0.3 alpha 1 has been tested with Pd Vanilla 0.47-1, not guaranteed to work in any other version or in Pd Extended and Purr Data. You can download the relase from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
+Cyclone 0.3 beta 2 has been tested with Pd Vanilla 0.47-1, not guaranteed to work in any other version of Pd-Vsanilla. Cyclone 0.3 does not work in Pd Extended, but Purr Data includes the latest version from cyclone. To install it on Pd-Vanilla, you can compile from the source, download the compiled release from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
 
 -----------
 
@@ -14,10 +14,10 @@ Please check this pdf document which has some useful information on how to insta
 
 -----------
 
-So, after downloading the cyclone folder to one of the Standard Paths, you also need to add it to the "Path" so you can load externals automatically. 
+So, after downloading the cyclone folder to one of the Standard Paths, you also need to add it to the "Path" (Preferences => Path) so you can load externals automatically. Once the cyclone path is added, you'll also have to install the "cyclops" library via startup (Preferences => Startup). Cyclops loads the Cyclone Operators objects, which are: !- , !-~ , !/ , !/~ , !=~ , %~ , +=~ , <=~ , <~ , ==~ , >=~ and >~ 
 
-You'll also have to install the "cyclone" library to load the non alphanumeric objects, which are: !- , !-~ , !/ , !/~ , !=~ , %~ , +=~ , <=~ , <~ , ==~ , >=~ and >~ 
+Note that if you don't add cyclone to your path, you can still load the 'cyclops' library via startup as "cyclone/cyclops". 
 
-If you don't add cyclone to your path and/or startup, you can still load cyclone with the [declare] object inside a patch to add the folder to the path (with [declare -stdpath cyclone]) or to add the library [declare -stdlib cyclone]. Check [declare]'s help file for more info on loading libraries.
+You can also use the [declare] object to load the path and library locally on a patch, instead from Pd's preferences. For example, [declare -stdpath cyclone -stdlib cyclone] adds both the cyclone path and library. Check [declare]'s help file for more info on loading libraries.
 
 -----------
