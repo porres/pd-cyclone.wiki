@@ -140,7 +140,6 @@ Find detailed changelog below
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
    - Work on known bugs (not all known bugs might be fixed by the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
-   - Work on even newer objects (such as tapin~ / tapout~)
    - Finish cleaning up and reorganizing the new build system
 
 -------------------------------------------------
@@ -149,7 +148,7 @@ Find detailed changelog below
 
 - Make buffer~ / rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
 - Create a new [transport] object for dealing with max time format
-- create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl
+- create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl / tapin~ / tapout
 - Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progress" list
 - Keep fixing bugs
 
