@@ -27,7 +27,7 @@ Find detailed changelog below
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Renaming the 'nettles' library to 'cyclops' (cyclone operators), cause it's a way cooler name.
+<strong>B)</strong> Restoring the 'cyclone' library, containing now the objects that used to be in the 'nettles' library from cyclone 0.2 - this was done because the operator objects included in it were a part of the cyclone library, which used to contain all objects in cyclone. The plan is to also include all objects in this library.
 
 <strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default and the threaded feature is also being introduced to the dump method (as it is compliant to Max's behaviour). 
 
@@ -37,7 +37,7 @@ Find detailed changelog below
 
 - 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] *, [filtercoeff~], [freqshift~], [gate~], [greaterthan~] *, [greaterthaneq~] *, [hilbert~], [join], [lessthan~]*, [lessthaneq~] *, [listfunnel], [loadmess], [modulo~] *, [notequals~] *, [pak], [phaseshift~], [plusequals~] *, [pong], [rdiv] *, [rdiv~] *, [rminus] *, [rminus~] *, [round], [round~], [scale], [scale~], [selector~], [thresh~], [trunc~] and [unjoin].
 
-* Alphanumeric versions of the objects in the cyclone sublibrary
+* Alphanumeric versions of the objects in the cyclone sub-library
 
 <strong>E)</strong> Updated objects (59 Objects affected), including:
 
