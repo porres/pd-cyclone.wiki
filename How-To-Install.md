@@ -8,9 +8,9 @@ Cyclone 0.3 beta 2 has been tested with Pd Vanilla 0.47-1, not guaranteed to wor
 
 -----------
 
-It is recommended that you install cyclone by including it in one of the Standard Paths of Pd. If you install it via Pd's external download manager ('deken'), this is usually taken care of. 
+It is necessary that you install cyclone by including it in one of the Standard Paths of Pd. If you install it via Pd's external download manager ('deken'), this is usually taken care of. 
 
-If yo don't know what are Pd's Standard Paths for your operating system, please check this PDF document, which has this other useful information on how to install externals in general: [HOWTO Install and Load Externals in Pd (pdf)](https://sites.google.com/site/porres/Using%20Pd%20Externals.pdf?attredirects=0&d=1) 
+If you don't know what are Pd's Standard Paths for your operating system, please check this PDF document, which has this other useful information on how to install externals in general: [HOWTO Install and Load Externals in Pd (pdf)](https://sites.google.com/site/porres/Using%20Pd%20Externals.pdf?attredirects=0&d=1) 
 
 -----------
 
