@@ -11,7 +11,7 @@ The cyclone 0.3 release is the major overhaul since its original initial phase (
 
 - 1) Objects updated up to the latest Max:
 
-	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development (0.2 beta) still had missing functionalities from later versions of Max 4, but this release includes them as well as updates up to the current latest version of Max (7.3.3 at the time of this writing).
+	- Cyclone development starts in 2002 at the time of Max 4.0! Its latest former development (0.2 beta) still had missing functionalities from later versions of Max 4, but this release includes them as well as updates up to the current latest version of Max (7.3.4 at the time of this writing).
 
 - 2) New objects 
 
