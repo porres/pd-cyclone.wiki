@@ -1,10 +1,10 @@
 -----------
 
-Installing "Cyclone 0.3 beta 2":
+Installing "Cyclone 0.3 beta-3":
 
 -----------
 
-Cyclone 0.3 beta-2 has been tested with Pd Vanilla 0.47-1, not guaranteed to work in any other version of Pd-Vanilla. Cyclone 0.3 does not work in Pd Extended, but Purr Data includes the latest version from Cyclone already built in (find Purr Data releases at: https://github.com/agraef/purr-data/releases). To install it on Pd-Vanilla, you can compile from the source, download the compiled release from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
+Cyclone 0.3 beta-3 has been tested with Pd Vanilla 0.47-1, not guaranteed to work in any other version of Pd or in Pd Extended, but Purr Data includes the latest version from Cyclone already built in (find Purr Data releases at: https://github.com/agraef/purr-data/releases). To install it on Pd-Vanilla, you can compile from the source, download the compiled release from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
 
 -----------
 
