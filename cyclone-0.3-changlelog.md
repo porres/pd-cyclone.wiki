@@ -125,7 +125,7 @@ Find detailed changelog below
 
 * ** non-alphanumeric objects are: ==~ - !=~ - <~ - <=~ - >~ - >=~ - !-~ - !/~ - %~ - +=~
 
-<strong>I)</strong> replaced the [output~] abstraction by an extra named [out~] and deleted redundanct objects [abs~] and [log~] cause now vanilla also has these objects with the exact same function/behaviour.  
+<strong>I)</strong> replaced the [output~] abstraction by an extra named [out~], borrowed from the "else" library. Another object borrowed from "else" is [setdsp~]. Objects [abs~] and [log~] were deleted because now vanilla also has these objects with the exact same function/behaviour, so they became redundanct.  
 
 <strong>J)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
 
