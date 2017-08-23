@@ -6,3 +6,5 @@ Welcome to cyclone's wiki
 
 - A list of objects is found here: https://github.com/porres/pd-cyclone/wiki/List-of-objects
 
+- Cyclone's readme found here: https://github.com/porres/pd-cyclone/blob/master/README.md
+
