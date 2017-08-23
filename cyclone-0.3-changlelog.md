@@ -17,7 +17,9 @@ The cyclone 0.3 release is the major overhaul since its original initial phase (
 
 - 4) Numerous bug fixes
 
-Find detailed changelog below
+Current state release: cyclone 0.3 beta 2
+
+Find detailed changelog below:
 
 ----------------------------------------------
 
