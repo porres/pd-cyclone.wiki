@@ -149,6 +149,7 @@ Find detailed changelog below:
 <strong>To do for the next release (cyclone 0.4):</strong>
 
 - Make buffer~ / rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
+- Make it all into a single binary pack / boilerplate / object / library
 - Create a new [transport] object for dealing with max time format
 - create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl / tapin~ / tapout
 - Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progress" list
