@@ -7,7 +7,7 @@
 
 Current state release: cyclone 0.3 beta 2
 
-Background: the original author abandoned cyclone in 2005 at version 0.1alpha55 and it then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2 beta" was released, still closely related to the latest '0.1alpha' releases. 
+Background: the original author abandoned cyclone in 2005 at version 0.1alpha55 and it was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2 beta" was released, still closely related to the latest '0.1alpha' releases. 
 
 The cyclone 0.3 release is the major overhaul since its original initial phase (from 2002-2005) and includes:
 
