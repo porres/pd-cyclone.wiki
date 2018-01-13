@@ -1,5 +1,5 @@
 ****Cyclone: A set of Pure Data objects cloned from Max/MSP****
-- Cyclone expands Pure Data with objects cloned from Max/MSP. It thus provides some good level of compatibility between the two environments, helping users of both systems in the development of equivalent patches.
+- Cyclone expands Pure Data with objects cloned from Max/MSP. It thus provides some good level of compatibility between the two environments.
 
 --------------------------------------------
 
@@ -7,7 +7,7 @@
 
 Current state release: cyclone 0.3 beta 2
 
-Background: the original author abandoned cyclone in 2005 at version 0.1alpha55 and it was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended altogether were abandoned. Under a new maintenance phase, "cyclone 0.2 beta" was released, still closely related to the latest '0.1alpha' releases. 
+Background: The original author abandoned cyclone in 2005 at version 0.1alpha55 and it was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases. 
 
 The cyclone 0.3 release is the major overhaul since its original initial phase (from 2002-2005) and includes:
 
@@ -27,9 +27,9 @@ Find detailed changelog below:
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Restoring the 'cyclone' library, containing now the objects that used to be in the 'nettles' library from cyclone 0.2 - this was done because the operator objects included in it were a part of the cyclone library, which used to contain all objects in cyclone. The plan is to also include all objects in this library. A new [cyclone] external object loads this sub library.
+<strong>B)</strong> Restoring the 'cyclone' library, but only containing now the objects that used to be in the 'nettles' library. A new [cyclone] external object loads this sub library.
 
-<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default and the threaded feature is also being introduced to the dump method (as it is compliant to Max's behaviour). 
+<strong>C)</strong> Replacing the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default. 
 
 <strong>D)</strong> 48 New objects, including: 
 
