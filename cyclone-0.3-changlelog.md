@@ -1,13 +1,14 @@
 ****Cyclone: A set of Pure Data objects cloned from Max/MSP****
-- Cyclone expands Pure Data with objects cloned from Max/MSP. It thus provides some good level of compatibility between the two environments.
+
+- Cyclone expands Pure Data with objects cloned from Max/MSP and provides some good level of compatibility between the two environments.
 
 --------------------------------------------
 
 <strong>About Cyclone 0.3</strong>
 
-Current state release: cyclone 0.3 beta 2
+Latest release: cyclone 0.3 beta 2
 
-Background: The original author abandoned cyclone in 2005 at version 0.1alpha55 and it was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) - right before cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases. 
+Background: The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases. 
 
 The cyclone 0.3 release is the major overhaul since its original initial phase (from 2002-2005) and includes:
 
