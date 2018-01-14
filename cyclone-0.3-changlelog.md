@@ -8,11 +8,11 @@
 
 Latest release: cyclone 0.3 beta 2
 
-Background: The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases. 
+Background: The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases  and mostly compliant to Max 4.0! 
 
 The cyclone 0.3 release is the major overhaul since its original initial phase (from 2002-2005) and includes:
 
-- 1) Objects updated to the latest Max: Cyclone development starts in 2002 at the time of Max 4.0! This release includes updates from later versions of Max 4 up to the current latest version of Max (7.3.4 at the time of this writing).
+- 1) Objects updated to the latest Max (7.3.4 at the time of this writing).
 
 - 2) New objects 
 
