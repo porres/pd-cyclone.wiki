@@ -90,7 +90,7 @@ Find detailed changelog below:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
-	- [zl]  - fixed "nth", "sect", "sub", "join" and "union" methods
+	- [zl]  - fixed "nth", "sect", "sub", "join" and "union" methods and added the "mth" method
 
 - 29 objects that did not need updates:
 	- [!/] - div by 0 is now 0
