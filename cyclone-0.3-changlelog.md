@@ -56,8 +56,8 @@ Find detailed changelog below:
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
 
-<strong>F)</strong> Assorted Fixes (61 Objects affected), including:
-- 32 objects that were also updated or will be updated:
+<strong>F)</strong> Assorted Fixes (62 Objects affected), including:
+- 33 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
 	- [mousefilter] - it wasn't filtering on the click moment
@@ -90,6 +90,7 @@ Find detailed changelog below:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
+	- [zl]  - fixed "nth" and "sect" methods
 
 - 29 objects that did not need updates:
 	- [!/] - div by 0 is now 0
