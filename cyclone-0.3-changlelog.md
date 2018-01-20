@@ -40,7 +40,7 @@ Find detailed changelog below:
 
 ** These are alphanumeric versions of the objects in the cyclone sub-library, which contains non-alphanumeric objects:  ==~ - !=~ - <~ - <=~ - >~ - >=~ - !-~ - !/~ - %~ - +=~
 
-<strong>E)</strong> Updated objects (59 Objects affected), including:
+<strong>E)</strong> Updated objects (61 Objects affected), including:
 
 - 7 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
 	- [anal] - Max size increased to 16384
@@ -54,6 +54,8 @@ Find detailed changelog below:
 - 52 objects that were updated to current Max's version; +=~ (alias of [plusequals~]) - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
+
+- 2 objects partially updated: [zl] and [table
 
 
 <strong>F)</strong> Assorted Fixes (62 Objects affected), including:
@@ -90,7 +92,7 @@ Find detailed changelog below:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
-	- [zl]  - fixed "nth", "sect", "sub", "join" and "union" methods and added the "mth" method
+	- [zl]  - numerous bug fixes, big ones are: 
 
 - 29 objects that did not need updates:
 	- [!/] - div by 0 is now 0
