@@ -58,8 +58,8 @@ Find detailed changelog below:
 - 2 objects partially updated: [zl] and [table
 
 
-<strong>F)</strong> Assorted Fixes (62 Objects affected), including:
-- 33 objects that were also updated or will be updated:
+<strong>F)</strong> Assorted Fixes (63 Objects affected), including:
+- 34 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
 	- [mousefilter] - it wasn't filtering on the click moment
@@ -92,7 +92,8 @@ Find detailed changelog below:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
-	- [zl]  - numerous bug fixes, big ones are: 
+	- [table]  - "write" method, flags method (not yet). 
+	- [zl]  - numerous bug fixes, big ones are: size (not yet)
 
 - 29 objects that did not need updates:
 	- [!/] - div by 0 is now 0
@@ -140,7 +141,7 @@ Find detailed changelog below:
 <strong>In progress for cyclone 0.3 (which is currently in "beta stage"):</strong>
 
 - High priority for final release:
-   - Finish fixing and updating objects - still outdated objects are: [comment], [seq], [table] and [zl].
+   - Finish fixing and updating objects: [comment], [seq], [table] and [zl].
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
