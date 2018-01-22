@@ -55,7 +55,7 @@ Find detailed changelog below:
 
 *Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
 
-- 2 objects partially updated: [zl] and [table
+- 2 objects partially updated: [zl] and [table]
 
 
 <strong>F)</strong> Assorted Fixes (63 Objects affected), including:
@@ -141,12 +141,13 @@ Find detailed changelog below:
 <strong>In progress for cyclone 0.3 (which is currently in "beta stage"):</strong>
 
 - High priority for final release:
-   - Finish fixing and updating objects: [comment], [seq], [table] and [zl].
+   - Finish updates on: [comment], [seq] and [zl] ([table] will remain partially updated).
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
 
 - Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
    - Work on known bugs (not all known bugs might be fixed by the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
+   - Do more with [table] maybe?
    - Finish cleaning up and reorganizing the new build system
 
 -------------------------------------------------
