@@ -93,7 +93,7 @@ Find detailed changelog below:
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
 	- [table]  - "write" method, flags method (not yet). 
-	- [zl]  - numerous bug fixes, big ones are: size (not yet)
+	- [zl]  - numerous bug fixes, big ones are: size management, and fixes in modes group, len & nth
 
 - 29 objects that did not need updates:
 	- [!/] - div by 0 is now 0
