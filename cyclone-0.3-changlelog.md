@@ -156,6 +156,6 @@ Find detailed changelog below:
 
 --------------------------------------------------
 
-<strong>Changelog of earlier versions:</strong> (0.1-alpha50 to 0.1-alpha57 and 0.2-beta1)
+<strong>Full Changelog including earlier versions:</strong> (down to 0.1-alpha50)
 
-https://github.com/porres/pd-cyclone/blob/master/maintenance/changelog.txt
+https://github.com/porres/pd-cyclone/blob/master/documentation/extra_files/CHANGELOG.txt
