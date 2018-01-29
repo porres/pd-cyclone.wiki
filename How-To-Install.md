@@ -13,6 +13,8 @@ You can install cyclone by including its path (for example: in "Preferences => P
 
 You can also use the [declare] to load the sub library (as in [declare -lib cyclone]), given that cyclone's path is also loaded (via "Preferences => Path" or the [declare] object as well). Check [declare]'s help file for more info on loading libraries with it.
 
+Finally, you can also load the library just by creating the [cyclone] object, see its help file for more details.
+
 Note that you also need to include the folder where Cyclone is to the Pd's Paths, but this is what people normally do anyway.
 
 -----------
