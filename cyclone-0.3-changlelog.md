@@ -132,7 +132,7 @@ Find detailed changelog below:
 
 * ** non-alphanumeric objects are: ==~ - !=~ - <~ - <=~ - >~ - >=~ - !-~ - !/~ - %~ - +=~
 
-<strong>I)</strong> replaced the [output~] abstraction by an extra named [out~], borrowed from the "else" library. Another object borrowed from "else" is [setdsp~]. Objects [abs~] and [log~] were deleted because now vanilla also has these objects with the exact same function/behaviour, so they became redundanct.  
+<strong>I)</strong> Other objects removed/included: Replaced the [output~] abstraction by an extra named [out~], borrowed from the "else" library. Another object borrowed from "else" is [setdsp~]. Objects [abs~] and [log~] were deleted because now vanilla also has these objects with the exact same function/behaviour, so they became redundanct.  
 
 <strong>J)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
 
@@ -143,12 +143,7 @@ Find detailed changelog below:
 - High priority for final release:
    - Finish updates on: [comment], [seq] and [zl] ([table] will remain partially updated).
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
-
-- Low priority (a final release can be made available before this is complete. If so, remaining items will go to the next 0.4 version's To Do list)
-   - Work on known bugs (not all known bugs might be fixed by the 0.3 release)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
-   - Do more with [table] maybe?
-   - Finish cleaning up and reorganizing the new build system
 
 -------------------------------------------------
 
@@ -158,8 +153,6 @@ Find detailed changelog below:
 - Make it all into a single binary pack / boilerplate / object / library
 - Create a new [transport] object for dealing with max time format
 - create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl / tapin~ / tapout
-- Deal with other remaining items from the "low priority" list in cyclone 0.3 "in progress" list
-- Keep fixing bugs
 
 --------------------------------------------------
 
