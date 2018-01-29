@@ -1,5 +1,7 @@
 Welcome to cyclone's wiki
 
+- For releases, see: https://github.com/porres/pd-cyclone/releases
+
 - For install notes, see: https://github.com/porres/pd-cyclone/wiki/How-To-Install
 
 - For a detailed changelog, see: https://github.com/porres/pd-cyclone/wiki/cyclone-0.3-changlelog
