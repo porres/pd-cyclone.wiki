@@ -10,3 +10,5 @@ Welcome to cyclone's wiki
 
 - Cyclone's readme found here: https://github.com/porres/pd-cyclone/blob/master/README.md
 
+- Bug reports: https://github.com/porres/pd-cyclone/issues
+
