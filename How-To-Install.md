@@ -15,6 +15,6 @@ You can also use the [declare] to load the sub library (as in [declare -lib cycl
 
 Finally, you can also load the library just by creating the [cyclone] object, see its help file for more details.
 
-Note that you also need to include the folder where Cyclone is to the Pd's Paths, but this is what people normally do anyway.
+Note that you also need to include the folder where Cyclone is to the Pd's Paths, but this is what people normally do anyway and what Pd since version 0.48 directs you to do.
 
 -----------
