@@ -1,10 +1,10 @@
 -----------
 
-Installing "Cyclone 0.3 beta-3":
+Installing "Cyclone 0.3":
 
 -----------
 
-Cyclone 0.3 beta-3 does not work in Pd Extended or Purr Data and needs Pd 0.48-1. To install it on Pd-Vanilla, you can compile from the source for the current bleeding edge last state, download one of the more stable compiled releases from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
+Cyclone 0.3 does not work in Pd Extended or Purr Data and needs Pd 0.48-1. To install it on Pd-Vanilla, you can compile from the source for the current bleeding edge last state, download one of the more stable compiled releases from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
 
 -----------
 
@@ -17,5 +17,3 @@ This binary loads the operators objects - which are: !- , !-~ , !/ , !/~ , !=~ ,
 You can also use the [declare -lib cyclone] in a patch to load the library if you don't want to always have cyclone loaded when Pd starts.
 
 Note that loading the [cyclone] object also loads the library, see its help file for more details.
-
------------
