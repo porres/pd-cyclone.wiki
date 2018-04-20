@@ -28,7 +28,7 @@ Find detailed changelog below:
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Restoring the 'cyclone' library, but only containing now the objects that used to be in the 'nettles' library. A new [cyclone] external object loads this sub library.
+<strong>B)</strong> Restoring the 'cyclone' library, but it now only containing now the objects that used to be in the 'nettles' library. The cyclone library also loads cyclone's path so you can load the other objects that are compiled as separate binaries or abstraction. You can now also create a [cyclone] external object loads the library.
 
 <strong>C)</strong> Readded the "threaded" behaviour in [coll] but without the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default. 
 
@@ -149,10 +149,9 @@ Find detailed changelog below:
 
 <strong>To do for the next release (cyclone 0.4):</strong>
 
-- Make buffer~ / rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
-- Make it all into a single binary pack / boilerplate / object / library
 - Create a new [transport] object for dealing with max time format
 - create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl / tapin~ / tapout
+- Make buffer~ / rect~ / tri~ / saw~ and number~ as compiled externals instead of abstractions
 
 --------------------------------------------------
 
