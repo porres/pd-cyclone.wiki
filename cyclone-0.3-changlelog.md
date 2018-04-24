@@ -58,7 +58,7 @@ Find detailed changelog below:
 - 2 objects partially updated: [zl] and [table]
 
 
-<strong>F)</strong> Assorted Fixes (63 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (64 Objects affected), including:
 - 34 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
@@ -95,7 +95,7 @@ Find detailed changelog below:
 	- [table]  - "write" and method flags method. 
 	- [zl]  - numerous bug fixes, big ones are: size management, and fixes in modes group, len, sub & nth
 
-- 29 objects that did not need updates:
+- 30 objects that did not need updates:
 	- [!/] - div by 0 is now 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
@@ -120,7 +120,8 @@ Find detailed changelog below:
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [thresh] - fixed input message types and errors
-	- [append] - fixed useless inlet bug
+	- [append] - fixed useless inlet bug, bang behaviour
+	- [prepend] - fixed useless inlet bug, bang behaviour
 	- [sampstoms~] - float input now reflects on signal output
 	- [mstosamps~] - float input now reflects on signal output
 	- [asin] - removed protection against nan (was unchecked)
