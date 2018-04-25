@@ -120,7 +120,7 @@ Find detailed changelog below:
 	- [lookup~] - max table size is array's size, added linear interpolation
 	- [onepole~] - default args
 	- [thresh] - fixed input message types and errors
-	- [append] - fixed useless inlet bug, bang behaviour
+	- [append] - fixed useless inlet bug, bang behaviour and symbol input
 	- [prepend] - fixed useless inlet bug, bang behaviour
 	- [sampstoms~] - float input now reflects on signal output
 	- [mstosamps~] - float input now reflects on signal output
