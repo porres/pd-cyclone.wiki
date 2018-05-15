@@ -58,7 +58,7 @@ Find detailed changelog below:
 - 2 objects partially updated: [zl] and [table]
 
 
-<strong>F)</strong> Assorted Fixes (64 Objects affected), including:
+<strong>F)</strong> Assorted Fixes (65 Objects affected), including:
 - 34 objects that were also updated or will be updated:
 	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
 	- [seq] - (not yet updated, not ready yet) start message needed to restart sequence (still has known bugs to be fixed)
@@ -95,8 +95,9 @@ Find detailed changelog below:
 	- [table]  - "write" and method flags method. 
 	- [zl]  - numerous bug fixes, big ones are: size management, and fixes in modes group, len, sub & nth
 
-- 30 objects that did not need updates:
+- 31 objects that did not need updates:
 	- [!/] - div by 0 is now 0
+	- [pow~] - nan/inf output become 0
 	- [cartopol~] - fixed the behaviour for no input for 1st inlet
 	- [poltocar~] - fixed the behaviour for no input for 1st inlet
 	- [buddy] - fixed the bang method
