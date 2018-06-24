@@ -51,12 +51,11 @@ Find detailed changelog below:
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 52 objects that were updated to current Max's version; +=~ (alias of [plusequals~]) - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] * and [wave~].
+- 53 objects that were updated to current Max's version; +=~ (alias of [plusequals~]) - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] *, [wave~] and [zl] *.
 
-*Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument.
+* Objects that also required updates from Max 4: [capture] - input for anythings; [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument; [zl] - sort method.
 
-- 2 objects partially updated: [zl] and [table]
-
+- 1 objects partially updated: [table]
 
 <strong>F)</strong> Assorted Fixes (65 Objects affected), including:
 - 34 objects that were also updated or will be updated:
@@ -143,7 +142,7 @@ Find detailed changelog below:
 <strong>In progress for cyclone 0.3 (which is currently in "beta stage"):</strong>
 
 - High priority for final release:
-   - Finish updates on: [comment], [seq] and [zl] ([table] will remain partially updated).
+   - Finish updates on: [comment] and [seq] ([table] will remain partially updated).
    - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
    - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
 
