@@ -8,7 +8,7 @@ Cyclone 0.3 does not work in Pd Extended or Purr Data and needs at least Pd 0.48
 
 -----------
 
-Before installing cyclone, make sure the cyclone folder is included in a folder that Pd searches for, such as ~/Documents/Pd/externals - this is what people normally do anyway and what Pd since version 0.48 directs you to do.
+Before installing cyclone, make sure the cyclone folder is included in a folder that Pd searches for, such as ~/Documents/Pd/externals - this is what people normally do anyway and what Pd suggests (since version 0.48).
 
 Now you can install cyclone by loading it in the startup: go to "Preferences => Startup", then click "New", type "cyclone" and hit ok. Next time you restart Pd, the cyclone library binary will be loaded.
 
