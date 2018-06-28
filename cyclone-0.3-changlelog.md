@@ -6,7 +6,7 @@
 
 <strong>About Cyclone 0.3</strong>
 
-Cyclone 0.3 is still at an experimental beta stage!
+Cyclone 0.3 is still at an experimental release candidate stage!
 
 Background: The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases  and mostly compliant to Max 4.0! 
 
@@ -32,11 +32,11 @@ Find detailed changelog below:
 
 <strong>C)</strong> Readded the "threaded" behaviour in [coll] but without the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default. 
 
-<strong>D)</strong> 43 New objects, including: 
+<strong>D)</strong> 40 New objects, including: 
 
 -  2 Abstractions: [buffer~] and [number~]
 
-- 41 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [biquad~], [bitsafe~], [cascade~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] **, [filtercoeff~], [gate~], [greaterthan~] **, [greaterthaneq~] **, [join], [lessthan~] **, [lessthaneq~] **, [listfunnel], [loadmess], [modulo~] **, [notequals~] **, [pak], [phaseshift~], [plusequals~] **, [pong], [rdiv] **, [rdiv~] **, [rminus] **, [rminus~] **, [round], [round~], [scale], [scale~], [selector~], [thresh~], [trunc~] and [unjoin].
+- 38 Compiled externals: [acosh], [asinh], [atanh], [atodb], [atodb~], [bitsafe~], [cross~], [dbtoa], [dbtoa~], [degrade~], [downsamp~], [equals~] **, [gate~], [greaterthan~] **, [greaterthaneq~] **, [join], [lessthan~] **, [lessthaneq~] **, [listfunnel], [loadmess], [modulo~] **, [notequals~] **, [pak], [phaseshift~], [plusequals~] **, [pong], [rdiv] **, [rdiv~] **, [rminus] **, [rminus~] **, [round], [round~], [scale], [scale~], [selector~], [thresh~], [trunc~] and [unjoin].
 
 ** These are alphanumeric versions of the objects in the cyclone sub-library, which contains non-alphanumeric objects:  ==~ - !=~ - <~ - <=~ - >~ - >=~ - !-~ - !/~ - %~ - +=~
 
@@ -138,22 +138,6 @@ Find detailed changelog below:
 <strong>J)</strong> Completely rewritten and redesigned documentation, solving numerous issues/mistakes (still in progress)
 
 ———————————————————————————————————————————
-
-<strong>In progress for cyclone 0.3 (which is currently in "beta stage"):</strong>
-
-- High priority for final release:
-   - Finish updates on: [comment] and [seq] ([table] will remain partially updated).
-   - Finish revising and rewriting the whole documentation (yet to include meta and related objects)
-   - Finish working on some of the new objects that aren't ready yet (such as [filtercoeff~] / [cascade~] and others) or remove them from the 0.3 release
-
--------------------------------------------------
-
-<strong>To do for the next release (cyclone 0.4):</strong>
-
-- Create a new [transport] object for dealing with max time format
-- create other objects such as: vst~ / audiounits~ / filterdesign / matrixctrl / tapin~ / tapout
-
---------------------------------------------------
 
 <strong>Full Changelog including earlier versions:</strong> (down to 0.1-alpha50)
 
