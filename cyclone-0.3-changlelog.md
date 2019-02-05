@@ -6,13 +6,11 @@
 
 <strong>About Cyclone 0.3</strong>
 
-Cyclone 0.3 is still at an experimental release candidate stage!
-
-Background: The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases  and mostly compliant to Max 4.0! 
+The original author of cyclone - Krzysztof Czaja - abandoned it in 2005 at version 0.1alpha55. Cyclone was then incorporated and available in Pd-Extended, where it only a had a minor update in 2013 (0.1alpha56) right before Cyclone and Pd Extended were abandoned altogether. Under a new maintenance phase by Fred Jan Kraan, 0.1alpha57 and cyclone 0.2 beta versions were released, still closely related to the previous '0.1alpha' releases  and mostly compliant to Max 4.0! 
 
 Cyclone 0.3 represents the major overhaul in cyclone since its original initial phase (from 2002-2005) and includes:
 
-- 1) Objects updated to the latest Max (7.3.5 at the time of this writing).
+- 1) Objects updated to the last Max 7 version (7.3.5)
 
 - 2) New objects 
 
@@ -28,7 +26,7 @@ Find detailed changelog below:
 
 <strong>A)</strong> Restoring the original cyclone's goal of Max/MSP compatibility in the project's 'readme'.
 
-<strong>B)</strong> Restoring the 'cyclone' library, but it now only containing now the objects that used to be in the 'nettles' library. The cyclone library also loads cyclone's path so you can load the other objects that are compiled as separate binaries or abstraction. You can now also create a [cyclone] external object that loads the library.
+<strong>B)</strong> Restoring the 'cyclone' library. By default, this contains only the objects that used to be in the 'nettles' library, but the cyclone library also loads cyclone's path so you can load the other objects that are compiled as separate binaries or abstraction (you can now also create a [cyclone] external object that loads the library). There's a separate option on how to compile cyclone as a single library (see 'readme' for more details).
 
 <strong>C)</strong> Readded the "threaded" behaviour in [coll] but without the extra 2nd "threaded" argument introduced to [coll] in cyclone 0.2 because it breaks Max/MSP compatibility - the second argument now sets a functionality that was introduced in Max 4.0.8 for not searching for a file. The threaded feature is now set as an extra "attribute" (@threaded 0/1) and the threaded behaviour is now the default. 
 
@@ -112,7 +110,7 @@ Find detailed changelog below:
 	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [past] - bugs with list behaviour
-	- [sprintf] - added missing 'symout' argument, fixed behaviour without arguments, not allowing bangs in secondary inlets, fixed the output for %ld and negative inputs
+	- [sprintf] - added missing 'symout' argument, fixed behaviour without arguments, not allowing bangs in secondary inlets, fixed the output for %ld and negative inputs and other improvements.
 	- [pv] - got rid of annoying error with [send] sharing the same name, made it instantiate without arguments
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width = 1 / also improved the way phase onset actually works
 	- [poke~] -  fixed to automatic redrawing
