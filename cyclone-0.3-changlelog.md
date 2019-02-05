@@ -110,7 +110,7 @@ Find detailed changelog below:
 	- [index~] - fixed the input channel clipping
 	- [line~] - max pair to 128
 	- [past] - bugs with list behaviour
-	- [sprintf] - added missing 'symout' argument, fixed behaviour without arguments, not allowing bangs in secondary inlets, fixed the output for %ld and negative inputs and other improvements.
+	- [sprintf] - added missing 'symout' argument, fixed behaviour without arguments, not allowing bangs in secondary inlets, fixed the output for %ld and negative inputs, plus other minor improvements.
 	- [pv] - got rid of annoying error with [send] sharing the same name, made it instantiate without arguments
 	- [train~] - now when width is "0" it has a pulse of 1 sample, and a pulse of "n-1" samples for width = 1 / also improved the way phase onset actually works
 	- [poke~] -  fixed to automatic redrawing
