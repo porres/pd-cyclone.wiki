@@ -49,13 +49,11 @@ Find detailed changelog below:
 	- [funbuff] - clipboard operations
 	- [vectral~] - size / clear messages
 
-- 53 objects that were updated to current Max's version; +=~ (alias of [plusequals~]) - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] *, [wave~] and [zl] *.
+- 54 objects that were updated to current Max's version; +=~ (alias of [plusequals~]) - [acos~] - [acosh~] - [asin~] - [atanh~] - [average~] - [bitand~], [bitnot~], [bitor~], [bitshift~], [bitxor~], [buffir~], [capture] *, [cartopol], [change~], [coll] *, [count~], [counter], [curve~], [cycle~], [decode], [delay~], [deltaclip~], [fromsymbol], [funnel], [linedrive], [matrix~], [maximum], [midiformat], [midiparse], [minimum], [minmax~], [mousefilter], [mtr], [offer], [overdrive~], [peak], [play~], [poltocar], [pong~], [record~], [scope~], [snapshot~], [spike~], [spray], [sustain], [table], [tosymbol], [trapezoid~], [triangle~], [trough], [uzi] *, [wave~] and [zl] *.
 
      * *Objects that also required updates from Max 4: [capture] - input for anythings; 
        [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument; 
        [zl] - sort method.
-
-- 1 objects partially updated: [table]
 
 <strong>F)</strong> Assorted Fixes (65 Objects affected), including:
 - 33 objects that were also updated :
@@ -90,7 +88,7 @@ Find detailed changelog below:
 	- [minmax~] - fixed the way it is reset and no signal input behaviour
 	- [wave~] - fixed number of channels	
 	- [play~]  - fixed number of channels
-	- [table]  - "write" and method flags method. 
+	- [table]  - "write" and method flags method (still has known issues). 
 	- [zl]  - numerous bug fixes, big ones are: size management, and fixes in modes group, len, sub & nth
 
 - 32 objects that did not need updates:
