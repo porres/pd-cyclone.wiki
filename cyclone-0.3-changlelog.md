@@ -57,7 +57,7 @@ Find detailed changelog below:
 
 <strong>F)</strong> Assorted Fixes (65 Objects affected), including:
 - 33 objects that were also updated :
-	- [comment] - (not yet updated, not ready yet) - improved the issue of not rendering the same in different platforms (still buggy)
+	- [comment] - improved the issue of not rendering the same in different platforms (still buggy), added inlet and methods, fixed behaviour in a subpatch (made it visible).
 	- [mousefilter] - it wasn't filtering on the click moment
 	- [average~] - fixed argument to actually set maximum size, change size clears the buffer
 	- [bitand~] - fixed for 64 bits & fixing the secondary inlet behaviour
