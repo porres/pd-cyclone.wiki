@@ -38,9 +38,9 @@ Find detailed changelog below:
 
 ** These are alphanumeric versions of the objects in the cyclone sub-library, which contains non-alphanumeric objects:  ==~ - !=~ - <~ - <=~ - >~ - >=~ - !-~ - !/~ - %~ - +=~
 
-<strong>E)</strong> Updated objects (61 Objects affected), including:
+<strong>E)</strong> Updated objects (62 Objects affected), including:
 
-- 7 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Because cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs":
+- 7 objects that were updated to include only missing functionalities from Max 4 - as some functionalities introduced after Max 4.0 were never reflected into cyclone. Since cyclone has long been considered a Max 4 compatible library, such missing functionalities may also be considered as "bugs" rather than updates:
 	- [anal] - Max size increased to 16384
 	- [substitute] - 1st only mode
 	- [mousestate] - mode 1 and 2
@@ -54,6 +54,8 @@ Find detailed changelog below:
      * *Objects that also required updates from Max 4: [capture] - input for anythings; 
        [coll] - renumber2 method / 2nd argument; [uzi] - 2nd argument; 
        [zl] - sort method.
+
+- 1 object partially updated; [comment], a fully compatible object for versions 6+ won't be possible and currently [comment] is partially compliant to Max 5.
 
 <strong>F)</strong> Assorted Fixes (65 Objects affected), including:
 - 33 objects that were also updated :
