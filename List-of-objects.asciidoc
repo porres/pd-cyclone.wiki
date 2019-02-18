@@ -36,7 +36,6 @@ atodb~ signal linear amplitude to dBFS conversion
 average~ multi-mode signal moving average
 avg~ signal absolute average
 bangbang output a bang from many outlets
-biquad~ biquad filter
 bitand~ signal bitwise-AND
 bitnot~ signal bitwise-NOT
 bitor~ signal bitwise-OR
@@ -53,7 +52,6 @@ capture store data as text
 capture~ store samples into text
 cartopol cartesian to polar conversion
 cartopol~ signal cartesian to polar conversion
-cascade~ cascade a series of biquad filters
 change~ detect signal change & direction
 click~ generate impulse from a bang
 clip constrain values to a given range
@@ -83,12 +81,10 @@ downsamp~ downsample a signal
 drunk random drunk walk
 edge~ report zero/non-zero transitions for signals
 equals~ alias of ==~
-filtercoeff~ generate biquad coefficients
 flush flush hanging note-ons
 forward send remote messages
 frameaccum~ FFT frame accumulation
 framedelta~ FFT frame deviation
-freqshift~ frequency shifter
 fromsymbol convert symbols to anything
 funbuff store pairs of integers
 funnel tag data based on inlet
@@ -97,7 +93,6 @@ gate~ route input signal to an outlet
 grab grabs the output of another object
 greaterthan~ alias of >~
 greaterthaneq~ alias of >=~
-hilbert~ hilbert transformer
 histo create a histogram of numbers
 index~ non-interpolating array reader
 iter split messages sequentially
@@ -158,7 +153,6 @@ rand~ interpolated bandlimited noise
 rdiv alias of !/
 rdiv~ alias of !/~
 record~ record signals to arrays/buffer~
-rect~ bandlimited pulse oscillator
 reson~ bandpass resonant filter
 rminus alias of !-
 rminus~ alias of !-~
@@ -166,7 +160,6 @@ round round floats/lists
 round~ round signals
 sah~ sample and hold
 sampstoms~ samples to milliseconds time conversion
-saw~ bandlimited sawtooth oscillator
 scale map numbers to an output range
 scale~ map signals to an output range
 scope~ oscilloscope display
@@ -198,7 +191,6 @@ togedge report zero/non-zero transitions
 tosymbol convert anything to a symbol
 train~ pulse-train generator and metronome
 trapezoid~ trapezoidal wavetable
-tri~ bandlimited triangular oscillator
 triangle~ variable duty triangular wavetable
 trough output numbers smaller than the previous
 trunc~ truncate signal values
