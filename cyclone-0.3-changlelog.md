@@ -141,4 +141,4 @@ Find detailed changelog below:
 
 <strong>Full Changelog including earlier versions:</strong> (down to 0.1-alpha50)
 
-https://github.com/porres/pd-cyclone/blob/master/documentation/extra_files/CHANGELOG.txt
+https://github.com/porres/pd-cyclone/blob/cyclone0.3/documentation/extra_files/CHANGELOG.txt
