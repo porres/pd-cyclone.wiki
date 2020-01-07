@@ -1,1 +1,6 @@
-notihng yet for 0.5+
+What we're doing for the next release:
+
+- fixed a regression bug in scope~ where it wouldn't draw if loaded in a patch with DSP on
+- added zoom support for scope~
+- fixed a bug with [zl delace] in windows where the 2nd outlet wasn't working
+- fixed a bug in [active] where right click would deactivate in linux
