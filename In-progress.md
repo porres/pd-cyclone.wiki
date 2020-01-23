@@ -5,3 +5,4 @@ What we already did for the next release:
 - fixed a regression bug in scope~ where it wouldn't draw if loaded in a patch with DSP on
 - improvements on [scope~] and [comment]: added zoom support and now the patch properly asks if you want to save changes when parameters change. 
 - Updated [comment] to Max 5 (added 'fontface', 'underline' and 'bgcolor' methods/attributes, plus an extra 'bg' method/attribute to supress background) and added 'textjustification' from Max6. This object isn't fully compliant to Max6+ and is the only one that will not be fully updated - for instance, it misses all that "bubble stuff". Nonetheless, this was the last object that needed further updates from cyclone's 0.3's goal to update objects to Max 7. This means that this mission is finally completed!
+- Fixed a bug in [comment] where it couldn't load font names that had spaces (such as "DejaVu Sans Mono"
