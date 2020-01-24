@@ -1,10 +1,12 @@
 What we already did for the next release:
 
-- Fixed a regression bug in scope~ where it wouldn't draw if loaded in a patch with DSP on
 - Fixed a bug with [zl delace] in windows where the 2nd outlet wasn't working
 - Fixed a bug in [active] where right click would deactivate in linux
-- Improvements on [scope~] and [comment]: added zoom support and now the patch properly asks if you want to save changes when parameters change. 
+- [scope~]: 
+   - Added zoom support and now the patch properly asks if you want to save changes when parameters change. 
+   - Fixed a regression bug in scope~ where it wouldn't draw if loaded in a patch with DSP on
 - [comment]:
+   - Added zoom support and now the patch properly asks if you want to save changes when parameters change. 
    - Updated [comment] to Max 5 (added 'fontface', 'underline' and 'bgcolor' methods/attributes, plus an extra 'bg' method/attribute to supress background) and added 'textjustification' from Max6. This object isn't fully compliant to Max6+ and is the only one that will not be fully updated - for instance, it misses all that "bubble stuff". Nonetheless, this was the last object that needed further updates from cyclone's 0.3's goal to update objects to Max 7. This means that this mission is finally completed!
    - [comment] also got a visual change where it now shows its inlet while in edit mode (like it happens in Max)
    - Fixed a bug in [comment] where it couldn't load font names that had spaces (such as "DejaVu Sans Mono") and made the default font "DejaVu Sans Mono" like in Pd
