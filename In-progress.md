@@ -1,5 +1,6 @@
 What we already did for the next release:
 
+- Fixed some type formats for [sprintf] and updated the documentation.
 - Fixed a bug with [zl delace] in windows where the 2nd outlet wasn't working
 - Fixed a bug in [active] where right click would deactivate in linux
 - [scope~]: 
