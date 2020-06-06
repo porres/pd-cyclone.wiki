@@ -3,7 +3,7 @@ What we already did for the next release:
 - Fixed some type formats for [sprintf] and updated the documentation.
 - Fixed a bug with [zl delace] in windows where the 2nd outlet wasn't working
 - Fixed a bug in [active] where right click would deactivate in linux
-- Added a few new message methods to [number~], thanks to the new inlet~ 'fwd' feature from Pd 0.51.
+- Added a few new message methods/attributes to [number~], thanks to the new inlet~ 'fwd' feature from Pd 0.51 (namely bang, list, set, ft1, interval, minimum, maximum, bgcolor, textcolor).
 - [scope~]: 
    - Added zoom support and now the patch properly asks if you want to save changes when parameters change. 
    - Fixed a regression bug in scope~ where it wouldn't draw if loaded in a patch with DSP on
