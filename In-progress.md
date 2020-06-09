@@ -1,5 +1,10 @@
 What we already did for the next release:
 
+- Re-added support for capital letters aliases - this is for backwards compatibility and now the object prints and error telling the user to change to the new name. The affected objects are: cyclone/append (\*); bucket; cyclone/clip (\*); decode; histo; mousestate; peak; cyclone/table (\*); togedge; trough; uzi; cyclone/clip~ (\*); cyclone/line~ (\*); scope~; cyclone/snapshot~ (\*)
+
+(*) these classes need the 'cyclone/' prefix to avoid name clashes with vanilla internals - see help file for more information.
+
+
 - Fixed some type formats for [sprintf] and updated the documentation.
 - Fixed a bug with [zl delace] in windows where the 2nd outlet wasn't working
 - Fixed a bug in [active] where right click would deactivate in linux
