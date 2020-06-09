@@ -15,3 +15,5 @@ You need to install cyclone by loading it in the startup: go to "Preferences => 
 This binary loads the operators objects - which are: !- , !-~ , !/ , !/~ , !=~ , %~ , +=~ , <=~ , <~ , ==~ , >=~ and >~ - and also add's cyclone's path to Pd's preferences, so you can load the other objects from cyclone which are separate binaries or abstractions. 
 
 You can also use the [declare -lib cyclone] in a patch to load the library if you don't want to always have cyclone loaded when Pd starts.
+
+The library binary can also be instantiated as an object, which prints information of the library and outputs its version.
