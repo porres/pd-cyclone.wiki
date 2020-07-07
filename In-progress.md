@@ -5,4 +5,4 @@ What we already did for the next release (0-5.2 or something):
    - draw inlets to scope while in edit mode, like in Max. Added receive symbol (like in comment)
 
 - comment:
-   - fixed some drawing issues when outta bounds in a GOP, proper handling of "$x"
+   - fixed some drawing issues when outta bounds in a GOP, proper handling of dollarsign args
