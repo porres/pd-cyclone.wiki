@@ -6,3 +6,4 @@ What we already did for the next release (0-5.2 or something):
 
 - comment:
    - fixed some drawing issues when outta bounds in a GOP, proper handling of dollarsign args
+   - Added properties window
