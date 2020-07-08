@@ -8,7 +8,7 @@ Welcome to cyclone's wiki
 
 - A list of objects is found here: https://github.com/porres/pd-cyclone/wiki/List-of-objects
 
-- Cyclone's readme found here: https://github.com/porres/pd-cyclone/blob/cyclone_0.5-1/README.md
+- Cyclone's readme found here: https://github.com/porres/pd-cyclone/blob/cyclone_0.5-2/README.md
 
 - Bug reports: https://github.com/porres/pd-cyclone/issues
 
