@@ -1,9 +1,7 @@
 What we already did for the next release (0-5.2 or something):
 
-- scope:
-   - fixed a couple of tcl/tk errors and some drawing issues when outta bounds in a GOP.
-   - draw inlets to scope while in edit mode, like in Max. Added receive symbol (like in comment)
-
 - comment:
-   - fixed some drawing issues when outta bounds in a GOP, proper handling of dollarsign args
-   - Added properties window
+   - fixed getting the object's area, fix properties window for bg flag, better handling of "\" in append/prepend methods.
+   - now we draw an outline when in edit mode. 
+   - there's a better handling of resize now
+   - added exaple for foreign alphabets in the help file.
