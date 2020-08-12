@@ -5,5 +5,4 @@ What we already did for the next release (0-5.3 or something):
    - now we draw an outline when in edit mode. 
    - there's a better handling of resize now as well
    - Added support for foreign alphabets.
-   - More examples in the documentation on how to use backslash
- and how to support different alphabets;
+   - More examples in the documentation on how to use backslash and using different alphabets;
