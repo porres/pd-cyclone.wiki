@@ -2,6 +2,8 @@ What we already did for the next release (0-5.3):
 
 - [cyclone]: Pd version check fixed in the cyclone binary (previous version would complain if you installed a version higher than 0.51-0).
 
+- [mousestate]: Fix poll message (regression bug from 0.5-0).
+
 - [scope~]: added a missing receive symbol box in the properties window.
 
 - [comment]:
