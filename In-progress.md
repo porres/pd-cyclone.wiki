@@ -2,6 +2,8 @@ What we already did for the next release (0-5.3):
 
 - [cyclone]: Pd version check fixed in the cyclone binary (previous version would complain if you installed a version higher than 0.51-0).
 
+- [cyclone/table]: if window is open and you set values via messages, the values are now updated graphically (you needed to close and open the window for it to reflect the changes).
+
 - [togedge]: fix not allowing non integer floats
 
 - [mousestate]: 
