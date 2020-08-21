@@ -19,4 +19,4 @@ What we already did for the next release (0-5.3):
    - there's a better handling of resizing now as well.
    - Added support for foreign alphabets.
    - More examples in the documentation on how to use backslash and different alphabets.
-   - Properties: better handling of 'empty' receive symbols; added dropdown buttons for text justification and font face.
+   - Properties: better handling of 'empty' receive symbols.
