@@ -2,6 +2,8 @@ What we already did for the next release (0-5.3):
 
 - [cyclone]: Pd version check fixed in the cyclone binary (previous version would complain if you installed a version higher than 0.51-0).
 
+- [togedge]: fix not allowing non integer floats
+
 - [mousestate]: 
    - Fixed poll message (regression bugs from 0.5-0 and 0.3). 
    - Fixed bugs in reset/zero message (update values only or if polling) 
