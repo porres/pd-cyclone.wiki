@@ -6,6 +6,6 @@ What we already did for the next release (0-5.4 or something):
 - [urn]: fixed seed bug and improved/fixed documentation.
 - [coll]: now coll window updates graphically when you're changing data via methods (before you had to close and reopen the window). Another thing is that the window now gets raised into focus if it's already open and you either click on the object or send an "open" message to it. And now deleting the object will force closing the window if it's opened (there was an exception when this didn't happen).  
 - [unjoin]: fixed output order of outlets (now it's from right to left).
-- [+=~] or [plusequals~]: increased the output resolution to a 'double'.
+- [plusequals~] (or +=~): increased the output resolution to a 'double'.
 - [record~]: fixed an old bug (since cyclone 0.1 phase) where record~ would freeze Pd; fixed number of channels, and now you can resize the array to a bigger size that it'll work.
  
