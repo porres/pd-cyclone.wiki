@@ -9,6 +9,7 @@ What we already did for the next release (0.5-4 or something):
 - [plusequals~] (or +=~): increased the output resolution to a 'double'.
 - [record~]: fixed an old bug (since cyclone 0.1 phase) where record~ would freeze Pd; fixed number of channels, and now you can resize the array to a bigger size that it'll work.
 - [comment]:
-   - fixed setting colors via a loadbang message
+   - fixed a bug where you could lose the comment when saving the patch (regression bug from 0.5-2)
    - fixed graph on parent (GOP) display when loading patch (regression bug from 0.5-3)
+   - fixed setting colors via a loadbang message
    - improved GOP management, such as erasing when out of GOP's bounds
