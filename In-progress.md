@@ -10,4 +10,5 @@ What we already did for the next release (0.5-4 or something):
 - [record~]: fixed an old bug (since cyclone 0.1 phase) where record~ would freeze Pd; fixed number of channels, and now you can resize the array to a bigger size that it'll work.
 - [comment]:
    - fixed setting colors via a loadbang message
-   - fixed graph on parent display (regression bug from 0.5-3
+   - fixed graph on parent (GOP) display when loading patch (regression bug from 0.5-3)
+   - improved GOP management, such as erasing when out of GOP's bounds
