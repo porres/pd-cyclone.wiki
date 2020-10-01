@@ -1,4 +1,4 @@
-What we already did for the next release (0-5.4 or something):
+What we already did for the next release (0.5-4 or something):
 
 - fixed cross compiling for windows.
 - [fromsymbol]: fixed converting to floats for all float cases (regression bug from 0.3).
@@ -8,4 +8,6 @@ What we already did for the next release (0-5.4 or something):
 - [unjoin]: fixed output order of outlets (now it's from right to left).
 - [plusequals~] (or +=~): increased the output resolution to a 'double'.
 - [record~]: fixed an old bug (since cyclone 0.1 phase) where record~ would freeze Pd; fixed number of channels, and now you can resize the array to a bigger size that it'll work.
- 
+- [comment]:
+   - fixed setting colors via a loadbang message
+   - fixed graph on parent display (regression bug from 0.5-3
