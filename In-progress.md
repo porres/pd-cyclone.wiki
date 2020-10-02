@@ -12,4 +12,5 @@ What we already did for the next release (0.5-4 or something):
    - fixed a bug where you could lose the comment when saving the patch (regression bug from 0.5-2)
    - fixed graph on parent (GOP) display when loading patch (regression bug from 0.5-3)
    - fixed setting colors via a loadbang message
+   - better drawing when loading of the patch (it'd generate a wrong outline for a very brief moment before getting it right). 
    - improved GOP management, such as erasing when out of GOP's bounds
