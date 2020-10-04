@@ -10,7 +10,7 @@ What we already did for the next release (0.5-4 or something):
 - [record~]: fixed an old bug (since cyclone 0.1 phase) where record~ would freeze Pd; fixed number of channels, and now you can resize the array to a bigger size that it'll work.
 - [scope~]:
    - improved GOP management, such as erasing when out of GOP's bounds
-- [comment]:
+   - redesign of the resize handle mechanism. Now when you get in and out of edit mode, the handle shows up in the bottom right corner for you to resize the object (this is more in line with how resizing regularly works for Pd). Before you had to first select the object like in Max.
    - fixed a bug where you could lose the comment when saving the patch (regression bug from 0.5-2)
    - fixed graph on parent (GOP) display when loading patch (regression bug from 0.5-3)
    - fixed setting colors via a loadbang message
