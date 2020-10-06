@@ -11,7 +11,8 @@ What we already did for the next release (0.5-4 or something):
 - [scope~]:
    - Pd doesn't ask anymore if you want to save changes if you changed the object's parameters via messages (this is in line with how iemguis work).
    - improved GOP management, such as erasing when out of GOP's bounds
-   - redesign of the resize handle mechanism. Now when you get in and out of edit mode, the handle shows up in the bottom right corner for you to resize the object (this is more in line with how resizing regularly works for Pd). Before you had to first select the object like in Max.
+   - improvement of the resize mechanism via handle.
+   - redesign of the resize handle interface. Now when you get in and out of edit mode, the handle shows up in the bottom right corner for you to resize the object - there's also a new and more proper cursor for what it does "bottom_right_corner". Before you had to first select the object like in Max, but now this is more in line with how resizing regularly works for Pd, where you don't need to select the object first.
 - [comment]:
    - Pd doesn't ask anymore if you want to save changes if you changed the object's parameters via messages (this is in line with how iemguis work).
    - fixed a bug where you could lose the comment when saving the patch (regression bug from 0.5-2)
