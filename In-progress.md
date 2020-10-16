@@ -21,3 +21,4 @@ What we already did for the next release (0.5-4 or something):
    - fixed setting colors via a loadbang message
    - better drawing when loading of the patch (it'd generate a wrong outline for a very brief moment before getting it right). 
    - improved GOP management, such as erasing when out of GOP's bounds
+   - Designed a new resizing handle that works much better.
