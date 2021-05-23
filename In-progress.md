@@ -1,3 +1,6 @@
 What we already did for the next release (0.5-6 or something):
 
 - [split] is float mode only
+- added safeguards for [deltaclip~] so it doesn't go crazy
+- [grab] can now also grab from built-in receive names in GUIs
+- Some minor documentation fixes and improvements.
