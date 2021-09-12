@@ -1,3 +1,9 @@
 What we already did for the next release (0.6):
 
-- [seq]: 'read' message now warns when file is not found, same for file argument; [seq] now correctly finds "end of track"; opening files while reading an old one now restart from the beginning. 
+- [seq]: 
+  - 'read' message now warns when file is not found, same for file argument; 
+  - [seq] now correctly finds "end of track"; 
+  - opening files while reading an old one now restart from the beginning. 
+  - 'print' message fixed to show absolute time values like in MAX.
+  - display/editor window restored back (via clicking), times are now absolute as it's the standard.
+  - improved documentation, for instance, now we explain how to save and load text files and its format.
