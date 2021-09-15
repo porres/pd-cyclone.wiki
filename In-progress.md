@@ -1,7 +1,7 @@
 What we already did for the next release (0.6):
 
 - [seq]: 
-  - Finally updated to MAX 7 (added new 'clear'/addeventdelay messages from MAX 7).
+  - Partially updated to MAX 7 (finally) added new 'clear'/addeventdelay messages from MAX 7, but we haven't added the float argument to 'write' message so it forces saving files with separate tracks.
   - Fixed 'tick' message where the first message after 'start -1' wouldn't count.
   - 'read' message now warns when file is not found, same for file argument; 
   - [seq] now correctly finds "end of track"; 
