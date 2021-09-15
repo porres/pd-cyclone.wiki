@@ -1,11 +1,11 @@
 What we already did for the next release (0.6):
 
 - [seq]: 
+  - Finally updated to MAX 7 (added new 'clear'/addeventdelay messages from MAX 7).
   - 'read' message now warns when file is not found, same for file argument; 
   - [seq] now correctly finds "end of track"; 
-  - opening files while reading an old one now restart from the beginning. v
-  - added a new 'clear' message (included in MAX 7).
+  - opening files while reading an old one now restart from the beginning.
   - 'print' message fixed to show absolute time values like in MAX.
-  - display/editor window restored back (via clicking), times are now displayed in absolute as it's the standard.
-  - improved the  edit window behavior, now clicking on the object raises and focuses on the window if it's already opened.
-  - improved documentation, for instance, now we explain how to save and load text files and its format.
+  - extra feature of the display/editor window via clicking was restored back (it had been removed n the cyclone 0.3 experimental phase); times are now displayed in absolute as it's the standard.
+  - improved the  edit window behaviour, now clicking on the object raises and focuses on the window if it's already opened. The contents are also updated on the opened window when changed.
+  - improved documentation significantly, added examples for all messages and we also explain now how to save and load text files and its format.
