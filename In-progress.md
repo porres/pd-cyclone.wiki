@@ -1,5 +1,7 @@
 What we already did for the next release (0.6):
 
+- [record~]: fix arg loading
+- [play~]: fix arg loading
 - [seq]: 
   - Partially updated to MAX 7 (finally) added new 'clear'/addeventdelay messages from MAX 7, but we haven't added the float argument to 'write' message so it forces saving files with separate tracks.
   - Fixed 'tick' message where the first message after 'start -1' wouldn't count.
