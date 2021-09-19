@@ -10,6 +10,7 @@ What we already did for the next release (0.6):
   - [seq] now correctly finds "end of track".
   - Opening files while reading an old one now restart from the beginning.
   - The 'print' message was fixed to show absolute time values like in MAX.
-  - Extra feature of the display/editor window via clicking was restored back (it had been removed n the cyclone 0.3 experimental phase); times are now displayed in absolute as it's the standard.
+  - Extra feature of the display/editor window via clicking was restored back (it had been removed n the cyclone 0.3 experimental phase)
+  - Times in the edit window are now displayed in absolute as it's the standard for 'print' in MAX and the text file (therefore it was considered a bug).
   - Improved the  edit window behaviour, now clicking on the object raises and focuses on the window if it's already opened. The contents are also updated on the opened window when changed.
   - Improved documentation significantly, added examples for all messages and we also explain now how to save and load text files and its format.
