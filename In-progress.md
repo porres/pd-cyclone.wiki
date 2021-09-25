@@ -3,6 +3,7 @@ What we already did for the next release (0.6):
 - [record~]: fix arg loading (allowing $1)
 - [play~]: fix arg loading (allowing $1)
 - [wave~]: fix arg loading (allowing $1)
+- [mtr]: fix recording bangs, anythings and lists that start with a symbol
 - [seq]: 
   - Partially updated to MAX 7 (finally) added new 'clear'/addeventdelay messages from MAX 7, but we haven't added the float argument to 'write' message so it forces saving files with separate tracks.
   - Fixed 'tick' message where the first message after 'start -1' wouldn't count.
