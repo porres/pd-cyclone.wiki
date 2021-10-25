@@ -1,5 +1,6 @@
 What we already did for the next release (0.6):
 
+- [cycclone] (binary/lib) fixed checking minimum Pd version
 - [record~]: fix arg loading (allowing $1)
 - [play~]: fix arg loading (allowing $1)
 - [wave~]: fix arg loading (allowing $1)
