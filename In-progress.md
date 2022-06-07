@@ -1,6 +1,7 @@
 What we already did for the next release (0.6-1):
 
 - fixed many typos.
+- bitwise signal operators now are not "bitsafe"  
 - funbuff / mtr / capture / capture~ / table / seq / coll: can now find and open files added to Pd's search path
 - [scope~]/[comment]:
   - fixed tcl error when closing a subpatch with a note object in it while in edit mode (reopening the patch would ruin things up).
