@@ -98,3 +98,7 @@ https://cycling74.s3.amazonaws.com/support/version_8_2_1.html
 - sah~: 'triggermode' attribute
 - slide~ / rampsmooth~: attributized / added signal inlets
 - scope~: 'displaychan' attribute is preserved
+
+
+**In: Max 8.3.1:**
+- nothing
