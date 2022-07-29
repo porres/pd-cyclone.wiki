@@ -1,3 +1,4 @@
 What we already did for the next release (0.7):
-
-- nothing yet
+- new [number] GUI object just for integers
+- [number~] is now a compiled object
+- [comment]: many improvements, specially in resizing and justification.
