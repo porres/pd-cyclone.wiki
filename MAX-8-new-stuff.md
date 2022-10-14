@@ -107,3 +107,7 @@ https://cycling74.s3.amazonaws.com/support/version_8_2_1.html
 - comparison operators: support floats in either/both inlets
 - midiparse: midievent message comes out first
 - pink~: uses xoshiro256 (like noise~)
+
+**In: Max 8.3.3:**
+- nothing
+
