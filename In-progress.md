@@ -11,4 +11,5 @@ CHANGELOG:
 - [pow~] added missing 'Pow~' alias for Linux and error/warning (like other objects that clash in Vanilla)
 - [coll] now updates window if it's opened and when you use the 'read'/'readagain' messages
 - [acosh] fixed bug calculating the value
+- [record~] fixed regression bug loading arguments
 - [out~] object, borrowed from ELSE, removed and not used in the documentation anymore, we now use [output~] which should be called from Pd's 'extra' library (it was included there in version 0.52).
