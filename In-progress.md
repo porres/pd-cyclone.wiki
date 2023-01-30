@@ -5,4 +5,4 @@ Things already done for the next release (0.7-0):
 - [pink~] is now a whole new object stolen from ELSE, which has more features but it's also backwards compatible.
 - [pow~] added missing 'Pow~' alias for Linux and error/warning (like other objects that clash in Vanilla)
 - [coll] now updates window if it's opened and when you use the 'read'/'readagain' messages
-- [acosh] fixed bug
+- [acosh] fixed bug calculating the value
