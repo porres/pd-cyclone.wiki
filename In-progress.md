@@ -13,3 +13,4 @@ CHANGELOG:
 - [acosh] fixed bug calculating the value
 - [record~] fixed regression bug loading arguments
 - [out~] object, borrowed from ELSE, removed and not used in the documentation anymore, we now use [output~] which should be called from Pd's 'extra' library (it was included there in version 0.52).
+- [mtr] starting to update this object to MAX 7 at last. Added attributes @speed / @trackspeed and @loop. 
