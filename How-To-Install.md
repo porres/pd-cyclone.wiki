@@ -1,10 +1,10 @@
 -----------
 
-Installing Cyclone 0.7-0:
+Installing Cyclone 9last updated for 0.7-0):
 
 -----------
 
-Cyclone 0.7-0 does not work in Pd Extended or Purr Data and needs at least Pd 0.53-2. To install it on Pd-Vanilla, you can compile from the source for the current bleeding edge last state, download one of the more stable compiled releases from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
+Cyclone does not work in Pd Extended or Purr Data and needs at least Pd 0.53-2. To install it on Pd-Vanilla, you can compile from the source for the current bleeding edge last state, download one of the more stable compiled releases from https://github.com/porres/pd-cyclone/releases or simply use the "find externals" option in the Help menu of Pd vanilla (this is Pd's own external download manager, also known as the 'deken' plug-in).
 
 -----------
 
