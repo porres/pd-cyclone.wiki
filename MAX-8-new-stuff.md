@@ -108,6 +108,6 @@ https://cycling74.s3.amazonaws.com/support/version_8_2_1.html
 - midiparse: midievent message comes out first
 - pink~: uses xoshiro256 (like noise~)
 
-**Up to: Max 8.5.6:**
+**Up to: Max 8.5.7:**
 - nothing
 
