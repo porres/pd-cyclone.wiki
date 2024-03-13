@@ -2,4 +2,4 @@ Things already done for the next release (0.8-2):
 
 CHANGELOG:
 
-- fixed bugs in [offer]
+- fixed regression bugs in [offer], list input works now and other things that were funny seems ok now (we introduced this bug in 0.3)
