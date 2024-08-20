@@ -1,6 +1,6 @@
 -----------
 
-Installing Cyclone 9last updated for 0.9-0):
+Installing Cyclone (last updated for 0.9-1):
 
 -----------
 
