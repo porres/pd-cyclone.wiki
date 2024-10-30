@@ -71,6 +71,12 @@
 - midiparse: midievent message comes out first
 - pink~: uses xoshiro256 (like noise~)
 
-**Up to: Max 9.0.0:**
+**Up to: Max 8.6.5:**
 - nothing
+
+-----------------
+
+Max 9.0.0
+
+- borax: @size attribute
 
