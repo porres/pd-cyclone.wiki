@@ -71,6 +71,6 @@
 - midiparse: midievent message comes out first
 - pink~: uses xoshiro256 (like noise~)
 
-**Up to: Max 8.6.4:**
+**Up to: Max 9.0.0:**
 - nothing
 
