@@ -79,4 +79,11 @@
 Max 9.0.0
 
 - borax: @size attribute
+- coll: 'append' message to add an integer-index entry atfter last integer index / name attribute
+- index~ / lookup~ / poke~: can be instantiated without a buffer name
+- index~ / poke~: new channel outlets
+- lookup~: attributized some messages
+- modulo~: added integer case
+- poke~: channel inlet can be a signal, int or float
+- scale: classic 2 mode for handling inverse scaling + exponentials
 
