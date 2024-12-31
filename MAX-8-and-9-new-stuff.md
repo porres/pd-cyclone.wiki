@@ -87,3 +87,10 @@ Max 9.0.0
 - poke~: channel inlet can be a signal, int or float
 - scale: classic 2 mode for handling inverse scaling + exponentials
 
+
+Max 9.0.3
+
+- buffer~: file attribute
+- drunk: cycle attribute and reset message / middle inlet accepts list to set range / floatoutput attribute / range attribute / seed attribute / setresetvalue message / stepsize attribute
+
+
