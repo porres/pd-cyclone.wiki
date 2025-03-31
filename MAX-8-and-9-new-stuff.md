@@ -95,4 +95,6 @@ Max 9.0.3
 - spray: -1 to all outputs
 - trapezoid~: wrapmode attribute
 
+Max 9.0.5
+- curve~ / line~: activeout attribute to add "ramp active" signal outlet
 
