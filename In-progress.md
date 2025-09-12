@@ -3,4 +3,5 @@ Things already done for the next release (0.9-4 or something):
 CHANGELOG:
 - improve github actions and add raspberry pi binaries
 - [scope~] improve resizing handle
+- [comment] fixed "mouse release bug" annoying error 
 - Improved [cross~], it is now a 4th order filter (even though Max claims theirs is a 3rd order filter). The last one didn't sound good when adding the lowpass and highpass output.
