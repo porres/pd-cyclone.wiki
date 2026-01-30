@@ -98,4 +98,4 @@ Max 9.0.3
 Max 9.0.5
 - curve~ / line~: activeout attribute to add "ramp active" signal outlet
 
-up to 9.1.1: nothing
+up to 9.1.2: nothing
