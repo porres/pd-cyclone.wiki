@@ -2,6 +2,11 @@
 
 ----------
 
+[seq] has a new rightmost outlet for metadata and I have no idea when that came out!
+
+
+----------
+
 **In: Max 8.0.0:**
 - line~/curve~: maxpoints attribute to increase list length
 - matrix~: connect message has a gain argument
