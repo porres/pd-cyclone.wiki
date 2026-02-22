@@ -2,11 +2,6 @@
 
 ----------
 
-[seq] has a new rightmost outlet for metadata and I have no idea when that came out!
-
-
-----------
-
 **In: Max 8.0.0:**
 - line~/curve~: maxpoints attribute to increase list length
 - matrix~: connect message has a gain argument
@@ -60,6 +55,7 @@
 - thresh: symbol and anything support
 
 **In Max 8.3.0**:
+- [seq] has a new rightmost outlet for metadata
 - buffer~: 'dither' attribute for write operations
 - buffer~: 'readraw' message
 - click~: number message for scaled impulse
