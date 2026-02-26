@@ -4,5 +4,5 @@ CHANGELOG:
 - Improved how to save the preferences menu to enable/disable the browser plugin! Now it automatically saves the setting within Pd's gui preferences mechanism (instead of a file) so it persists even when updating Pd or Cyclone from now on. The menu entry is also simply a checkbox now.
 - [seq] fixed improper timing issues when driven by external clock.
 - fixed setting seed for [drunk] and documented 'seed 0'.
-- better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, gate, grab, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol, zl.
+- better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, funnel, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, gate, grab, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol, zl.
 - teeth~ / comb~ / allpass~ ?
