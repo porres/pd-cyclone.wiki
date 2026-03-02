@@ -5,5 +5,4 @@ CHANGELOG:
 - [buffer~], fixed arg loading when not having a filename.
 - [seq] fixed improper timing issues when driven by external clock.
 - fixed setting seed for [drunk] and documented 'seed 0'.
-- better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, funnel, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol, zl.
-- teeth~ / comb~ / allpass~ ?
+- better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, funnel, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol and zl.
