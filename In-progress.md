@@ -6,4 +6,5 @@ CHANGELOG:
 - [seq] fixed improper timing issues when driven by external clock.
 - fixed setting seed for [drunk] and documented 'seed 0'.
 - [comment]/[scope~] now uses Pd's color for select color, outline and inlets
+- [cartopol~] and [poltocar~] are now borrowed/replaced from ELSE, so they're not actual clones and have MC support, but still backwards compatible. This has been done already with [pink~] and maybe some other object I forgot now.
 - better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, funnel, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol and zl.
