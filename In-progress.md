@@ -11,3 +11,4 @@ CHANGELOG:
 - [atan2~], cartopol~] and [poltocar~] are now borrowed/replaced from ELSE, so they're not actual clones and have MC support, but still backwards compatible. This has been done already with [pink~], [tanh~] and maybe some other object I forgot now.
 - Also replace [tanh] with the new one from ELSE which has list support.
 - better handling of 0/1-length lists (which must be treated as bang/symbol/float). Affects the following objects: seq, atodb, buddy, count, cycle, dbtoa, funnel, fromsymbol, iter, join, maximum, minimum, mean, mtr, pv, scale, matrix~, prob, record~, sprintf, substitute, spray, switch, thresh, tosymbol and zl.
+- There's some new code that handles Pd-L20rk compatibility (thanks to Ivica Ico Bukvic & Nilambar Halder Tonmoy)
