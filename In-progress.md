@@ -4,6 +4,7 @@ CHANGELOG:
 - Removed the [number~] object, which was a bad and incomplete clone as an abstraction, and already considered deprecated.
 - Improved how to save the preferences menu to enable/disable the browser plugin! Now it automatically saves the setting within Pd's gui preferences mechanism (instead of a file) so it persists even when updating Pd or Cyclone from now on. The menu entry is also simply a checkbox now.
 - Text editing window improvements (for [coll], etc): - Fixed a crashing bug, use Pd's font settings, reflect zoom, use zero highlightthickness and add undo/redo. 
+- [scale] fixed bang for previous list input.
 - [bucket] fixed output for max5mode (it was outputing the last state before the new one, now only the new one comes out)
 - [buffer~], fixed arg loading when not having a filename.
 - [seq] fixed improper timing issues when driven by external clock.
