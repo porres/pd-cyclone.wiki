@@ -99,4 +99,12 @@ Max 9.0.3
 Max 9.0.5
 - curve~ / line~: activeout attribute to add "ramp active" signal outlet
 
-up to 9.1.5: nothing
+Max 9.2.0
+
+- buffer~: replacechannel / replacechannel_samples messages
+- buffer~: setsize / sizeinsamples argument to retain previous contents when resizing
+- buffer~: trim / trim_samples message to trim
+- buffer~: url attribute
+- coll: added 'minany' and 'maxany' messages to search all slots
+- mousefilter: added @button options for middle and right mouse button filtering
+- seq: 'insert' for non-realtime sequence construction
