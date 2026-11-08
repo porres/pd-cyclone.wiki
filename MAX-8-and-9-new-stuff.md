@@ -108,3 +108,6 @@ Max 9.2.0
 - coll: added 'minany' and 'maxany' messages to search all slots
 - mousefilter: added @button options for middle and right mouse button filtering
 - seq: 'insert' for non-realtime sequence construction
+
+Max 9.2.1 
+nothing
