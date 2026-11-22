@@ -4,5 +4,6 @@ CHANGELOG:
 - Deprecated >~, >=~, <~, <=~, ==~ and !=~ objects, because these were added to Vanilla in version 0.57.
 - Improved/fixed zooming in scope~ and comment so they work with the new zooming features of Pd 0.57.
 - Updated pink~ from ELSE with MC support
+- Various crash fixes, compilation fixes and warning from plugdata's version by Tim
 - [cyclone] now also reports if you are in Pd-L2ork
 - [mtr] fixed a crash with 'loop', added 'selection' and 'length' attributes, "definelengthandstop", "playat" and "playatms" messages.
