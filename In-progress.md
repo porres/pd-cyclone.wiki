@@ -9,4 +9,4 @@ CHANGELOG:
 not yet:
 
 - [cyclone] now also reports if you are in Pd-L2ork
-- [mtr] fixed a crash with 'loop', added 'length' and "trackspeed" attributes, "definelengthandstop", "playat" and "playatms" messages. Improved help file considerably.
+- [mtr] fixed a crash with 'loop', fixed "trackspeed", added 'length' and "trackspeed" attributes, "definelengthandstop", "playat" and "playatms" messages. Improved help file considerably.
