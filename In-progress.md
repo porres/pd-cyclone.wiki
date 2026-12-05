@@ -9,4 +9,4 @@ CHANGELOG:
 not yet:
 
 - [cyclone] now also reports if you are in Pd-L2ork
-- [mtr] fixed a crash with 'loop', fixed "trackspeed", added 'length' and "trackspeed" attributes, "definelengthandstop", "playat" and "playatms" messages. Improved help file considerably.
+- [mtr] fixed a crash with 'loop', actually include "trackspeed" for all tracks as a message in the left inlet (oops). Improve "trackspeed" and "speed" handling, making it behave flawlessly (unlike MAX by the way). Added 'length' attribute. Added "definelengthandstop", "playat" and "playatms" messages. Improved help file considerably. This is still not fully compliant to 7.3.5, there's still more to do, but full compatibility won;t be possible anyway... as noted before...
